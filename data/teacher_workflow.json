@@ -6,8 +6,8 @@
     "strands": "Overlapping descriptive groups. Teacher judgment denotes delegation or changing an AI decision; expert ratings of generated material are not counted as teacher decision behavior."
   },
   "provenance": {
-    "method": "AI-assisted examination of the cited source pages. Separate author validation of the workflow categories has not been established.",
-    "page_numbering": "PDF page positions, including any cover page."
+    "method": "AI-assisted classification and targeted reading. Separate author verification of this breakdown is pending.",
+    "page_numbering": "One-based PDF page positions."
   },
   "records": [
     {
@@ -153,6 +153,34 @@
       "finding": "Among 14 teachers, staged/high-confidence explanations yielded delegation of .84 versus .73 with summaries. Within cases where teachers chose to view the AI mark, 57% of incorrect AI marks were changed under staged/high-confidence explanations. Composite workload was 3.32 versus 3.27, reported nonsignificant.",
       "limitation": "The change-to-mark metric does not establish that the replacement mark was correct. Fourteen employee teachers, one primary mathematics setting and short sessions; task complexity and self-selection of marking actions affect time comparisons.",
       "source_reference": "https://doi.org/10.1145/3742413.3789130",
+      "related_workflow_reports": []
+    },
+    {
+      "study_id": "S134",
+      "human_sample": "Two courses with 27 and 21 users. Raters included 36 students and 12 instructors. The survey had 42 responses.",
+      "strands": [
+        "instructional_action"
+      ],
+      "evidence_form": "qualitative_account",
+      "source_pdf_pages": "15",
+      "measure": "Instructor review of tutoring exchanges.",
+      "finding": "Teachers monitored exchanges and confirmed the use of hints without giving solutions.",
+      "limitation": "The paper describes supervision without the frequency, duration or effects of instructor interventions.",
+      "source_reference": "https://doi.org/10.3390/app152111443",
+      "related_workflow_reports": []
+    },
+    {
+      "study_id": "S136",
+      "human_sample": "Thirty-two students, five tasks each and one instructor.",
+      "strands": [
+        "time_effort"
+      ],
+      "evidence_form": "quantitative",
+      "source_pdf_pages": "19, 21-24",
+      "measure": "Time per student for manual grading and automated processing.",
+      "finding": "The paper reports 1800 seconds for an instructor and 22.125 seconds for automated grading per student.",
+      "limitation": "One grader. Manual time is described as timed and as self-reported in different sections. Review and correction of machine grades are not included.",
+      "source_reference": "https://doi.org/10.3390/make8050127",
       "related_workflow_reports": []
     }
   ]

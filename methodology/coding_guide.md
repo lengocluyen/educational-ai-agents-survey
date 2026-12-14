@@ -1,6 +1,6 @@
 # Coding guide
 
-The 133 included papers carry identifiers S001–S133. Each paper contributes once to a paper-level count. Several papers may describe the same system or share a sample. The [paper list](../data/papers.csv) identifies four groups of related papers and specifies the cited version, publication year and checksum of each source PDF. Page numbers in the evidence records count from the first PDF page, including any cover page.
+The 166 included papers carry identifiers S001–S166. Each paper contributes once to a paper-level count. Several papers may describe the same system or share a sample. The [paper list](../data/papers.csv) identifies six groups of related papers and specifies the cited version, publication year and 164 source PDF checksums. S149 uses full-text HTML and S166 was read without a local PDF checksum. Page numbers in the evidence records count from the first PDF page, including any cover page.
 
 Join the datasets by `study_id`. The [selection records](selection_records.csv) call this identifier `report_id`. The [search documentation](search_strategy.md) explains the disposition of papers outside the included set. The publication year in a selection record can differ from the year of the cited version. Publication status reflects the version examined in the review.
 
@@ -46,15 +46,15 @@ Each paper has one primary design. Human evaluations may be randomized, nonrando
 
 The five outcome categories overlap. Technical outputs include quality checks on retrieval, generated content and grading. Assisted performance covers tasks completed with help. Knowledge or skill assessment findings require an identifiable assessment and a reported result. A perception survey measures acceptance or usability. Teacher workflow covers time, judgment, delegation or instructional action. Safety, privacy, fairness and cognitive load are interpreted in the relevant settings. A paper can have more than one outcome and may have no completed evaluation.
 
-The field `human_learning` in `outcome_type` corresponds to `assessment_findings=yes`. It includes positive, mixed and null findings as well as assessments of assisted work. It should not be read as a count of learning benefits. The [teacher workflow file](../data/teacher_workflow.json) records six papers with quantitative indicators, three with qualitative accounts and one with insufficient measurement detail.
+The field `human_learning` in `outcome_type` corresponds to `assessment_findings=yes`. It includes positive, mixed and null findings as well as assessments of assisted work. It should not be read as a count of learning benefits. The [teacher workflow file](../data/teacher_workflow.json) records seven papers with quantitative indicators, four with qualitative accounts and one with insufficient measurement detail.
 
-The [purpose file](../data/educational_purposes.json) defines seven groups and retains six uncertain assignments outside the positive counts. Each assignment uses the intended educational purpose, system action and relevant grounding. A study that uses simulated learners only to evaluate a tutor does not thereby assign a simulation role to that tutor.
+The [purpose file](../data/educational_purposes.json) defines seven groups and retains two uncertain assignments outside the positive counts. Each assignment uses the intended educational purpose, system action and relevant grounding. A study that uses simulated learners only to evaluate a tutor does not thereby assign a simulation role to that tutor.
 
 ## Assessment conditions and appraisals
 
-The [appraisals](../data/assessment_appraisals.json) cover 29 papers. Of these, 23 reported assessment findings, three remained unclear and three had no qualifying result. The six domains cover comparison suitability, baseline differences, outcome validity, assessment independence, attrition and completeness of reporting.
+The [appraisals](../data/assessment_appraisals.json) cover 32 papers. Of these, 26 reported assessment findings, three remained unclear and three had no qualifying result. The six domains cover comparison suitability, baseline differences, outcome validity, assessment independence, attrition and completeness of reporting.
 
-The [assessment file](../data/assessment_conditions.json) contains 39 records in the 23 papers. Thirty-six have `result_reported=yes`. Each row represents an assessment family, condition or time point. Counts use distinct paper IDs per category. An assisted condition and an explicitly unaided condition in the same paper can each contribute to the relevant count.
+The [assessment file](../data/assessment_conditions.json) contains 45 records in the 26 papers. Forty-two have `result_reported=yes`. Each row represents an assessment family, condition or time point. Counts use distinct paper IDs per category. An assisted condition and an explicitly unaided condition in the same paper can each contribute to the relevant count.
 
 | Field | Values |
 | --- | --- |
@@ -62,14 +62,32 @@ The [assessment file](../data/assessment_conditions.json) contains 39 records in
 | `scoring_agent` | `human`, `automated`, `unspecified` |
 | `timing_category` | `immediate_or_end_course`, `delayed`, `during_intervention`, `unclear` |
 
-Human scoring does not establish unaided work. The transfer count requires a separately reported result for a new task. Describing a transfer task without its result is insufficient. None of the 23 papers provided a separate qualifying transfer result.
+Human scoring does not establish unaided work. The transfer count requires a separately reported result for a new task. Describing a transfer task without its result is insufficient. None of the 26 papers provided a separate qualifying transfer result.
 
-## Network and reproducibility
+## Mechanism tests
 
-Each paper contributes once to each applicable purpose, grounding mechanism at level 4 or 5 and outcome type. Links count shared papers across different dimensions. The 89 nonzero links informed the VOSviewer layout. The figure displays 61 links shared by at least five papers. Colors distinguish the three dimensions. The [network files](../visualization) provide membership, coordinates and raw weights. The [counts script](../analysis/reproduce_counts.py) checks memberships and weights. Layout coordinates are supplied as recorded.
+The [mechanism file](../data/mechanism_audit.csv) lists 183 operational or tested pairs in papers reporting technical outcomes, plus a separate decision for S097 outside this analysis. Join on paper identifier and mechanism. Level 4 has test type none. At level 5 one test is counted per pair. Where more than one test applies, the first applicable category below determines the count. The evidence field may mention additional tests.
 
-## Checking and interpretation
+| Type | Decision rule | Example |
+|---|---|---|
+| comparison | Change the mechanism with the other main components fixed. Inspect the actual conditions, including any bundled changes. | In S135, adding graph access varies the graph channel. Both configurations use vector retrieval. |
+| fidelity | Check the use of retrieved material in the response. | S145 compares the answer to retrieved passages. |
+| output | Measure a specific output, including the selected material or a score assigned under a rubric. | S117 describes topic coverage in selected exercises. |
+| representation | Test a representation or estimate against data or references. | S147 assesses extracted entities and relations. |
+| none | The operation is described, but no qualifying test is reported. | S148 tests whether to answer or refer a question. It provides no passage measure. |
 
-One researcher screened, extracted and coded the papers. Two researchers checked the decisions. Differences were discussed until agreement. There was no formal calibration exercise or independent agreement estimate. Google NotebookLM and OpenAI ChatGPT assisted with summaries. ChatGPT and Codex also supported extraction, coding, analysis scripts and synthesis. The authors checked the initial extraction and coding across all 133 papers.
+An uncontrolled bundled change provides no isolated component comparison. A technical score for an answer, latency alone, a proposed metric or an illustrative screenshot does not establish a test of passage selection. A simulation qualifies for the process it measures. For a technical paper with multiple mechanisms compare the number at level 5 to the number at levels 4 or 5. Zero tests, a strict subset and equality give the categories none, some and all.
 
-The AI-assisted classifications of educational purposes, assessment conditions and teacher workflow have no separate author check recorded. Four assignments in `competency_outcome` await confirmation, in S014, S024, S032 and S054. The field `human_verification_status` distinguishes these records. The sensitivity calculation omits the four papers in full. Reproducing the arithmetic does not validate the underlying classification.
+The [secondary evidence file](../data/secondary_audit.csv) records the most specific educational information described. Assign competency for a representation of knowledge components, skills or mastery targets, criteria for a rubric, a score rule or assessment criteria, and objective for a stated goal or educational task. This priority is independent of evidence level. Use undocumented when the paper gives no qualifying information and unclear when classification is ambiguous. The purpose_added field identifies additions from the purpose check of the original set. For complete assignments use educational_purposes.json. For new papers, follow the cited source sections and the dedicated assessment and workflow records.
+
+## Source versions and checking
+
+The [version inventory](versions.csv) contains the 34 records initially flagged as preprints. Searches by title in Crossref and OpenAlex on 15 December 2026 examined up to six and eight leading candidates respectively, with checks of candidate DOIs, titles and authors. The PDF of S118 is the journal article. For the other 33 the analysis retains the examined preprint. Six publications have strong or explicit links, eight are possible matches and 19 have no clear match in this check. A metadata link alone does not establish identical content. For example, the comparator for S064 warrants comparison across versions. Selection records retain identifiers used in discovery. See papers.csv for the version cited. The field publication_status_independently_updated records a change in bibliographic status. It does not record author validation or peer review.
+
+For S001–S133 one researcher screened and coded, two checked and differences were resolved by discussion. There was no formal calibration or measured independent agreement. The authors confirmed checks of the initial extraction. The review_extraction.json status applies to those initial records and any pending updates. For 18 original papers a mechanism level changed in the source audit. Four others (S014, S024, S032 and S054) already had pending grounding decisions. All 22 carry prior_author_check_confirmed_grounding_update_pending. Other original records retain author_check_confirmed for the initial extraction only. The 33 additional papers have new_ai_extraction_pending_author_check.
+
+Google NotebookLM and OpenAI ChatGPT assisted with summaries. ChatGPT and Codex also assisted with screening, coding, data extraction, scripting and synthesis. Supplementary selection, additional papers, mechanism tests and secondary classifications (purpose, objective type, assessment conditions and workflow) await separate author review. The analysis scripts validate consistency and arithmetic. They cannot verify a reading of a source.
+
+## Reproduction
+
+The [analysis instructions](../analysis/README.md) describe all samples and the fixed layout of the optional network files. Network weights are counts of shared papers. A co-occurrence does not establish that the evaluation tested a mechanism.

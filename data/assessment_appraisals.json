@@ -1883,5 +1883,200 @@
       "source_pdf_pages": "11-13,15-16"
     },
     "assessment_findings": "yes"
+  },
+  {
+    "study_id": "S140",
+    "classification_reason": "The paper reports scores for six assessed programming assignments.",
+    "setting": {
+      "value": "University concurrent programming course",
+      "source_pdf_pages": "8"
+    },
+    "human_sample": {
+      "value": "35 students with scores on all six tasks",
+      "source_pdf_pages": "8, 17"
+    },
+    "intervention": {
+      "value": "Feedback based on retrieved evidence and code analysis for the next assignment",
+      "source_pdf_pages": "8-10"
+    },
+    "comparator": {
+      "value": "Earlier assignments in the same cohort. No concurrent control.",
+      "source_pdf_pages": "8"
+    },
+    "knowledge_skill_measure": {
+      "value": "Six distinct cumulative programming assignments, scored on a 0 to 100 scale",
+      "source_pdf_pages": "8-10, 16"
+    },
+    "ai_during_assessment": {
+      "value": "Course policy allowed specified AI assistance with disclosure. Students also received feedback between assignments.",
+      "source_pdf_pages": "8, 13"
+    },
+    "timing": {
+      "value": "Six tasks in one term, with task 6 the final course deliverable. No delayed test.",
+      "source_pdf_pages": "8, 16-17"
+    },
+    "principal_finding": {
+      "value": "Mean scores rose from 58.4 (SD 9.7) on task 1 to 91.2 (SD 5.8) on task 6.",
+      "source_pdf_pages": "16"
+    },
+    "comparator_suitability": {
+      "value": "Earlier assignments provide a reference for progress but cannot isolate feedback effects.",
+      "source_pdf_pages": "8"
+    },
+    "baseline_differences": {
+      "value": "One cohort. The first task provides the initial score.",
+      "source_pdf_pages": "8, 16"
+    },
+    "outcome_validity": {
+      "value": "Course-aligned tasks assess programming performance. Content differs across tasks.",
+      "source_pdf_pages": "8-10"
+    },
+    "assessment_independence": {
+      "value": "Automated tests and analyses contribute to scoring. AI assistance was permitted within the course policy.",
+      "source_pdf_pages": "9-10, 13"
+    },
+    "attrition": {
+      "value": "All 35 students contributed at each iteration.",
+      "source_pdf_pages": "17"
+    },
+    "reporting_completeness": {
+      "value": "Means, standard deviations, confidence intervals and participation by task are provided. No independent posttest.",
+      "source_pdf_pages": "16-17"
+    },
+    "causal_interpretation": {
+      "value": "Observed performance may reflect practice, task differences, feedback and other course activities.",
+      "source_pdf_pages": "8, 16-17"
+    },
+    "assessment_findings": "yes"
+  },
+  {
+    "study_id": "S144",
+    "classification_reason": "Student posttest scores by condition",
+    "setting": {
+      "value": "Financial literacy",
+      "source_pdf_pages": "4-5"
+    },
+    "human_sample": {
+      "value": "76 first-year students, 38 per group",
+      "source_pdf_pages": "4-5"
+    },
+    "intervention": {
+      "value": "Graph expansion in a course tutor",
+      "source_pdf_pages": "4-5"
+    },
+    "comparator": {
+      "value": "Standard retrieval in a course tutor",
+      "source_pdf_pages": "4-5"
+    },
+    "knowledge_skill_measure": {
+      "value": "Expert-written multiple choice test scored out of ten",
+      "source_pdf_pages": "4-5"
+    },
+    "ai_during_assessment": {
+      "value": "Not reported",
+      "source_pdf_pages": "4-5"
+    },
+    "timing": {
+      "value": "After three hours of study and 45 minutes with a tutor",
+      "source_pdf_pages": "4-5"
+    },
+    "principal_finding": {
+      "value": "After self-study and 45 minutes with a tutor, mean scores on a ten-point test were 6.37 with graph expansion and 4.71 with standard retrieval. The study also measured satisfaction and response cost.",
+      "source_pdf_pages": "4-5"
+    },
+    "comparator_suitability": {
+      "value": "Both groups used tutors with retrieval, making the graph expansion contrast informative.",
+      "source_pdf_pages": "4-5"
+    },
+    "baseline_differences": {
+      "value": "First-year students without prior finance study. No baseline scores identified.",
+      "source_pdf_pages": "4-5"
+    },
+    "outcome_validity": {
+      "value": "Course-specific questions, with no transfer measure.",
+      "source_pdf_pages": "4-5"
+    },
+    "assessment_independence": {
+      "value": "Test access and scorer unspecified.",
+      "source_pdf_pages": "4-5"
+    },
+    "attrition": {
+      "value": "38 per group. No separate attrition analysis identified.",
+      "source_pdf_pages": "4-5"
+    },
+    "reporting_completeness": {
+      "value": "Group means and standard deviations given. Allocation details are limited.",
+      "source_pdf_pages": "4-5"
+    },
+    "causal_interpretation": {
+      "value": "The contrast supports an immediate difference between these tutor configurations. No passage-level comparison isolates the reason.",
+      "source_pdf_pages": "4-5"
+    },
+    "assessment_findings": "yes"
+  },
+  {
+    "study_id": "S160",
+    "classification_reason": "Trainees chose diagnostic tests, interpreted evidence and proposed support during assisted practice. Two evaluators assessed the last two products.",
+    "setting": {
+      "value": "University special education teacher training",
+      "source_pdf_pages": "3-5"
+    },
+    "human_sample": {
+      "value": "Eight special education students at a German university, selected for high self-rated proficiency.",
+      "source_pdf_pages": "3-4"
+    },
+    "intervention": {
+      "value": "GPTAvatar plays a colleague asking about a child with reading difficulties. It responds to the trainee and offers hints at four stages of a diagnostic consultation.",
+      "source_pdf_pages": "4-5"
+    },
+    "comparator": {
+      "value": "A click-based case with written support and five test choices came first for every student.",
+      "source_pdf_pages": "4-5"
+    },
+    "knowledge_skill_measure": {
+      "value": "Proportion of correct diagnostic test choices and ratings of the adequacy and use of evidence in interpretations and proposed support.",
+      "source_pdf_pages": "4-7"
+    },
+    "ai_during_assessment": {
+      "value": "The avatar provided hints during the second case. All students used its optional support.",
+      "source_pdf_pages": "5-6"
+    },
+    "timing": {
+      "value": "Two sessions two weeks apart. Performance was scored during each case.",
+      "source_pdf_pages": "5-7"
+    },
+    "principal_finding": {
+      "value": "The mean proportion of correct test choices was 81.25% with the avatar and 30% in the click game. Six of eight students proposed adequate, data-based support with the avatar and three of eight in the click game. Students also rated motivation and usability.",
+      "source_pdf_pages": "6-7"
+    },
+    "comparator_suitability": {
+      "value": "The cases followed the same four stages but differed in content, interface and order.",
+      "source_pdf_pages": "4-5"
+    },
+    "baseline_differences": {
+      "value": "The same students completed both tasks. Selection favoured students with high self-rated proficiency.",
+      "source_pdf_pages": "3-5"
+    },
+    "outcome_validity": {
+      "value": "The test hit rate depends on the number of choices. Two evaluators rated interpretations and support using predefined categories.",
+      "source_pdf_pages": "5-7"
+    },
+    "assessment_independence": {
+      "value": "The avatar supplied hints. Evaluators coded open responses separately and discussed disagreements. Blinding was unspecified.",
+      "source_pdf_pages": "5-6"
+    },
+    "attrition": {
+      "value": "All eight students completed both cases. The size of the original screening pool is unclear.",
+      "source_pdf_pages": "3-5"
+    },
+    "reporting_completeness": {
+      "value": "Group summaries and coded proportions are available. Individual paired scores and a rater agreement statistic were not identified.",
+      "source_pdf_pages": "5-7"
+    },
+    "causal_interpretation": {
+      "value": "The comparison concerns decisions made during assisted practice. The two-week interval separated different tasks and was not a retention test.",
+      "source_pdf_pages": "4-7"
+    },
+    "assessment_findings": "yes"
   }
 ]

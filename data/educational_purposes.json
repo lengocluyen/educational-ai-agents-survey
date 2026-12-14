@@ -1,7 +1,7 @@
 {
   "unit": "One included paper. Purpose groups overlap; uncertain additional assignments are excluded from counts.",
-  "verification_status": "These AI-assisted purpose assignments have not been checked separately by the authors.",
-  "source_page_convention": "PDF page positions, including any cover page.",
+  "verification_status": "AI-assisted classification and targeted source-page review. Separate author verification is pending.",
+  "source_page_convention": "PDF page positions, including any cover page, or section and table locators for HTML.",
   "group_rules": {
     "instruction": {
       "label": "Tutoring, explanation and practice",
@@ -43,9 +43,15 @@
     {
       "study_id": "S002",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "assessment",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The tutor diagnoses gaps and selects microlectures and exercises for remediation. PDF 3.",
+        "sequencing": "The tutor diagnoses gaps and selects microlectures and exercises for remediation. PDF 3."
+      }
     },
     {
       "study_id": "S003",
@@ -63,16 +69,26 @@
     {
       "study_id": "S004",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "assessment",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The tutor monitors topic mastery, generates adaptive paths and assigns reinforcement activities. PDF 3-4.",
+        "sequencing": "The tutor monitors topic mastery, generates adaptive paths and assigns reinforcement activities. PDF 3-4."
+      }
     },
     {
       "study_id": "S005",
       "purpose_groups": [
+        "assessment",
         "simulation"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "An evaluator agent applies explicit metrics to the pedagogical quality of tutorial dialogue. PDF 2-3."
+      }
     },
     {
       "study_id": "S006",
@@ -102,9 +118,13 @@
       "purpose_groups": [
         "instruction",
         "teaching",
+        "reflection",
         "simulation"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "reflection": "Teams review their simulated dialogue and prepare a structured reflection report. PDF 8."
+      }
     },
     {
       "study_id": "S010",
@@ -124,25 +144,39 @@
       "study_id": "S012",
       "purpose_groups": [
         "assessment",
-        "teaching"
+        "teaching",
+        "reflection"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "reflection": "Students work with language model agents during the collaborative learning activities. PDF 2."
+      }
     },
     {
       "study_id": "S013",
       "purpose_groups": [
         "instruction",
+        "assessment",
+        "sequencing",
         "teaching"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The interface provides feedback and recommends resources linked through the literary graph. PDF 4,7.",
+        "sequencing": "The interface provides feedback and recommends resources linked through the literary graph. PDF 4,7."
+      }
     },
     {
       "study_id": "S014",
       "purpose_groups": [
+        "instruction",
         "assessment",
         "teaching"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "instruction": "Learners receive individual qualitative feedback for improvement alongside grades. PDF 3."
+      }
     },
     {
       "study_id": "S015",
@@ -156,18 +190,28 @@
     {
       "study_id": "S016",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "assessment",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The teaching agent gives individualized feedback and the planner inserts a sublesson after detecting confusion. PDF 7-9.",
+        "sequencing": "The teaching agent gives individualized feedback and the planner inserts a sublesson after detecting confusion. PDF 7-9."
+      }
     },
     {
       "study_id": "S017",
       "purpose_groups": [
         "instruction",
         "assessment",
+        "sequencing",
         "teaching"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "sequencing": "The tutor adapts proposed exercises to the learner's level and selected constructions. PDF 3-4."
+      }
     },
     {
       "study_id": "S018",
@@ -181,9 +225,15 @@
     {
       "study_id": "S019",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "assessment",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "One agent provides corrective feedback and another moves to the next problem at a mastery threshold. PDF 4-6.",
+        "sequencing": "One agent provides corrective feedback and another moves to the next problem at a mastery threshold. PDF 4-6."
+      }
     },
     {
       "study_id": "S020",
@@ -208,12 +258,16 @@
       "purpose_groups": [
         "instruction",
         "assessment",
-        "reflection"
+        "sequencing",
+        "reflection",
+        "simulation"
       ],
       "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
         "assessment": "Stored mechanism names an assessment agent alongside tutoring and tracking.",
-        "reflection": "Stored mechanism explicitly includes a collaboration agent; proposed/implemented status remains the original status."
+        "reflection": "Stored mechanism explicitly includes a collaboration agent; proposed/implemented status remains the original status.",
+        "sequencing": "The assessment agent checks progress before advancing units. The gamification agent provides simulation scenarios. PDF 11.",
+        "simulation": "The assessment agent checks progress before advancing units. The gamification agent provides simulation scenarios. PDF 11."
       }
     },
     {
@@ -322,9 +376,13 @@
     {
       "study_id": "S035",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "assessment"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The system detects two classes of Unity errors and explains how to correct them. PDF 7-8."
+      }
     },
     {
       "study_id": "S036",
@@ -381,9 +439,15 @@
       "study_id": "S042",
       "purpose_groups": [
         "instruction",
-        "sequencing"
+        "assessment",
+        "sequencing",
+        "teaching"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The instructor dashboard identifies learners who may need intervention. PDF 4-5.",
+        "teaching": "The instructor dashboard identifies learners who may need intervention. PDF 4-5."
+      }
     },
     {
       "study_id": "S043",
@@ -446,9 +510,13 @@
       "study_id": "S049",
       "purpose_groups": [
         "instruction",
-        "assessment"
+        "assessment",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "sequencing": "Practice difficulty and the selection of more complex challenges depend on estimated competency. PDF 2."
+      }
     },
     {
       "study_id": "S050",
@@ -470,17 +538,25 @@
     {
       "study_id": "S052",
       "purpose_groups": [
+        "instruction",
         "assessment"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "instruction": "The aggregator returns concrete next steps to the learner following rubric-based scoring. PDF 4."
+      }
     },
     {
       "study_id": "S053",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "reflection"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The game gives individualized formative feedback on the current financial situation. PDF 6."
+      }
     },
     {
       "study_id": "S054",
@@ -508,12 +584,16 @@
       "purpose_groups": [
         "instruction",
         "assessment",
-        "teaching"
+        "sequencing",
+        "teaching",
+        "simulation"
       ],
       "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
-        "assessment": "Purpose note includes teacher content validation; review this broad assessment/feedback membership if a narrower learner-assessment-only grouping is desired.",
-        "teaching": "Purpose note explicitly includes teacher content validation."
+        "assessment": "Learners receive feedback on language exercises. A teacher validates retrieved material (PDF p. 2).",
+        "teaching": "Purpose note explicitly includes teacher content validation.",
+        "sequencing": "The orchestrator orders learning materials and the conversation agent offers role-play practice. PDF 2.",
+        "simulation": "The orchestrator orders learning materials and the conversation agent offers role-play practice. PDF 2."
       }
     },
     {
@@ -650,13 +730,13 @@
       "study_id": "S071",
       "purpose_groups": [
         "instruction",
-        "assessment"
+        "assessment",
+        "reflection"
       ],
-      "uncertain_additional_groups_excluded": {
-        "reflection": "Epistemic thinking is stated, but the abbreviated extraction does not explicitly identify learner reflection or collaboration as an interaction function."
-      },
+      "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
-        "assessment": "Stored grounding includes an explicit prototype rubric."
+        "assessment": "Stored grounding includes an explicit prototype rubric.",
+        "reflection": "The design explicitly prompts students to collaborate with peers. PDF 7."
       }
     },
     {
@@ -689,10 +769,18 @@
     {
       "study_id": "S075",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching",
+        "simulation"
       ],
-      "uncertain_additional_groups_excluded": {
-        "teaching": "Human content validation is in progress, but the abbreviated extraction does not establish a distinct teacher-support purpose."
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The agents order learning content, stage role-play and correct errors. A teacher checks content and sequence. PDF 9.",
+        "sequencing": "The agents order learning content, stage role-play and correct errors. A teacher checks content and sequence. PDF 9.",
+        "teaching": "The agents order learning content, stage role-play and correct errors. A teacher checks content and sequence. PDF 9.",
+        "simulation": "The agents order learning content, stage role-play and correct errors. A teacher checks content and sequence. PDF 9."
       }
     },
     {
@@ -710,9 +798,13 @@
       "study_id": "S077",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "reflection"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The agent infers a learner's current cognitive level from each utterance using Bloom categories. PDF 4."
+      }
     },
     {
       "study_id": "S078",
@@ -744,9 +836,13 @@
     {
       "study_id": "S081",
       "purpose_groups": [
-        "instruction"
+        "instruction",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "sequencing": "The proposed policy selects the next mission. The tested version uses fixed routing rules. PDF 6-7."
+      }
     },
     {
       "study_id": "S082",
@@ -818,7 +914,7 @@
         "reflection"
       ],
       "uncertain_additional_groups_excluded": {
-        "sequencing": "Sound-library suggestions concern creative assets; the stored purpose does not establish learning-resource or learning-path recommendation."
+        "sequencing": "The system recommends sound samples for creative projects. Whether these are instructional resources is uncertain (PDF p. 5)."
       },
       "grouping_basis": {
         "reflection": "Purpose explicitly states co-creative music and programming learning; this is a learner-agent collaborative function, not evidence of a completed learning trial."
@@ -828,18 +924,30 @@
       "study_id": "S090",
       "purpose_groups": [
         "instruction",
-        "teaching"
+        "teaching",
+        "reflection",
+        "simulation"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "reflection": "Simulated peers participate in classroom discussions and synthesize contributions. PDF 7.",
+        "simulation": "Simulated peers participate in classroom discussions and synthesize contributions. PDF 7."
+      }
     },
     {
       "study_id": "S091",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "teaching",
+        "reflection",
         "simulation"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "A feedback layer signals problems and metacognitive prompts encourage learners to reconsider a response. PDF 3.",
+        "reflection": "A feedback layer signals problems and metacognitive prompts encourage learners to reconsider a response. PDF 3."
+      }
     },
     {
       "study_id": "S092",
@@ -871,7 +979,7 @@
         "reflection"
       ],
       "uncertain_additional_groups_excluded": {
-        "assessment": "Socratic strategy prompts are explicit, but a distinct feedback/assessment purpose is not sufficiently established in the stored fields."
+        "assessment": "The selector prompts metacognitive review. The description does not establish a separate assessment or correction task (PDF pp. 3-5)."
       }
     },
     {
@@ -886,13 +994,15 @@
       "purpose_groups": [
         "instruction",
         "assessment",
+        "sequencing",
+        "teaching",
         "reflection"
       ],
-      "uncertain_additional_groups_excluded": {
-        "sequencing": "Gantt planning supports project management, but a distinct learning-path or educational-resource recommendation purpose is not established."
-      },
+      "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
-        "assessment": "Stored intended workflow explicitly includes feedback in group-project support; proposed/full implementation qualification is retained."
+        "assessment": "Stored intended workflow explicitly includes feedback in group-project support; proposed/full implementation qualification is retained.",
+        "sequencing": "The system recommends resources and sends progress and quality information to instructors. PDF 8-9.",
+        "teaching": "The system recommends resources and sends progress and quality information to instructors. PDF 8-9."
       }
     },
     {
@@ -914,9 +1024,13 @@
       "study_id": "S099",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The system assesses learner skills and checks feedback for consistency. PDF 3."
+      }
     },
     {
       "study_id": "S100",
@@ -937,12 +1051,16 @@
     {
       "study_id": "S102",
       "purpose_groups": [
+        "instruction",
         "assessment",
+        "sequencing",
         "infrastructure"
       ],
       "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
-        "assessment": "Stored conceptual mechanism explicitly envisions feedback; no implementation is inferred."
+        "assessment": "Stored conceptual mechanism explicitly envisions feedback; no implementation is inferred.",
+        "instruction": "The proposed design guides undergraduates and recommends resources based on individual progress. PDF 7-8.",
+        "sequencing": "The proposed design guides undergraduates and recommends resources based on individual progress. PDF 7-8."
       }
     },
     {
@@ -956,11 +1074,13 @@
       "study_id": "S104",
       "purpose_groups": [
         "instruction",
-        "assessment"
+        "assessment",
+        "sequencing"
       ],
       "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
-        "assessment": "Stored mechanism explicitly extracts weak points from learner prompts."
+        "assessment": "Stored mechanism explicitly extracts weak points from learner prompts.",
+        "sequencing": "The model recommends learning content using progress and knowledge mastery. PDF 3."
       }
     },
     {
@@ -1086,17 +1206,25 @@
       "study_id": "S117",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The assessment agent checks correctness and the learner profiler identifies misconceptions. PDF 3,5."
+      }
     },
     {
       "study_id": "S118",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The proposed diagnostic cycle estimates conceptual understanding to guide instruction. PDF 4-5."
+      }
     },
     {
       "study_id": "S119",
@@ -1122,9 +1250,13 @@
       "study_id": "S121",
       "purpose_groups": [
         "instruction",
+        "assessment",
         "infrastructure"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The code agent identifies errors in the learner's current program. PDF 3."
+      }
     },
     {
       "study_id": "S122",
@@ -1153,13 +1285,13 @@
       "study_id": "S125",
       "purpose_groups": [
         "instruction",
-        "assessment"
+        "assessment",
+        "sequencing"
       ],
-      "uncertain_additional_groups_excluded": {
-        "sequencing": "Adaptive lesson policies are described, but the stored fields do not specify learning-path planning or item/resource selection distinctly from generic adaptation."
-      },
+      "uncertain_additional_groups_excluded": {},
       "grouping_basis": {
-        "assessment": "Purpose explicitly includes pronunciation feedback."
+        "assessment": "Purpose explicitly includes pronunciation feedback.",
+        "sequencing": "The content module selects lesson materials and the agents adjust future lesson choices. PDF 7."
       }
     },
     {
@@ -1191,9 +1323,15 @@
       "study_id": "S128",
       "purpose_groups": [
         "instruction",
+        "assessment",
+        "reflection",
         "infrastructure"
       ],
-      "uncertain_additional_groups_excluded": {}
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The system generates self-check questions and supports planning and progress monitoring. PDF 4.",
+        "reflection": "The system generates self-check questions and supports planning and progress monitoring. PDF 4."
+      }
     },
     {
       "study_id": "S129",
@@ -1241,8 +1379,284 @@
         "simulation"
       ],
       "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S134",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S135",
+      "purpose_groups": [
+        "instruction",
+        "sequencing",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S136",
+      "purpose_groups": [
+        "assessment",
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S137",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S138",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S139",
+      "purpose_groups": [
+        "instruction",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S140",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S141",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching",
+        "reflection",
+        "simulation",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S142",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching",
+        "reflection",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S143",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S144",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S145",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S146",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S147",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S148",
+      "purpose_groups": [
+        "instruction",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S149",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S150",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S151",
+      "purpose_groups": [
+        "assessment",
+        "teaching",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S152",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S153",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S154",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S155",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S156",
+      "purpose_groups": [
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S157",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S158",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S159",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S160",
+      "purpose_groups": [
+        "instruction",
+        "teaching",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S161",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S162",
+      "purpose_groups": [
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S163",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S164",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S165",
+      "purpose_groups": [
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S166",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
     }
   ],
   "source_evidence_reference": "architecture_context.json: intended_educational_purpose (value, note, pages), joined by study_id; review_extraction.json: implemented_mechanism and grounding_actually_used.",
-  "default_grouping_basis": "Purpose value and note interpreted under group_rules, with implemented mechanism and grounding as context. Record-level grouping_basis supplies specific exceptions or explanations."
+  "default_grouping_basis": "Intended purpose and description of system actions, checked against selected source PDF sections listed in secondary_audit.csv. Groups count stated purposes, including proposed functions."
 }

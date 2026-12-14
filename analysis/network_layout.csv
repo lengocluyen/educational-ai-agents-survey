@@ -1,0 +1,18 @@
+code,node_id,label,dimension,x,y,dimension_code,color_red,color_green,color_blue
+instruction,1,P: Tutoring / practice,Purpose,-0.2661,-0.0549,1,0,119,187
+assessment,2,P: Assessment / feedback,Purpose,-0.0679,-0.6206,1,0,119,187
+sequencing,3,P: Learning paths / resources,Purpose,0.4297,0.2195,1,0,119,187
+teaching,4,P: Teaching / materials,Purpose,0.5853,-0.3784,1,0,119,187
+reflection,5,P: Reflection,Purpose,-1.0648,-0.4103,1,0,119,187
+simulation,6,P: Simulation / role-play,Purpose,-0.8566,0.8794,1,0,119,187
+infrastructure,7,P: Governance / access,Purpose,0.9916,0.5212,1,0,119,187
+document_retrieval,8,G: Resource retrieval,Grounding,-0.0296,0.6054,2,204,102,34
+knowledge_graph,9,G: Knowledge graph,Grounding,0.5544,0.098,2,204,102,34
+ontology_semantic_web,10,G: Ontology,Grounding,0.7795,-0.1842,2,204,102,34
+learner_model,11,G: Learner model,Grounding,-0.5277,0.0397,2,204,102,34
+competency_outcome,12,G: Objectives / criteria,Grounding,0.1159,-0.2552,2,204,102,34
+technical_output,13,E: Technical output,Evaluation,0.3113,0.5005,3,0,153,136
+perceptions_usability,14,E: Perceptions / usability,Evaluation,-0.3076,0.3767,3,0,153,136
+assisted_task_performance,15,E: Assisted performance,Evaluation,-0.5845,-0.4535,3,0,153,136
+human_learning,16,E: Knowledge / skill assessment,Evaluation,-0.767,-0.2342,3,0,153,136
+teacher_workflow,17,E: Teacher workflow,Evaluation,0.7042,-0.6489,3,0,153,136

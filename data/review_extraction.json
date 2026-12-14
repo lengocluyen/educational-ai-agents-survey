@@ -38,7 +38,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S002",
@@ -88,7 +89,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4-5"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S003",
@@ -140,7 +142,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-10",
       "appraisal_principal_finding": "9-10"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S004",
@@ -174,13 +177,13 @@
       "No comparator or validated learning measure"
     ],
     "grounding_pages": "3-5",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
-      "knowledge_graph": null,
+      "knowledge_graph": 4,
       "ontology_semantic_web": 0,
-      "learner_model": null,
-      "competency_outcome": null
+      "learner_model": 4,
+      "competency_outcome": 4
     },
     "assessment_findings": "no",
     "sample_source_pages": {
@@ -190,7 +193,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4-5"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S005",
@@ -231,7 +235,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S006",
@@ -272,7 +277,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S007",
@@ -305,15 +311,16 @@
       "Realism measures are proxies"
     ],
     "grounding_pages": "3-10",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
-      "learner_model": null,
+      "learner_model": 4,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S008",
@@ -346,15 +353,16 @@
       "Small expert validation set"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
       "ontology_semantic_web": 0,
-      "learner_model": null,
+      "learner_model": 4,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S009",
@@ -395,7 +403,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S010",
@@ -437,7 +446,8 @@
       "learner_model": 0,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S011",
@@ -470,15 +480,16 @@
       "One domain and limited seed counts"
     ],
     "grounding_pages": "7-14, 19-31",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
-      "knowledge_graph": 4,
+      "knowledge_graph": 5,
       "ontology_semantic_web": 0,
-      "learner_model": null,
+      "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S012",
@@ -519,7 +530,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S013",
@@ -572,7 +584,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-9",
       "appraisal_principal_finding": "8-9"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S014",
@@ -620,7 +633,8 @@
       "source_pdf_pages": "2-4",
       "author_verification_status": "pending_for_changed_grounding_code",
       "basis": "Operational rubric-based scoring is directly tested against human reference judgments. This targets score agreement, not a causal learning effect or feedback efficacy."
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S015",
@@ -661,7 +675,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S016",
@@ -702,7 +717,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "ITAS; related system reports S028, S105, S121"
   },
   {
     "study_id": "S017",
@@ -743,7 +759,8 @@
       "learner_model": 4,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S018",
@@ -786,7 +803,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S019",
@@ -827,7 +845,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S020",
@@ -860,15 +879,16 @@
       "No RAG/tool ablation"
     ],
     "grounding_pages": "4-12",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": 0,
-      "competency_outcome": 4
+      "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S021",
@@ -909,7 +929,8 @@
       "learner_model": 0,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S022",
@@ -958,7 +979,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-17",
       "appraisal_principal_finding": "15-17"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S023",
@@ -999,7 +1021,8 @@
       "learner_model": 0,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S024",
@@ -1048,7 +1071,8 @@
       "source_pdf_pages": "3-5",
       "author_verification_status": "pending_for_changed_grounding_code",
       "basis": "Tests target the implemented rubric-based scoring and fidelity mechanism. This establishes score agreement under those tasks, not a causal learning effect of the rubric or adaptation."
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S025",
@@ -1081,15 +1105,16 @@
       "Repeated runs are not independent educational cases"
     ],
     "grounding_pages": "7-16, 21-23",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": 0,
-      "competency_outcome": 3
+      "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S026",
@@ -1141,7 +1166,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "6",
       "appraisal_principal_finding": "6"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S027",
@@ -1174,15 +1200,16 @@
       "Logged memory does not retrieve historical patterns"
     ],
     "grounding_pages": "4, 6-10",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
-      "document_retrieval": 4,
+      "document_retrieval": 5,
       "knowledge_graph": 3,
       "ontology_semantic_web": 0,
       "learner_model": 4,
-      "competency_outcome": 4
+      "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S028",
@@ -1225,7 +1252,8 @@
       "learner_model": 0,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "ITAS; S016, S105, S121, distinct deployment evidence"
   },
   {
     "study_id": "S029",
@@ -1276,7 +1304,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "12",
       "appraisal_principal_finding": "12"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S030",
@@ -1326,7 +1355,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "4-8, 14",
       "appraisal_principal_finding": "8"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S031",
@@ -1367,7 +1397,8 @@
       "learner_model": 5,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S032",
@@ -1415,7 +1446,8 @@
       "source_pdf_pages": "3,5-7",
       "author_verification_status": "pending_for_changed_grounding_code",
       "basis": "Rubric-based scoring is both operational and evaluated against reference scoring, matching the existing level-5 agreement criterion. The benchmark is restricted to two questions; this is not validation of longitudinal competence."
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S033",
@@ -1448,15 +1480,16 @@
       "Safety scored automatically"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
-      "document_retrieval": 4,
+      "document_retrieval": 5,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S034",
@@ -1492,9 +1525,9 @@
       "Broadly significant claims without test detail or uncertainty"
     ],
     "grounding_pages": "4-11",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
-      "document_retrieval": 4,
+      "document_retrieval": 5,
       "knowledge_graph": 4,
       "ontology_semantic_web": 4,
       "learner_model": 0,
@@ -1508,7 +1541,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "4-11",
       "appraisal_principal_finding": "9,11"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S035",
@@ -1550,7 +1584,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S036",
@@ -1591,7 +1626,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S037",
@@ -1633,7 +1669,8 @@
       "learner_model": 0,
       "competency_outcome": 1
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S038",
@@ -1667,15 +1704,16 @@
       "Simulated feedback substitutes for user response"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": 4,
-      "competency_outcome": 4
+      "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S039",
@@ -1717,7 +1755,8 @@
       "learner_model": 0,
       "competency_outcome": 1
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S040",
@@ -1750,15 +1789,16 @@
       "English-only prompted personality assumptions"
     ],
     "grounding_pages": "3-9",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
-      "learner_model": null,
+      "learner_model": 5,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S041",
@@ -1799,7 +1839,8 @@
       "learner_model": 3,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S042",
@@ -1840,7 +1881,8 @@
       "learner_model": 4,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S043",
@@ -1889,7 +1931,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4-5"
-    }
+    },
+    "related_reports": ""
   },
   {
     "study_id": "S044",
@@ -1930,7 +1973,8 @@
       "learner_model": 5,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "study_id": "S045",
@@ -1971,7 +2015,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2012,7 +2057,8 @@
       "learner_model": 0,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2053,7 +2099,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "ELA Tutor. Faculty interviews and the study of student use describe the same tutor."
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2093,7 +2140,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2133,7 +2181,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "Keshtkar et al. 2024 AI Tutor perceptions report; not current 62-person experiment."
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2184,7 +2233,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified conceptual MeMo Tutor architecture qualifies; no completed intervention.",
@@ -2223,7 +2273,8 @@
       "learner_model": 3,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2264,7 +2315,8 @@
       "learner_model": 0,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2315,7 +2367,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "9-13",
       "appraisal_principal_finding": "9-10"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2363,7 +2416,8 @@
       "source_pdf_pages": "3-5",
       "author_verification_status": "pending_for_changed_grounding_code",
       "basis": "Explicit criteria are used in runtime motion assessment. Retain level 4 because mechanism-targeted criterion validation is insufficiently documented."
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2404,7 +2458,8 @@
       "learner_model": 4,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete agentic workflow creates educational knowledge-component structures; no direct learner intervention.",
@@ -2444,7 +2499,8 @@
       "learner_model": 0,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2484,7 +2540,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "Related language-learning systems from the same programme."
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2524,7 +2581,8 @@
       "learner_model": 2,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Detailed concrete system architecture/proposal, although evaluation is absent.",
@@ -2564,7 +2622,8 @@
       "learner_model": 3,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2614,7 +2673,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "6-7",
       "appraisal_principal_finding": "7"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2663,7 +2723,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "18-19,26-27",
       "appraisal_principal_finding": "18"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2704,7 +2765,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2755,7 +2817,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "PDF pp. 7–8,11",
       "appraisal_principal_finding": "8"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2807,7 +2870,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "3-4",
       "appraisal_principal_finding": "3-4"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified proposed research/evaluation/generation agent studio and curriculum graph qualify as conceptual educational architecture.",
@@ -2847,7 +2911,8 @@
       "learner_model": 0,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2887,7 +2952,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2922,15 +2988,16 @@
     ],
     "grounding_pages": "PDF pp. 2–5",
     "study_id": "S067",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
       "ontology_semantic_web": 0,
       "learner_model": 4,
-      "competency_outcome": 4
+      "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2971,7 +3038,8 @@
       "learner_model": 5,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified conceptual modules/operations and educational inner/outer interaction loop.",
@@ -3011,7 +3079,8 @@
       "learner_model": 1,
       "competency_outcome": 1
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3052,7 +3121,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3094,7 +3164,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3135,7 +3206,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified governance-layer agent roles, lifecycle and integration hooks for ITS.",
@@ -3176,7 +3248,8 @@
       "learner_model": 0,
       "competency_outcome": 1
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3217,7 +3290,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3257,7 +3331,8 @@
       "learner_model": 3,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "Related language-learning systems from the same programme."
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3298,7 +3373,8 @@
       "learner_model": 2,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3341,7 +3417,8 @@
       "learner_model": 5,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3382,7 +3459,8 @@
       "learner_model": 5,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3423,7 +3501,8 @@
       "learner_model": 0,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3464,7 +3543,8 @@
       "learner_model": 4,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3515,7 +3595,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "PDF pp. 8–11",
       "appraisal_principal_finding": "9"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3565,7 +3646,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-9",
       "appraisal_principal_finding": "8-9"
-    }
+    },
+    "related_reports": "APIP-CECAR planner; separately cited algorithm validation, DOI 10.1109/C358072.2023.10436195."
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3605,7 +3687,8 @@
       "learner_model": 0,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3646,7 +3729,8 @@
       "learner_model": 0,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3688,7 +3772,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3721,15 +3806,16 @@
     ],
     "grounding_pages": "PDF pp. 8–10,13–15",
     "study_id": "S086",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
-      "document_retrieval": 4,
+      "document_retrieval": 5,
       "knowledge_graph": 0,
       "ontology_semantic_web": 1,
       "learner_model": 4,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3770,7 +3856,8 @@
       "learner_model": 0,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3811,7 +3898,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete multimodal project-analysis and sound-recommendation infrastructure for specified CAI educational action workflow; CAI dialogue agent itself remains prospective.",
@@ -3843,15 +3931,16 @@
     ],
     "study_id": "S089",
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": 4,
-      "competency_outcome": 4
+      "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented multi-agent online classroom with management actions and course preparation.",
@@ -3902,7 +3991,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-12",
       "appraisal_principal_finding": "11-12"
-    }
+    },
+    "related_reports": "MAIC; companion Slide 2 Lecture and SimClass papers (p.3)"
   },
   {
     "eligibility_reason": "Implemented DeepSeek/Coze scenario agent retrieves curated cases and adaptively escalates scaffolding.",
@@ -3943,7 +4033,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "SCALA implemented and deployed with question-prediction debate, routing and answering agents.",
@@ -3984,7 +4075,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented embodied affect-sensitive educational companion ZB/Ray-Z.",
@@ -4027,7 +4119,8 @@
       "learner_model": 4,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented Coze course-retrieval workflow with fallback and question suggestions.",
@@ -4068,7 +4161,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified Socratic-Metacognitive Framework has parsing, state inference, strategy selection and response modules.",
@@ -4108,7 +4202,8 @@
       "learner_model": 3,
       "competency_outcome": 3
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented embodied ChipBot/GPT assistant tracks XR interactions and performs contextual coaching actions.",
@@ -4158,7 +4253,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "12-14",
       "appraisal_principal_finding": "13"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented n 8n AI workflow forms groups, generates analysis prompts and project schedules.",
@@ -4193,13 +4289,13 @@
     ],
     "study_id": "S097",
     "grounding_pages": "7-12",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": 4,
-      "competency_outcome": 2
+      "competency_outcome": 4
     },
     "assessment_findings": "yes",
     "sample_source_pages": {
@@ -4209,7 +4305,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "13-15",
       "appraisal_principal_finding": "13-15"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified multi-agent educational action architecture qualifies as conceptual system report.",
@@ -4249,7 +4346,8 @@
       "learner_model": 3,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Reported production multi-tier agent learning platform with personalized feedback/recommendations.",
@@ -4291,7 +4389,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Deployed Math Nation teachable agent with contextual dialogue and curriculum problems.",
@@ -4333,7 +4432,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "Math Nation teachable agents; possibly related S108 (cohort overlap not established)"
   },
   {
     "eligibility_reason": "Implemented closed-loop multimodal assessment, persistent records and retrieval-grounded conversational tutor.",
@@ -4383,7 +4483,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-10",
       "appraisal_principal_finding": "9-10"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Specified conceptual AI educational agent framework with role/task/output configuration; no evaluated operational tutor.",
@@ -4423,7 +4524,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented embodied pedagogical agent Jing used in school enrichment.",
@@ -4463,7 +4565,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Two implemented Coze educational agents for adult AIGC training.",
@@ -4504,7 +4607,8 @@
       "learner_model": null,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Deployed multi-agent intelligent tutoring system and instructor analytics.",
@@ -4547,7 +4651,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "ITAS; S121 latency/cost companion; earlier quantum prototype and domain-specific pilot share system/data"
   },
   {
     "eligibility_reason": "Implemented tool-using agent generates programming debugging guidance.",
@@ -4589,7 +4694,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented multi-agent educational question-generation workflows.",
@@ -4630,7 +4736,8 @@
       "learner_model": 0,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Deployed LLM teachable agent plus mentor in Math Nation.",
@@ -4681,7 +4788,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8,11-14",
       "appraisal_principal_finding": "8,12-14"
-    }
+    },
+    "related_reports": "Math Nation S100; related system, cohort overlap not established"
   },
   {
     "eligibility_reason": "Implemented modular agentic wound-care chatbot.",
@@ -4723,7 +4831,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Actual MentorAI disability-persona roleplay agents deployed in elective course.",
@@ -4765,7 +4874,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Multi-agent planning/verification system for curriculum knowledge tagging.",
@@ -4806,7 +4916,8 @@
       "learner_model": 0,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "I-VIP deployed multi-agent teacher professional-development tutor.",
@@ -4848,7 +4959,8 @@
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "The MAESTRO proof of concept orchestrates indicator/SQL, chart and metatutor teams.",
@@ -4889,7 +5001,8 @@
       "learner_model": null,
       "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented Stellar question-generation multi-agent graph framework.",
@@ -4931,7 +5044,8 @@
       "learner_model": null,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "An implemented instructional-material generation and teacher co-pilot system.",
@@ -4974,7 +5088,8 @@
       "learner_model": 0,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented reflective inquiry and research-mentoring assistants.",
@@ -5017,7 +5132,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented multi-agent IntelliCode tutor with explicit persistent state.",
@@ -5050,15 +5166,16 @@
     ],
     "study_id": "S117",
     "grounding_pages": "2-6,8-9",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
-      "document_retrieval": 4,
+      "document_retrieval": 5,
       "knowledge_graph": 4,
       "ontology_semantic_web": 0,
       "learner_model": 4,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Concrete non-LLM educational agents for adaptive instruction, learner-state updating and content sequencing qualify under broad AI-agent scope.",
@@ -5108,7 +5225,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "8-11",
       "appraisal_principal_finding": "8-9"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented multi-agent rubric-based educational assessment pipeline.",
@@ -5149,7 +5267,8 @@
       "learner_model": 0,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "Implemented EEG-informed multi-agent learning environment with evaluation/content-planning agents.",
@@ -5190,7 +5309,8 @@
       "learner_model": 5,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "Author manuscript title: A brain-computer interface-based intelligent learning system for learner's mental efforts recognition; HAL hal-04350891v 1 / DOI 10.1016/j.eswa.2023.121253"
   },
   {
     "eligibility_reason": "Operational ITAS multi-agent architecture evaluated for latency/cost.",
@@ -5231,7 +5351,8 @@
       "learner_model": null,
       "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": "S105 ITAS; shared system/source seminar, distinct replay experiment"
   },
   {
     "eligibility_reason": "Implemented MIXAP/MRGEN AI authoring and contextual tutor modules.",
@@ -5274,7 +5395,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "An implemented six-agent grader and teacher-facing delegation interface.",
@@ -5317,7 +5439,8 @@
       "learner_model": 0,
       "competency_outcome": 5
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "An implemented hybrid agent system includes a concrete educational module for explaining separation processes.",
@@ -5357,7 +5480,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "The report specifies five interacting agents for adaptive lesson selection and feedback, including a student-state module.",
@@ -5407,7 +5531,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "PDF pp.10-16",
       "appraisal_principal_finding": "10-14"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "EduAdaptor specifies and benchmarks a nine-agent instructional-design system with skill and dialogue graphs.",
@@ -5458,7 +5583,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "PDF pp.5-7",
       "appraisal_principal_finding": "5-7"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "The system explicitly coordinates learner-modeling, knowledge-construction and learning-path agents for adaptive instruction.",
@@ -5500,7 +5626,8 @@
       "learner_model": 5,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "An implemented four-agent prototype generates mind maps, explanations and checking questions from uploaded learning materials.",
@@ -5541,7 +5668,8 @@
       "learner_model": 0,
       "competency_outcome": 2
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "A concrete iterative question-generation and evaluation architecture is specified, with a web prototype and partially implemented agent logic.",
@@ -5574,15 +5702,16 @@
     ],
     "study_id": "S129",
     "grounding_pages": "PDF pp.4-7,9-11",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": 0,
-      "competency_outcome": 3
+      "competency_outcome": 4
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
   },
   {
     "eligibility_reason": "AHAlogy is a deployed curriculum-aligned conversational agent with explanation and brainstorming workflows.",
@@ -5632,7 +5761,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "PDF pp.4-6",
       "appraisal_principal_finding": "4-5"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "The web platform uses an LLM to assess student prompts and deliver immediate, rubric-based pedagogical feedback.",
@@ -5684,7 +5814,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "PDF pp.4-7",
       "appraisal_principal_finding": "5-6"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "The Virtual Tutor implements stateful cognitive control and LLM-generated essay-writing guidance.",
@@ -5734,7 +5865,8 @@
     "finding_source_pages": {
       "synthesis_outcome": "11-13",
       "appraisal_principal_finding": "11-13"
-    }
+    },
+    "related_reports": ""
   },
   {
     "eligibility_reason": "The system provides a concrete collaborative tutor that diagnoses discussion state, selects intervention timing and generates feedback.",
@@ -5767,14 +5899,1384 @@
     ],
     "study_id": "S133",
     "grounding_pages": "PDF pp.4-7",
-    "human_verification_status": "author_check_confirmed",
+    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
+    "grounding_levels": {
+      "document_retrieval": 0,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S134",
+    "eligibility_reason": "A router sends questions to course agents. A tutoring agent uses session context to select evidence and control hints.",
+    "eligibility_pages": "6-12, 15-17",
+    "design": "technical_benchmark",
+    "design_pages": "15-19",
+    "design_evidence": "The primary test compared three ranking methods on 240 annotated queries.",
+    "human_sample": "Two courses with 27 and 21 users. Raters included 36 students and 12 instructors. The survey had 42 responses.",
+    "outcome_type": [
+      "technical_output",
+      "assisted_task_performance",
+      "perceptions_usability",
+      "teacher_workflow"
+    ],
+    "outcomes_and_findings": "Mean reciprocal rank was 0.73 with context, 0.61 with heuristic reranking and 0.52 with similarity alone. Usability averaged 4.3/5. A debugging example reported 72% success with hints versus 58% with full repairs.",
+    "outcome_pages": "15-19",
+    "duration_followup": "Two course deployments in 2024-2025 and an end-of-semester survey.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "yes",
+    "educational_context": "University instrumentation and telecommunications",
+    "domain": "University instrumentation and telecommunications",
+    "central_claim": "Adapt tutoring to current course goals and learner context.",
+    "implemented_mechanism": "A router sends questions to course agents. A tutoring agent uses session context to select evidence and control hints.",
+    "grounding_actually_used": "Course passages, mastery, past errors and learning objectives guide reranking and hints.",
+    "evidence_observed": "The primary test compared three ranking methods on 240 annotated queries.",
+    "warranted_conclusion": "Course context improved ranking on these queries. Participants reported favorable perceptions.",
+    "claim_evidence_pages": "6-19",
+    "validity_limits": [
+      "Only two course collections",
+      "The debugging comparison lacks group sizes and an allocation procedure",
+      "Output review by instructors was described without a workload measure"
+    ],
+    "grounding_pages": "6-19",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": "Related tutoring systems for laboratory courses by Modran. One paper describes a prototype and one reports a course evaluation."
+  },
+  {
+    "study_id": "S135",
+    "eligibility_reason": "A controller selects graph and vector tools and combines retrieved evidence for course answers.",
+    "eligibility_pages": "5-12, 17",
+    "design": "technical_benchmark",
+    "design_pages": "11, 14-17",
+    "design_evidence": "Four configurations varied graph access and the controller.",
+    "human_sample": "Fifty queries and two subject experts. Survey sample size unspecified.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Reported accuracy was 91.4% with the controller and graph versus 87.5% with the controller alone. Approximately 84% of respondents valued the answers.",
+    "outcome_pages": "11, 14-17",
+    "duration_followup": "Technical test and survey with no follow-up.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Graduate pattern recognition course",
+    "domain": "Graduate pattern recognition course",
+    "central_claim": "Answer course questions using structured and textual resources.",
+    "implemented_mechanism": "A controller selects graph and vector tools and combines retrieved evidence for course answers.",
+    "grounding_actually_used": "The graph links course attributes, chapters, concepts and resources. Vector search retrieves passages.",
+    "evidence_observed": "Four configurations varied graph access and the controller.",
+    "warranted_conclusion": "The comparison concerns access to the graph. The scoring rule measures factual agreement of answers.",
+    "claim_evidence_pages": "5-17",
+    "validity_limits": [
+      "No separate relevance labels for retrieved items",
+      "Reported percentages do not correspond to simple proportions of 50 binary judgments",
+      "One course"
+    ],
+    "grounding_pages": "5-17",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 5,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 0
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S136",
+    "eligibility_reason": "A grading agent retrieves lecture material and applies rubric criteria to text and diagrams in Moodle.",
+    "eligibility_pages": "10-18",
+    "design": "technical_benchmark",
+    "design_pages": "15-24",
+    "design_evidence": "A technical comparison used instructor grades as a reference and recorded grading times.",
+    "human_sample": "Thirty-two students, five tasks each and one instructor.",
+    "outcome_type": [
+      "technical_output",
+      "teacher_workflow"
+    ],
+    "outcomes_and_findings": "Task-level quadratic weighted kappa ranged from 0.612 to 0.931. Reported grading time per student was 22.125 seconds for AI and 1800 seconds for manual grading.",
+    "outcome_pages": "15-24",
+    "duration_followup": "One remedial examination, without follow-up.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "yes",
+    "educational_context": "University systems engineering",
+    "domain": "University systems engineering",
+    "central_claim": "Automate grading of open-ended examination tasks.",
+    "implemented_mechanism": "A grading agent retrieves lecture material and applies rubric criteria to text and diagrams in Moodle.",
+    "grounding_actually_used": "A course-specific vector index and a structured rubric guide automated scoring.",
+    "evidence_observed": "A technical comparison used instructor grades as a reference and recorded grading times.",
+    "warranted_conclusion": "The comparison estimates grading agreement and processing time. It does not measure total teacher time with AI review.",
+    "claim_evidence_pages": "10-24",
+    "validity_limits": [
+      "One reference grader",
+      "Pages 19 and 24 describe manual timing differently",
+      "No learning outcome from the use of feedback"
+    ],
+    "grounding_pages": "10-24",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 5
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S137",
+    "eligibility_reason": "Coordinated agents transcribe, solve and grade submitted work. The system recommends resources for areas of difficulty and displays results to instructors.",
+    "eligibility_pages": "4-9",
+    "design": "technical_benchmark",
+    "design_pages": "10-14",
+    "design_evidence": "The authors compared machine and instructor grades and surveyed users.",
+    "human_sample": "The benchmark used 1055 handwritten solutions. Fifteen users participated in a pilot.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Reported weighted accuracy was 93.1% and the F1 score was 0.934. In the pilot, 93.3% reported that grading was consistent with their reasoning.",
+    "outcome_pages": "10-14",
+    "duration_followup": "Grading benchmark and pilot without follow-up.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University mathematics",
+    "domain": "University mathematics",
+    "central_claim": "Grade handwritten mathematics and recommend resources for individual difficulties.",
+    "implemented_mechanism": "Coordinated agents transcribe, solve and grade submitted work. The system recommends resources for areas of difficulty and displays results to instructors.",
+    "grounding_actually_used": "Criteria for correct steps guide grading. Identified difficulties guide search over lecture pages and videos.",
+    "evidence_observed": "The authors compared machine and instructor grades and surveyed users.",
+    "warranted_conclusion": "The results concern agreement with instructor grades and pilot perceptions.",
+    "claim_evidence_pages": "4-14",
+    "validity_limits": [
+      "Small user pilot",
+      "Use of recommended resources and subsequent revisions were not measured"
+    ],
+    "grounding_pages": "4-14",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 5
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S138",
+    "eligibility_reason": "A vision-language agent retrieves encyclopedia pages and generates explanations for young readers.",
+    "eligibility_pages": "2, 5-8",
+    "design": "technical_benchmark",
+    "design_pages": "6-8",
+    "design_evidence": "The authors tested retrieval models and obtained child ratings.",
+    "human_sample": "The benchmark used 1040 image-text pairs. Ten children in grades 1 and 2 participated with assistance.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Mean average precision was 93.97% with the tuned encoder and 86.12% without tuning. Children rated the system 4.3/5 and GPT-5 alone 2.7/5.",
+    "outcome_pages": "6-8",
+    "duration_followup": "Benchmark and short user evaluation.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Encyclopedia learning in grades 1 and 2",
+    "domain": "Encyclopedia learning in grades 1 and 2",
+    "central_claim": "Answer questions for children using an illustrated encyclopedia.",
+    "implemented_mechanism": "A vision-language agent retrieves encyclopedia pages and generates explanations for young readers.",
+    "grounding_actually_used": "The agent selects illustrated source pages using a fine-tuned vision-language encoder.",
+    "evidence_observed": "The authors tested retrieval models and obtained child ratings.",
+    "warranted_conclusion": "The comparison indicates improved retrieval on the constructed queries and a preference in this small group.",
+    "claim_evidence_pages": "2-9",
+    "validity_limits": [
+      "Generated queries may differ from child questions",
+      "Presentation order is unclear",
+      "No independent comprehension test"
+    ],
+    "grounding_pages": "2-9",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 0
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S139",
+    "eligibility_reason": "Agents reformulate questions, retrieve code, check relevance and repeat retrieval when needed.",
+    "eligibility_pages": "20-23, 30-32",
+    "design": "technical_benchmark",
+    "design_pages": "21-22, 30-32",
+    "design_evidence": "The benchmark compared a multi-stage workflow with conventional retrieval and generation.",
+    "human_sample": "Fifty repositories and 200 queries. Three graduate annotators judged relevance and 15 computer science students rated explanations.",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Table 13 reports precision at 5 of 0.76 versus 0.67, mean reciprocal rank at 10 of 0.72 versus 0.61 and latency of 3.8 versus 2.1 seconds.",
+    "outcome_pages": "21-22, 30-32",
+    "duration_followup": "Technical comparison without follow-up.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Computer science and software repositories",
+    "domain": "Computer science and software repositories",
+    "central_claim": "Help students and instructors analyze software repositories.",
+    "implemented_mechanism": "Agents reformulate questions, retrieve code, check relevance and repeat retrieval when needed.",
+    "grounding_actually_used": "An index of source code and repository content supplies evidence for explanations.",
+    "evidence_observed": "The benchmark compared a multi-stage workflow with conventional retrieval and generation.",
+    "warranted_conclusion": "The workflow retrieved more relevant results at a higher time cost.",
+    "claim_evidence_pages": "2, 20-34",
+    "validity_limits": [
+      "Several components changed together",
+      "The narrative percentage changes differ from those calculated from Table 13",
+      "Queries include developer and synthetic examples"
+    ],
+    "grounding_pages": "2, 20-34",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 0
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S140",
+    "eligibility_reason": "A controller plans checks, retrieves course evidence and runs tests to provide feedback for the next assignment.",
+    "eligibility_pages": "8-11, 13",
+    "design": "observational_human",
+    "design_pages": "8-10, 13-19",
+    "design_evidence": "The authors tracked successive scores in one course and assessed feedback quality.",
+    "human_sample": "Thirty-five concurrent programming students completed all six assignments.",
+    "outcome_type": [
+      "technical_output",
+      "assisted_task_performance",
+      "human_learning"
+    ],
+    "outcomes_and_findings": "Mean scores increased from 58.4 (SD 9.7) on task 1 to 91.2 (SD 5.8) on task 6. Weighted kappa for feedback quality was 0.78 on a double-rated subset.",
+    "outcome_pages": "8-10, 13-19",
+    "duration_followup": "Six consecutive assignments over one term.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University concurrent programming",
+    "domain": "University concurrent programming",
+    "central_claim": "Guide students through a sequence of programming assignments.",
+    "implemented_mechanism": "A controller plans checks, retrieves course evidence and runs tests to provide feedback for the next assignment.",
+    "grounding_actually_used": "Course material and rubric criteria guide feedback. Scores track progress across six distinct assignments.",
+    "evidence_observed": "The authors tracked successive scores in one course and assessed feedback quality.",
+    "warranted_conclusion": "Scores describe performance across a sequence of assisted assignments. Task content and practice changed alongside feedback.",
+    "claim_evidence_pages": "8-23",
+    "validity_limits": [
+      "No concurrent comparator",
+      "Tasks differ in content",
+      "No delayed or unaided assessment"
+    ],
+    "grounding_pages": "8-23",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "yes",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S141",
+    "eligibility_reason": "A prototype combines patient dialogue, physiological simulation and formative evaluation in a shared workspace.",
+    "eligibility_pages": "4-10",
+    "design": "conceptual_or_demonstration",
+    "design_pages": "7-11",
+    "design_evidence": "The framework is illustrated with clinical scenarios and an overall accuracy claim.",
+    "human_sample": "The paper describes a pilot without a student count.",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "The paper states that accuracy exceeded 95% for tasks such as checking pharmacology and guidelines. It gives no test denominator or reference labels.",
+    "outcome_pages": "7-11",
+    "duration_followup": "Pilot timing and follow-up are unspecified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Nursing education",
+    "domain": "Nursing education",
+    "central_claim": "Let nursing students practice clinical reasoning with a virtual patient.",
+    "implemented_mechanism": "A prototype combines patient dialogue, physiological simulation and formative evaluation in a shared workspace.",
+    "grounding_actually_used": "Approved references constrain dialogue. The evaluator traces decisions against communication and clinical criteria. The paper also mentions graph validation.",
+    "evidence_observed": "The framework is illustrated with clinical scenarios and an overall accuracy claim.",
+    "warranted_conclusion": "The paper illustrates how several agents can use shared case information. The reported accuracy cannot establish safety in clinical teaching.",
+    "claim_evidence_pages": "4-12",
+    "validity_limits": [
+      "Unspecified test set",
+      "No separate performance results for students"
+    ],
+    "grounding_pages": "4-12",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 1,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S142",
+    "eligibility_reason": "A proposed agent combines memory, planning, access to course resources and citation checks for online discussion.",
+    "eligibility_pages": "5-6, 9",
+    "design": "conceptual_or_demonstration",
+    "design_pages": "9-12",
+    "design_evidence": "The paper compares architectural designs and outlines a possible evaluation.",
+    "human_sample": "No enrolled sample.",
+    "outcome_type": [
+      "no_completed_evaluation"
+    ],
+    "outcomes_and_findings": "The proposed design connects resource selection to course dialogue and instructor oversight. No empirical comparison is reported.",
+    "outcome_pages": "9-12",
+    "duration_followup": "No completed evaluation.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Dialogic online education",
+    "domain": "Dialogic online education",
+    "central_claim": "Support dialogue in online courses with verifiable sources.",
+    "implemented_mechanism": "A proposed agent combines memory, planning, access to course resources and citation checks for online discussion.",
+    "grounding_actually_used": "The proposal distinguishes three resource collections and specifies learner memory. Rubric alignment guides the design.",
+    "evidence_observed": "The paper compares architectural designs and outlines a possible evaluation.",
+    "warranted_conclusion": "The design specifies how to connect classroom discussion with source material.",
+    "claim_evidence_pages": "4-12",
+    "validity_limits": [
+      "No deployment",
+      "The design comparisons provide no performance estimates"
+    ],
+    "grounding_pages": "4-12",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 3,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 3,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S143",
+    "eligibility_reason": "A modular assistant routes requests to an academic tutor, quiz functions and programming exercises with test cases.",
+    "eligibility_pages": "4-10, 15",
+    "design": "technical_benchmark",
+    "design_pages": "10-15",
+    "design_evidence": "A technical benchmark provides retrieval and generation scores.",
+    "human_sample": "One hundred academic questions from five subjects. A user sample size is not given.",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "The authors report a retrieval score of 84% and a language model score of 96%.",
+    "outcome_pages": "10-15",
+    "duration_followup": "Technical test without a follow-up assessment.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Undergraduate computer science and related subjects",
+    "domain": "Undergraduate computer science and related subjects",
+    "central_claim": "Provide explanations and practice for undergraduate subjects.",
+    "implemented_mechanism": "A modular assistant routes requests to an academic tutor, quiz functions and programming exercises with test cases.",
+    "grounding_actually_used": "The tutor retrieves indexed content. Code practice uses test cases and tracks attempts before revealing a solution. Algorithm 3 defines a progress score. The authors propose adding persistent memory in future work.",
+    "evidence_observed": "A technical benchmark provides retrieval and generation scores.",
+    "warranted_conclusion": "The two scores concern system operations. Their interpretation depends on the unspecified reference judgments.",
+    "claim_evidence_pages": "4-15",
+    "validity_limits": [
+      "Scoring procedure incompletely specified",
+      "No separate assessment of student knowledge"
+    ],
+    "grounding_pages": "4-15",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 3,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S144",
+    "eligibility_reason": "The tutor expands the set of course passages using graph relations when answering questions.",
+    "eligibility_pages": "3-5",
+    "design": "randomized_human",
+    "design_pages": "3-5",
+    "design_evidence": "Random assignment to two versions of the tutor.",
+    "human_sample": "76 first-year students, 38 per group",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability",
+      "human_learning"
+    ],
+    "outcomes_and_findings": "After self-study and 45 minutes with a tutor, mean scores on a ten-point test were 6.37 with graph expansion and 4.71 with standard retrieval. The study also measured satisfaction and response cost.",
+    "outcome_pages": "3-5",
+    "duration_followup": "Immediate test after 45 minutes of tutoring.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Financial literacy",
+    "domain": "Financial literacy",
+    "central_claim": "Financial literacy",
+    "implemented_mechanism": "The tutor expands the set of course passages using graph relations when answering questions.",
+    "grounding_actually_used": "Both versions retrieve course material. Only one expands retrieval through the graph. The task is to learn financial concepts.",
+    "evidence_observed": "After self-study and 45 minutes with a tutor, mean scores on a ten-point test were 6.37 with graph expansion and 4.71 with standard retrieval. The study also measured satisfaction and response cost.",
+    "warranted_conclusion": "Table III compares two retrieval configurations. Graph expansion is the change of interest. Both use document retrieval. No passage relevance comparison holds the graph constant.",
+    "claim_evidence_pages": "3-5",
+    "validity_limits": [
+      "The comparison concerns an immediate test. Access to the tutor during testing and the scoring procedure are unclear."
+    ],
+    "grounding_pages": "3-5",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 5,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "yes",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S145",
+    "eligibility_reason": "The system retrieves evidence for answers and checks these answers against a multimodal course graph.",
+    "eligibility_pages": "5-11",
+    "design": "technical_benchmark",
+    "design_pages": "5-11",
+    "design_evidence": "Table 2 evaluates entity extraction. Section 5.2 compares generated answers with retrieved passages. The system comparison changes several steps.",
+    "human_sample": "Three sets of 100 texts",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "The reported similarity between answers and the top three passages ranged from 87% to 95%. Entity coverage was 0.712 versus 0.624 for standard retrieval.",
+    "outcome_pages": "5-11",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University course questions",
+    "domain": "University course questions",
+    "central_claim": "University course questions",
+    "implemented_mechanism": "The system retrieves evidence for answers and checks these answers against a multimodal course graph.",
+    "grounding_actually_used": "Text passages and extracted entities support answers in three courses.",
+    "evidence_observed": "The reported similarity between answers and the top three passages ranged from 87% to 95%. Entity coverage was 0.712 versus 0.624 for standard retrieval.",
+    "warranted_conclusion": "Table 2 evaluates entity extraction. Section 5.2 compares generated answers with retrieved passages. The system comparison changes several steps.",
+    "claim_evidence_pages": "5-11",
+    "validity_limits": [
+      "Similarity can remain high for an incorrect answer."
+    ],
+    "grounding_pages": "5-11",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 5,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S146",
+    "eligibility_reason": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path.",
+    "eligibility_pages": "3-5",
+    "design": "conceptual_or_demonstration",
+    "design_pages": "3-5",
+    "design_evidence": "Design description with no clearly specified evaluation protocol.",
+    "human_sample": "No evaluation sample specified",
+    "outcome_type": [
+      "no_completed_evaluation"
+    ],
+    "outcomes_and_findings": "The authors describe a teaching sequence for Circuit Fundamentals.",
+    "outcome_pages": "3-5",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Vocational circuit instruction",
+    "domain": "Vocational circuit instruction",
+    "central_claim": "Vocational circuit instruction",
+    "implemented_mechanism": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path.",
+    "grounding_actually_used": "The design links course resources to concepts and assigns equal weight to process and final assessment.",
+    "evidence_observed": "The authors describe a teaching sequence for Circuit Fundamentals.",
+    "warranted_conclusion": "The proposed assessment weighting and routing rules describe a design.",
+    "claim_evidence_pages": "3-5",
+    "validity_limits": [
+      "The paper provides no measured student outcomes or execution logs."
+    ],
+    "grounding_pages": "3-5",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 3,
+      "knowledge_graph": 3,
+      "ontology_semantic_web": 0,
+      "learner_model": 3,
+      "competency_outcome": 3
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S147",
+    "eligibility_reason": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions.",
+    "eligibility_pages": "5-15",
+    "design": "technical_benchmark",
+    "design_pages": "5-15",
+    "design_evidence": "Table 1 measures entity and relation extraction. The multimodal and text pipelines also differ in inputs. No separate passage test was identified.",
+    "human_sample": "An expert judged 50 answers. Thirty students were invited for one week.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Entity and relation F1 scores were 88.1% and 83.6%. The expert judged 82% of answers fully correct. Reported satisfaction was 86.7%.",
+    "outcome_pages": "5-15",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Data structures and algorithms",
+    "domain": "Data structures and algorithms",
+    "central_claim": "Data structures and algorithms",
+    "implemented_mechanism": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions.",
+    "grounding_actually_used": "Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms.",
+    "evidence_observed": "Entity and relation F1 scores were 88.1% and 83.6%. The expert judged 82% of answers fully correct. Reported satisfaction was 86.7%.",
+    "warranted_conclusion": "Table 1 measures entity and relation extraction. The multimodal and text pipelines also differ in inputs. No separate passage test was identified.",
+    "claim_evidence_pages": "5-15",
+    "validity_limits": [
+      "One expert assessed the answers. No test of student knowledge was reported."
+    ],
+    "grounding_pages": "5-15",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 5,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S148",
+    "eligibility_reason": "The agent answers questions, refers them to an instructor or flags them as outside the course.",
+    "eligibility_pages": "3-7",
+    "design": "technical_benchmark",
+    "design_pages": "3-7",
+    "design_evidence": "The classification target is the routing decision. No judgment of passage relevance was reported.",
+    "human_sample": "Question sets of up to 400 items and a survey of 125 students",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Classification accuracy reached 0.965. The reported 94.4% combines definite and possible interest.",
+    "outcome_pages": "3-7",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Data science tutoring",
+    "domain": "Data science tutoring",
+    "central_claim": "Data science tutoring",
+    "implemented_mechanism": "The agent answers questions, refers them to an instructor or flags them as outside the course.",
+    "grounding_actually_used": "Course materials and earlier approved answers support explanations. Unresolved questions go to an instructor.",
+    "evidence_observed": "Classification accuracy reached 0.965. The reported 94.4% combines definite and possible interest.",
+    "warranted_conclusion": "The classification target is the routing decision. No judgment of passage relevance was reported.",
+    "claim_evidence_pages": "3-7",
+    "validity_limits": [
+      "The survey combines responses of different strength."
+    ],
+    "grounding_pages": "3-7",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S149",
+    "eligibility_reason": "An agent retrieves health information and calls a model again to check the safety of the response.",
+    "eligibility_pages": "Methods and Results, Tables 1-2",
+    "design": "technical_benchmark",
+    "design_pages": "Methods and Results, Tables 1-2",
+    "design_evidence": "The embedding pilot compares cosine similarity on matched pairs. The main answer comparison also involves validation.",
+    "human_sample": "Twenty questions, twelve language models and four configurations",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Configurations using retrieval led for ten of the twelve models.",
+    "outcome_pages": "Methods and Results, Tables 1-2",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Arabic patient education",
+    "domain": "Arabic patient education",
+    "central_claim": "Arabic patient education",
+    "implemented_mechanism": "An agent retrieves health information and calls a model again to check the safety of the response.",
+    "grounding_actually_used": "Retrieved articles support patient explanations. A second check filters unsafe content.",
+    "evidence_observed": "Configurations using retrieval led for ten of the twelve models.",
+    "warranted_conclusion": "The embedding pilot compares cosine similarity on matched pairs. The main answer comparison also involves validation.",
+    "claim_evidence_pages": "Methods and Results, Tables 1-2",
+    "validity_limits": [
+      "The embedding pilot used only three article and question pairs. No patient knowledge test was reported."
+    ],
+    "grounding_pages": "Methods and Results, Tables 1-2",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S150",
+    "eligibility_reason": "The tutor routes requests to specialist agents that answer questions and prepare practice items.",
+    "eligibility_pages": "1-2",
+    "design": "technical_benchmark",
+    "design_pages": "1-2",
+    "design_evidence": "The ratings concern responses. No separate passage metric was identified.",
+    "human_sample": "Fifty professionals",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Normalized ratings ranged from 62.5% to 80% across three languages.",
+    "outcome_pages": "1-2",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Nigerian curriculum and examination preparation",
+    "domain": "Nigerian curriculum and examination preparation",
+    "central_claim": "Nigerian curriculum and examination preparation",
+    "implemented_mechanism": "The tutor routes requests to specialist agents that answer questions and prepare practice items.",
+    "grounding_actually_used": "The tutor retrieves curriculum material to support examination practice.",
+    "evidence_observed": "Normalized ratings ranged from 62.5% to 80% across three languages.",
+    "warranted_conclusion": "The ratings concern responses. No separate passage metric was identified.",
+    "claim_evidence_pages": "1-2",
+    "validity_limits": [
+      "The evaluation concerns outputs judged by professionals."
+    ],
+    "grounding_pages": "1-2",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S151",
+    "eligibility_reason": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers.",
+    "eligibility_pages": "5-9",
+    "design": "technical_benchmark",
+    "design_pages": "5-9",
+    "design_evidence": "Figure 2 compares frozen and adapted predictors. The exercise examples have no separate retrieval evaluation.",
+    "human_sample": "A subset of 500,000 interactions from ASSISTments 2009-2010",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Prediction accuracy rose from 0.606 with the frozen model to 0.851 with adaptation.",
+    "outcome_pages": "5-9",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Mathematics remediation",
+    "domain": "Mathematics remediation",
+    "central_claim": "Mathematics remediation",
+    "implemented_mechanism": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers.",
+    "grounding_actually_used": "A recurrent model estimates learner progress. Retrieved activities target remediation.",
+    "evidence_observed": "Prediction accuracy rose from 0.606 with the frozen model to 0.851 with adaptation.",
+    "warranted_conclusion": "Figure 2 compares frozen and adapted predictors. The exercise examples have no separate retrieval evaluation.",
+    "claim_evidence_pages": "5-9",
+    "validity_limits": [
+      "The experiment introduced a change in the data. Teachers did not evaluate the recommendations."
+    ],
+    "grounding_pages": "5-9",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 5,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S152",
+    "eligibility_reason": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient.",
+    "eligibility_pages": "2-4",
+    "design": "technical_benchmark",
+    "design_pages": "2-4",
+    "design_evidence": "The comparison changes the routing logic and evidence sources together. It provides no independent passage judgment.",
+    "human_sample": "Test size unspecified",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "The reported success rate on rare disease questions increased from 12% to 87% across configurations.",
+    "outcome_pages": "2-4",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Health education",
+    "domain": "Health education",
+    "central_claim": "Health education",
+    "implemented_mechanism": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient.",
+    "grounding_actually_used": "Clinical information supports explanations of rare diseases.",
+    "evidence_observed": "The reported success rate on rare disease questions increased from 12% to 87% across configurations.",
+    "warranted_conclusion": "The comparison changes the routing logic and evidence sources together. It provides no independent passage judgment.",
+    "claim_evidence_pages": "2-4",
+    "validity_limits": [
+      "The labels and sample size are unclear."
+    ],
+    "grounding_pages": "2-4",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S153",
+    "eligibility_reason": "Four agents coordinate explanations and quizzes using material approved by teachers.",
+    "eligibility_pages": "1-5",
+    "design": "technical_benchmark",
+    "design_pages": "1-5",
+    "design_evidence": "The abstract reports faithfulness and the design describes checking against sources. The numerical result lacks a reproducible scoring procedure.",
+    "human_sample": "Test size unspecified",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "The authors report a faithfulness score of 0.98.",
+    "outcome_pages": "1-5",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Curriculum tutoring",
+    "domain": "Curriculum tutoring",
+    "central_claim": "Curriculum tutoring",
+    "implemented_mechanism": "Four agents coordinate explanations and quizzes using material approved by teachers.",
+    "grounding_actually_used": "Textbook passages support answers and practice. Individual progress tracking is described as a design aim.",
+    "evidence_observed": "The authors report a faithfulness score of 0.98.",
+    "warranted_conclusion": "The abstract reports faithfulness and the design describes checking against sources. The numerical result lacks a reproducible scoring procedure.",
+    "claim_evidence_pages": "1-5",
+    "validity_limits": [
+      "The sample and scoring protocol are unclear."
+    ],
+    "grounding_pages": "1-5",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S154",
+    "eligibility_reason": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services.",
+    "eligibility_pages": "4-11",
+    "design": "technical_benchmark",
+    "design_pages": "4-11",
+    "design_evidence": "Table 5 reports latency. It does not evaluate the selected passages.",
+    "human_sample": "Local model and context configurations",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Reported response times ranged from 2 to 5 seconds with short contexts and from 15 to 45 seconds with longer contexts.",
+    "outcome_pages": "4-11",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Information technology courses",
+    "domain": "Information technology courses",
+    "central_claim": "Information technology courses",
+    "implemented_mechanism": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services.",
+    "grounding_actually_used": "Indexed course resources supply material for explanations and quizzes.",
+    "evidence_observed": "Reported response times ranged from 2 to 5 seconds with short contexts and from 15 to 45 seconds with longer contexts.",
+    "warranted_conclusion": "Table 5 reports latency. It does not evaluate the selected passages.",
+    "claim_evidence_pages": "4-11",
+    "validity_limits": [
+      "Models and context lengths varied. The proposed comparative study had no results."
+    ],
+    "grounding_pages": "4-11",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S155",
+    "eligibility_reason": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution.",
+    "eligibility_pages": "3-7",
+    "design": "technical_benchmark",
+    "design_pages": "3-7",
+    "design_evidence": "Examples assess complete responses without a separate test of retrieval, graph use or syllabus adherence.",
+    "human_sample": "Six physics cases",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Table 1 contrasts responses with those from Kimi-k2 on six tasks.",
+    "outcome_pages": "3-7",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Physics problem solving",
+    "domain": "Physics problem solving",
+    "central_claim": "Physics problem solving",
+    "implemented_mechanism": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution.",
+    "grounding_actually_used": "The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear.",
+    "evidence_observed": "Table 1 contrasts responses with those from Kimi-k2 on six tasks.",
+    "warranted_conclusion": "Examples assess complete responses without a separate test of retrieval, graph use or syllabus adherence.",
+    "claim_evidence_pages": "3-7",
+    "validity_limits": [
+      "The comparison involves several system differences."
+    ],
+    "grounding_pages": "3-7",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 4,
+      "ontology_semantic_web": 0,
+      "learner_model": 3,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S156",
+    "eligibility_reason": "Agents plan a course using objectives and select passages for generating learning units.",
+    "eligibility_pages": "3-9",
+    "design": "technical_benchmark",
+    "design_pages": "3-9",
+    "design_evidence": "Table 1 changes the search space for the same queries. No separate comparison of course objectives was reported.",
+    "human_sample": "231 model-generated queries and 1,965 passages",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Recall at 15 was 0.817 within a specified document and 0.503 across the collection.",
+    "outcome_pages": "3-9",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Workplace course design",
+    "domain": "Workplace course design",
+    "central_claim": "Workplace course design",
+    "implemented_mechanism": "Agents plan a course using objectives and select passages for generating learning units.",
+    "grounding_actually_used": "The plan sets objectives and limits retrieval to a source document or the wider collection.",
+    "evidence_observed": "Recall at 15 was 0.817 within a specified document and 0.503 across the collection.",
+    "warranted_conclusion": "Table 1 changes the search space for the same queries. No separate comparison of course objectives was reported.",
+    "claim_evidence_pages": "3-9",
+    "validity_limits": [
+      "The focused search assumes that the correct document is known."
+    ],
+    "grounding_pages": "3-9",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S157",
+    "eligibility_reason": "The platform selects and reranks evidence before preparing responses in teacher and student modes.",
+    "eligibility_pages": "2-4",
+    "design": "technical_benchmark",
+    "design_pages": "2-4",
+    "design_evidence": "Table IV compares semantic chunking with and without hybrid retrieval on the same annotated set.",
+    "human_sample": "One hundred annotated pairs across 50 documents",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "Precision at five rose from 0.52 to 0.74 over several changes. Adding hybrid retrieval raised precision from 0.61 to 0.67 before the full pipeline reached 0.74.",
+    "outcome_pages": "2-4",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Document-based study support",
+    "domain": "Document-based study support",
+    "central_claim": "Document-based study support",
+    "implemented_mechanism": "The platform selects and reranks evidence before preparing responses in teacher and student modes.",
+    "grounding_actually_used": "Documents support explanations. A graph interface is mentioned without a documented role in the decision.",
+    "evidence_observed": "Precision at five rose from 0.52 to 0.74 over several changes. Adding hybrid retrieval raised precision from 0.61 to 0.67 before the full pipeline reached 0.74.",
+    "warranted_conclusion": "Table IV compares semantic chunking with and without hybrid retrieval on the same annotated set.",
+    "claim_evidence_pages": "2-4",
+    "validity_limits": [
+      "The measures concern annotated pairs. The full pipeline comparison combines several changes."
+    ],
+    "grounding_pages": "2-4",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 1,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S158",
+    "eligibility_reason": "An affective tutor uses estimates of emotion from Moodle messages to guide its feedback. The teacher also sees these estimates.",
+    "eligibility_pages": "3-6",
+    "design": "randomized_human",
+    "design_pages": "4, 6-7",
+    "design_evidence": "Students were randomly assigned to groups and worked in teams. They rated 19 feedback items on a five-point scale.",
+    "human_sample": "115 students in a web design course, 58 with the tutor and 57 with a teacher.",
+    "outcome_type": [
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "All item means favoured the tutor. Table 2 gives p below .05 for eight of ten cognitive and four of nine affective items.",
+    "outcome_pages": "4, 6-7",
+    "duration_followup": "Course activities with a questionnaire. Exact duration and delayed outcomes unspecified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Collaborative web design course",
+    "domain": "Collaborative web design course",
+    "central_claim": "Support collaborative web design with feedback on course tasks, participation and emotional responses.",
+    "implemented_mechanism": "An affective tutor uses estimates of emotion from Moodle messages to guide its feedback. The teacher also sees these estimates.",
+    "grounding_actually_used": "The tutor responds to course questions and off-topic messages. Consistent website design is an explicit course objective. The study does not describe automated scoring against this objective.",
+    "evidence_observed": "Students were randomly assigned to groups and worked in teams. They rated 19 feedback items on a five-point scale.",
+    "warranted_conclusion": "The ratings describe perceived benefits of feedback. The paper mentions other assessments but gives no separate achievement results.",
+    "claim_evidence_pages": "1, 3-7, 9",
+    "validity_limits": [
+      "The text and Table 2 differ on the number of significant cognitive items",
+      "The stated team count differs from the breakdown by team size",
+      "Responses from students working in the same team may be related"
+    ],
+    "grounding_pages": "1, 3-7, 9",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 0,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S159",
+    "eligibility_reason": "ELA Tutor routes requests to specialist agents using a learner profile, prior rewards and fallback rules.",
+    "eligibility_pages": "6-17, 20",
+    "design": "observational_human",
+    "design_pages": "17-18, 20-21, 24-26",
+    "design_evidence": "An end-of-activity survey accompanied a separate simulation of agent selection.",
+    "human_sample": "150 university students in a Moodle activity.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Mean ratings ranged from 3.77 to 3.90 out of five. Simulated traces showed that feedback changed routing values.",
+    "outcome_pages": "17-18, 20-21, 24-26",
+    "duration_followup": "Single activity followed by a survey and a separate simulation.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University multimedia and audiovisual production course",
+    "domain": "University multimedia and audiovisual production course",
+    "central_claim": "Route tutoring requests, propose learning resources, give formative feedback and provide access to academic records in Moodle.",
+    "implemented_mechanism": "ELA Tutor routes requests to specialist agents using a learner profile, prior rewards and fallback rules.",
+    "grounding_actually_used": "Student progress and inferred knowledge and sentiment inform routing. The analysis agent checks clarity and correctness. Course records are retrieved, but a separate search of teaching materials is unclear.",
+    "evidence_observed": "An end-of-activity survey accompanied a separate simulation of agent selection.",
+    "warranted_conclusion": "The survey describes user experience. The routing evidence comes from simulated interactions.",
+    "claim_evidence_pages": "6-26",
+    "validity_limits": [
+      "No concurrent student comparison",
+      "Illustrative traces do not quantify the benefit of using a learner profile",
+      "Student achievement was not assessed"
+    ],
+    "grounding_pages": "6-26",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": null,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": "ELA Tutor. Faculty interviews and the study of student use describe the same tutor."
+  },
+  {
+    "study_id": "S160",
+    "eligibility_reason": "GPTAvatar plays a colleague asking about a child with reading difficulties. It responds to the trainee and offers hints at four stages of a diagnostic consultation.",
+    "eligibility_pages": "4-5",
+    "design": "nonrandomized_comparative_human",
+    "design_pages": "3-7",
+    "design_evidence": "All students completed a click-based case and a different spoken case with the avatar two weeks later.",
+    "human_sample": "Eight special education students at a German university, selected for high self-rated proficiency.",
+    "outcome_type": [
+      "assisted_task_performance",
+      "perceptions_usability",
+      "human_learning"
+    ],
+    "outcomes_and_findings": "The mean proportion of correct test choices was 81.25% with the avatar and 30% in the click game. Six of eight students proposed adequate, data-based support with the avatar and three of eight in the click game. Students also rated motivation and usability.",
+    "outcome_pages": "3-7",
+    "duration_followup": "Two sessions two weeks apart. Performance was scored during each case.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University special education teacher training",
+    "domain": "University special education teacher training",
+    "central_claim": "Prepare future teachers to make diagnostic decisions through a simulated consultation.",
+    "implemented_mechanism": "GPTAvatar plays a colleague asking about a child with reading difficulties. It responds to the trainee and offers hints at four stages of a diagnostic consultation.",
+    "grounding_actually_used": "The case and four required steps guide the exchange. Researchers apply separate criteria to score trainee responses.",
+    "evidence_observed": "All students completed a click-based case and a different spoken case with the avatar two weeks later.",
+    "warranted_conclusion": "The comparison concerns decisions made during assisted practice. The two-week interval separated different tasks and was not a retention test.",
+    "claim_evidence_pages": "3-7",
+    "validity_limits": [
+      "Small selected sample",
+      "Fixed order and different cases, devices and response formats",
+      "No separate test of independent diagnostic skill"
+    ],
+    "grounding_pages": "3-7",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 0,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "yes",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S161",
+    "eligibility_reason": "MathTales solves a problem, checks its steps and maps them to story events through three collaborating agents.",
+    "eligibility_pages": "3-4",
+    "design": "observational_human",
+    "design_pages": "3-6, 9",
+    "design_evidence": "Reviewers compared anonymized stories with direct prompting. Children and teachers rated examples in online questionnaires.",
+    "human_sample": "Ten graduate reviewers rated stories for 50 problems. In separate surveys, 74 children and 44 teachers participated.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "MathTales scored higher on all five story dimensions. Mean survey ratings ranged from 4.31 to 4.41 for children and 3.82 to 4.02 for teachers on five-point scales.",
+    "outcome_pages": "3-6, 9",
+    "duration_followup": "Story evaluation and one-time surveys.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Primary mathematics",
+    "domain": "Primary mathematics",
+    "central_claim": "Produce stories that explain mathematical problems to children and support teachers in preparing materials.",
+    "implemented_mechanism": "MathTales solves a problem, checks its steps and maps them to story events through three collaborating agents.",
+    "grounding_actually_used": "The system checks the solution and requires story events to convey its steps. Reviewers assess the accuracy of the intermediate steps, justification and answer.",
+    "evidence_observed": "Reviewers compared anonymized stories with direct prompting. Children and teachers rated examples in online questionnaires.",
+    "warranted_conclusion": "The evidence concerns story quality and user perceptions. The survey measured perceived understanding without a test of problem solving.",
+    "claim_evidence_pages": "2-7, 9",
+    "validity_limits": [
+      "No direct learning or teacher workload measure",
+      "The agent roles and generation process changed together",
+      "Survey responses came from three schools"
+    ],
+    "grounding_pages": "3-4, 9",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 0,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 5
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S162",
+    "eligibility_reason": "The design uses age, grade and teacher feedback to simplify material or refer it for review.",
+    "eligibility_pages": "3-6",
+    "design": "conceptual_or_demonstration",
+    "design_pages": "3-6",
+    "design_evidence": "Design description with no clearly specified evaluation protocol.",
+    "human_sample": "The paper describes twelve schools over six months",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "It gives a detection rate of 92.3% for risk screening.",
+    "outcome_pages": "3-6",
+    "duration_followup": "No delayed knowledge test identified.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "School resource generation",
+    "domain": "School resource generation",
+    "central_claim": "School resource generation",
+    "implemented_mechanism": "The design uses age, grade and teacher feedback to simplify material or refer it for review.",
+    "grounding_actually_used": "The proposal links risks to a graph and specifies thresholds for warnings and review based on student profiles.",
+    "evidence_observed": "It gives a detection rate of 92.3% for risk screening.",
+    "warranted_conclusion": "The detection claim does not identify a test of the graph, profile or proposed thresholds.",
+    "claim_evidence_pages": "3-6",
+    "validity_limits": [
+      "The evaluation set and the role of simulation and expert estimates are unclear."
+    ],
+    "grounding_pages": "3-6",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 0,
+      "knowledge_graph": 3,
+      "ontology_semantic_web": 0,
+      "learner_model": 3,
+      "competency_outcome": 3
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S163",
+    "eligibility_reason": "Specialist tutors use retrieved textbook passages and a plan based on the learner profile. A teacher checks the selected material.",
+    "eligibility_pages": "6-7, 12-13, 20-22",
+    "design": "observational_human",
+    "design_pages": "23-24",
+    "design_evidence": "The pilot surveyed users. A separate benchmark used 200 questions drawn from textbooks.",
+    "human_sample": "Fourteen students attended two supervised sessions.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "The authors report a context relevance score of 0.87 and an answer faithfulness score of 0.82. Ten of the 14 students rated the activities as very engaging.",
+    "outcome_pages": "23-24",
+    "duration_followup": "Two 30-minute sessions with immediate feedback.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Luxembourgish language learning",
+    "domain": "Luxembourgish language learning",
+    "central_claim": "Select language activities that match each learner and keep tutor answers close to the textbook.",
+    "implemented_mechanism": "Specialist tutors use retrieved textbook passages and a plan based on the learner profile. A teacher checks the selected material.",
+    "grounding_actually_used": "The system uses proficiency levels from the Common European Framework of Reference for Languages (CEFR), learner progress and textbook passages to select and sequence activities.",
+    "evidence_observed": "The pilot surveyed users. A separate benchmark used 200 questions drawn from textbooks.",
+    "warranted_conclusion": "The results describe how closely the answers followed the source material and how students experienced the sessions.",
+    "claim_evidence_pages": "6-7, 12-13, 20-25, 30",
+    "validity_limits": [
+      "The pilot had no comparison group or test of language proficiency",
+      "The authors did not isolate the effect of using the learner profile"
+    ],
+    "grounding_pages": "6-7, 12-13, 20-25, 30",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": "Related language-learning systems from the same programme."
+  },
+  {
+    "study_id": "S164",
+    "eligibility_reason": "LPITutor retrieves course passages and builds prompts using learner information. A separate experiment supplies syllabus content within the prompt.",
+    "eligibility_pages": "9-12, 15, 17-18",
+    "design": "technical_benchmark",
+    "design_pages": "12-18",
+    "design_evidence": "The authors describe 300 queries by difficulty and a comparison of three configurations on computer science questions.",
+    "human_sample": "The paper mentions nearly 300 graduate students and ten academics. The number providing satisfaction ratings is unclear.",
+    "outcome_type": [
+      "technical_output",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Factual accuracy was 0.72 for the language model alone, 0.88 with retrieval and 0.94 for the complete tutor. Satisfaction scores were 3.8, 3.7 and 4.6 in the same order.",
+    "outcome_pages": "12-18",
+    "duration_followup": "No learner follow-up reported.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University courses including computer science",
+    "domain": "University courses including computer science",
+    "central_claim": "Match answers to course content and the level of the question.",
+    "implemented_mechanism": "LPITutor retrieves course passages and builds prompts using learner information. A separate experiment supplies syllabus content within the prompt.",
+    "grounding_actually_used": "Course documents and learner preferences inform answers. In the guided condition, prompts include syllabus segments with learning objectives.",
+    "evidence_observed": "The authors describe 300 queries by difficulty and a comparison of three configurations on computer science questions.",
+    "warranted_conclusion": "Adding retrieval improved accuracy on the reported benchmark. Satisfaction was highest with the complete tutor.",
+    "claim_evidence_pages": "9-19",
+    "validity_limits": [
+      "The paper mentions both GPT-3.5 and GPT-4",
+      "The relationship between the two query sets is unclear",
+      "The study gives no measure of learning"
+    ],
+    "grounding_pages": "9-19",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S165",
+    "eligibility_reason": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear.",
+    "eligibility_pages": "4, 9-13",
+    "design": "observational_human",
+    "design_pages": "11-13",
+    "design_evidence": "The authors surveyed students and interviewed the lecturer after a course evaluation.",
+    "human_sample": "The initial survey had 28 student and seven faculty responses. A second trial involved 12 students and one lecturer.",
+    "outcome_type": [
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "Ten of 12 students preferred Eva to the regular survey tool and eight liked the individual follow-up questions. The lecturer valued the results display.",
+    "outcome_pages": "11-13",
+    "duration_followup": "One course evaluation lasting 10 to 15 minutes.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University course evaluation in business education",
+    "domain": "University course evaluation in business education",
+    "central_claim": "Collect student comments during a course and help instructors review proposed changes.",
+    "implemented_mechanism": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear.",
+    "grounding_actually_used": "Instructors supply course questions. The paper describes follow-up questions without specifying a learner model or criteria for student learning.",
+    "evidence_observed": "The authors surveyed students and interviewed the lecturer after a course evaluation.",
+    "warranted_conclusion": "The trial documents acceptance of conversational course evaluation in one small class.",
+    "claim_evidence_pages": "4, 9-13",
+    "validity_limits": [
+      "The first survey received only 28 responses from 266 invited students",
+      "The lecturer reviewed a mock-up",
+      "Changes in teaching and time saved were not measured"
+    ],
+    "grounding_pages": "4, 9-13",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
       "learner_model": null,
-      "competency_outcome": 2
+      "competency_outcome": 0
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "related_reports": ""
+  },
+  {
+    "study_id": "S166",
+    "eligibility_reason": "The chatbot retrieves passages from indexed documents and passes them to GPT-4 to answer course questions.",
+    "eligibility_pages": "4-8",
+    "design": "conceptual_or_demonstration",
+    "design_pages": "8-9",
+    "design_evidence": "The prototype illustrates a response to a question about Arduino and LabVIEW.",
+    "human_sample": "The authors planned a student trial for the following academic year.",
+    "outcome_type": [
+      "no_completed_evaluation"
+    ],
+    "outcomes_and_findings": "The paper shows an example of a course-specific answer. It provides no aggregate test results.",
+    "outcome_pages": "8-9",
+    "duration_followup": "Student trial planned.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University virtual instrumentation course",
+    "domain": "University virtual instrumentation course",
+    "central_claim": "Answer questions about laboratory work using the materials assigned for the course.",
+    "implemented_mechanism": "The chatbot retrieves passages from indexed documents and passes them to GPT-4 to answer course questions.",
+    "grounding_actually_used": "The tutor retrieves material from a laboratory guide and a LabVIEW textbook. The authors mention alignment with learning objectives without specifying how they represent them.",
+    "evidence_observed": "The prototype illustrates a response to a question about Arduino and LabVIEW.",
+    "warranted_conclusion": "The example illustrates use of a course document collection in a working tutor.",
+    "claim_evidence_pages": "3-9",
+    "validity_limits": [
+      "The demonstration provides no estimate of retrieval accuracy or student learning",
+      "This summary refers to the accessible preprint"
+    ],
+    "grounding_pages": "3-9",
+    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 0,
+      "competency_outcome": 1
+    },
+    "assessment_findings": "no",
+    "related_reports": "Related tutoring systems for laboratory courses by Modran. One paper describes a prototype and one reports a course evaluation."
   }
 ]

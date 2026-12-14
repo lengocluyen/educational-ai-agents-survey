@@ -1,7 +1,7 @@
 {
   "unit": "One assessment family, condition or time-point record, not an independent statistical effect. Shared-condition subscales are grouped.",
   "counting_rule": "Count distinct study_id values with at least one record where result_reported=yes for each condition. Categories overlap; records without identifiable separate results remain listed but do not enter coverage counts.",
-  "verification_status": "AI-assisted secondary assessment-condition extraction; author checking of input records does not establish separate author checking of these classifications.",
+  "verification_status": "AI-assisted classification and targeted source-page review. Separate author verification is pending.",
   "source_page_convention": "PDF page positions, including any cover page.",
   "records": [
     {
@@ -92,7 +92,8 @@
       "source_pdf_pages": "8-10",
       "interpretation_note": "Retained as a described assessment, excluded from reported-result summary counts.",
       "transfer_administration": "unclear",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "Analysis of Project Design Complexity / GPT-4 Assessment Report"
     },
     {
       "outcome_id": "S013-O01",
@@ -302,7 +303,8 @@
       "source_pdf_pages": "2-4",
       "interpretation_note": "Do not duplicate the reported knowledge score as an independently reported task effect.",
       "transfer_administration": "not_identified",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "Following the instructional phase, participants completed a 60-minute music analysis task for the post-test"
     },
     {
       "outcome_id": "S081-O01",
@@ -347,7 +349,8 @@
       "source_pdf_pages": "11-12",
       "interpretation_note": "A delayed assessment was administered and results were reported as associations; recycled items, access rules and exact test N limit interpretation.",
       "transfer_administration": "not_identified",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "A regression analysis of standardized test scores on in-class chat message metrics was performed, controlling for normalized scores from Module 1."
     },
     {
       "outcome_id": "S096-O01",
@@ -437,7 +440,8 @@
       "source_pdf_pages": "7-8,12-14",
       "interpretation_note": "Independent work is stated, but explicit AI-access restrictions are not given; automatic scoring is explicit.",
       "transfer_administration": "not_identified",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "Each item was automatically scored, with one point awarded per correct response"
     },
     {
       "outcome_id": "S118-O01",
@@ -512,7 +516,8 @@
       "source_pdf_pages": "4-5",
       "interpretation_note": "Automated Chinese scoring is explicit for these two subscales, after experimenter typo/duplicate processing; immediate divergent thinking is not demonstrated transfer.",
       "transfer_administration": "not_identified",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "used an automated Chinese scoring tool to assess originality and flexibility"
     },
     {
       "outcome_id": "S130-O03",
@@ -527,7 +532,8 @@
       "source_pdf_pages": "4-5",
       "interpretation_note": "Experimenters correct typos and near-duplicates; source says fluency was computed but does not specify whether that tally was manual or automated.",
       "transfer_administration": "not_identified",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "We then computed fluency"
     },
     {
       "outcome_id": "S131-O01",
@@ -557,7 +563,8 @@
       "source_pdf_pages": "3-6",
       "interpretation_note": "Human-rated prompts produced while learners receive AI answers/feedback; not an unaided posttest.",
       "transfer_administration": "not_identified",
-      "transfer_result_reported": "not_identified"
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "as students received feedback and gained more practice opportunities, the proportion of students who did Background dimension correctly is significantly higher in Q3 as compared to Q1"
     },
     {
       "outcome_id": "S132-O01",
@@ -586,6 +593,97 @@
       "finding_paraphrase": "Same within-person contrast as assisted essay; this row is its comparison condition, not another effect.",
       "source_pdf_pages": "6-7,11-13",
       "interpretation_note": "Text editor only; outside internet/apps/peer help prohibited and observers monitor compliance. Counterbalanced same-session condition is not delayed retention or a clean transfer endpoint.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified",
+      "additional_source_quote": "independent writing"
+    },
+    {
+      "outcome_id": "S140-O01",
+      "study_id": "S140",
+      "outcome_family": "Course programming assignments",
+      "condition": "Interim tasks 2 to 5",
+      "result_reported": "yes",
+      "ai_availability": "assisted",
+      "scoring_agent": "automated",
+      "timing_category": "during_intervention",
+      "finding_paraphrase": "Means were 68.9, 76.3, 83.5 and 88.0, following 58.4 on task 1.",
+      "source_pdf_pages": "8-10, 13, 16-17",
+      "interpretation_note": "Feedback carried across distinct assignments. The course permitted specified AI assistance. The final task was the last of six cumulative deliverables.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified"
+    },
+    {
+      "outcome_id": "S140-O02",
+      "study_id": "S140",
+      "outcome_family": "Course programming assignments",
+      "condition": "Final task 6",
+      "result_reported": "yes",
+      "ai_availability": "assisted",
+      "scoring_agent": "automated",
+      "timing_category": "immediate_or_end_course",
+      "finding_paraphrase": "The final mean was 91.2 (SD 5.8), compared with 58.4 (SD 9.7) on task 1.",
+      "source_pdf_pages": "8-10, 13, 16-17",
+      "interpretation_note": "Feedback carried across distinct assignments. The course permitted specified AI assistance. The final task was the last of six cumulative deliverables.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified"
+    },
+    {
+      "outcome_id": "S144-O01",
+      "study_id": "S144",
+      "outcome_family": "Financial knowledge",
+      "condition": "Graph expansion versus standard retrieval",
+      "result_reported": "yes",
+      "ai_availability": "not_reported",
+      "scoring_agent": "unspecified",
+      "timing_category": "immediate_or_end_course",
+      "finding_paraphrase": "After self-study and 45 minutes with a tutor, mean scores on a ten-point test were 6.37 with graph expansion and 4.71 with standard retrieval. The study also measured satisfaction and response cost.",
+      "source_pdf_pages": "4-5",
+      "interpretation_note": "The comparison concerns an immediate test. Access to the tutor during testing and the scoring procedure are unclear.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified"
+    },
+    {
+      "outcome_id": "S160-O01",
+      "study_id": "S160",
+      "outcome_family": "Diagnostic test choice",
+      "condition": "reported assessment",
+      "result_reported": "yes",
+      "ai_availability": "assisted",
+      "scoring_agent": "unspecified",
+      "timing_category": "during_intervention",
+      "finding_paraphrase": "The reported mean hit rate was 81.25% in the AI case and 30% in the click case. Mean numbers of tests selected were 1.25 and 3.62, respectively.",
+      "source_pdf_pages": "4-6",
+      "interpretation_note": "Hit rate depends on how many tests were selected. The scorer for this measure is unspecified.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified"
+    },
+    {
+      "outcome_id": "S160-O02",
+      "study_id": "S160",
+      "outcome_family": "Interpretation of the diagnostic findings",
+      "condition": "reported assessment",
+      "result_reported": "yes",
+      "ai_availability": "assisted",
+      "scoring_agent": "human",
+      "timing_category": "during_intervention",
+      "finding_paraphrase": "Five of eight gave adequate, data-based interpretations with the avatar and three of eight in the click game.",
+      "source_pdf_pages": "5-7",
+      "interpretation_note": "Two evaluators coded responses independently and discussed differences. Blinding was not reported.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified"
+    },
+    {
+      "outcome_id": "S160-O03",
+      "study_id": "S160",
+      "outcome_family": "Proposed support measures",
+      "condition": "reported assessment",
+      "result_reported": "yes",
+      "ai_availability": "assisted",
+      "scoring_agent": "human",
+      "timing_category": "during_intervention",
+      "finding_paraphrase": "Six of eight proposed adequate, data-based support with the avatar and three of eight in the click game.",
+      "source_pdf_pages": "5-7",
+      "interpretation_note": "The same raters assessed proposed measures and interpretations. Differences in cases and order remain.",
       "transfer_administration": "not_identified",
       "transfer_result_reported": "not_identified"
     }

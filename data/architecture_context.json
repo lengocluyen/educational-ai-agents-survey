@@ -10233,5 +10233,2609 @@
     "residual_uncertainties": [
       "Simulated stage progression and engagement are not human learning outcomes."
     ]
+  },
+  {
+    "study_id": "S134",
+    "source_pages_checked": "6-19",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "6-12, 15-17",
+      "note": "A router sends questions to course agents. A tutoring agent uses session context to select evidence and control hints."
+    },
+    "residual_uncertainties": [
+      "Only two course collections",
+      "The debugging comparison lacks group sizes and an allocation procedure",
+      "Output review by instructors was described without a workload measure"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "6-12, 15-17",
+      "note": "Students ask follow-up questions in two courses."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "6-12, 15-17",
+      "note": "Course agents retrieve and rerank passages using session context."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "6-12, 15-17",
+      "note": "Index metadata describe course resources without a subject concept model."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "6-12, 15-17",
+      "note": "The tutoring service uses proficiency, mastery and recent errors."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "6-12, 15-17",
+      "note": "Routing and fixed service calls alone do not establish adaptive planning."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "6-12, 15-17",
+      "note": "Agents query a vector database, context service and execution tools."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "6-12, 15-17",
+      "note": "A router coordinates course, execution and tutoring agents."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "6-19",
+      "note": "The tutoring service uses proficiency, mastery and recent errors."
+    },
+    "intended_educational_purpose": {
+      "value": "Adapt tutoring to current course goals and learner context.",
+      "pages": "6-19",
+      "note": "A router sends questions to course agents. A tutoring agent uses session context to select evidence and control hints."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "6-19",
+      "note": "Adapt tutoring to current course goals and learner context."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "6-19",
+      "note": "University instrumentation and telecommunications"
+    },
+    "domain": {
+      "value": "University instrumentation and telecommunications",
+      "pages": "6-19",
+      "note": "Adapt tutoring to current course goals and learner context."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "6-19",
+      "note": "The primary test compared three ranking methods on 240 annotated queries."
+    }
+  },
+  {
+    "study_id": "S135",
+    "source_pages_checked": "5-17",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "5-12, 17",
+      "note": "A controller selects graph and vector tools and combines retrieved evidence for course answers."
+    },
+    "residual_uncertainties": [
+      "No separate relevance labels for retrieved items",
+      "Reported percentages do not correspond to simple proportions of 50 binary judgments",
+      "One course"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "5-12, 17",
+      "note": "Multi-turn course questions are illustrated."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "5-12, 17",
+      "note": "The system combines graph lookup and vector search."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "5-12, 17",
+      "note": "Course, chapter, concept and resource nodes are linked."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "5-12, 17",
+      "note": "User modeling is proposed for future work."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "5-12, 17",
+      "note": "The controller selects tools and can request further retrieval rounds."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "5-12, 17",
+      "note": "The controller calls graph and vector databases."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "5-12, 17",
+      "note": "The controller routes tools and uses a generation model. Separate coordinated agent roles are unspecified."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "5-17",
+      "note": "User modeling is proposed for future work."
+    },
+    "intended_educational_purpose": {
+      "value": "Answer course questions using structured and textual resources.",
+      "pages": "5-17",
+      "note": "A controller selects graph and vector tools and combines retrieved evidence for course answers."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "5-17",
+      "note": "Answer course questions using structured and textual resources."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "5-17",
+      "note": "Graduate pattern recognition course"
+    },
+    "domain": {
+      "value": "Graduate pattern recognition course",
+      "pages": "5-17",
+      "note": "Answer course questions using structured and textual resources."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "5-17",
+      "note": "Four configurations varied graph access and the controller."
+    }
+  },
+  {
+    "study_id": "S136",
+    "source_pages_checked": "10-24",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "10-18",
+      "note": "A grading agent retrieves lecture material and applies rubric criteria to text and diagrams in Moodle."
+    },
+    "residual_uncertainties": [
+      "One reference grader",
+      "Pages 19 and 24 describe manual timing differently",
+      "No learning outcome from the use of feedback"
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "10-18",
+      "note": "The interaction is a submission with feedback."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "10-18",
+      "note": "Text embeddings support semantic search over course materials."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "10-18",
+      "note": "The rubric supplies criteria without a concept graph."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "10-18",
+      "note": "A submission is an assessment input. No individual learner profile is specified."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "10-18",
+      "note": "Predefined branches handle text and image inputs."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "10-18",
+      "note": "Moodle APIs and a vector database serve the grading process."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "10-18",
+      "note": "A grading agent invokes a separate image-processing branch. Distinct interacting agents are not established."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "10-24",
+      "note": "A submission is an assessment input. No individual learner profile is specified."
+    },
+    "intended_educational_purpose": {
+      "value": "Automate grading of open-ended examination tasks.",
+      "pages": "10-24",
+      "note": "A grading agent retrieves lecture material and applies rubric criteria to text and diagrams in Moodle."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "10-24",
+      "note": "Automate grading of open-ended examination tasks."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "10-24",
+      "note": "University systems engineering"
+    },
+    "domain": {
+      "value": "University systems engineering",
+      "pages": "10-24",
+      "note": "Automate grading of open-ended examination tasks."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "10-24",
+      "note": "A technical comparison used instructor grades as a reference and recorded grading times."
+    }
+  },
+  {
+    "study_id": "S137",
+    "source_pages_checked": "4-14",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "4-9",
+      "note": "Coordinated agents transcribe, solve and grade submitted work. The system recommends resources for areas of difficulty and displays results to instructors."
+    },
+    "residual_uncertainties": [
+      "Small user pilot",
+      "Use of recommended resources and subsequent revisions were not measured"
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "4-9",
+      "note": "Submission followed by feedback."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "4-9",
+      "note": "Chroma search identifies relevant lecture pages and videos."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "4-9",
+      "note": "Rubrics and resources are stored without a concept graph."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "4-9",
+      "note": "Grading feedback identifies areas of difficulty for individual learners."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "4-9",
+      "note": "The sequence of grading steps is predefined."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-9",
+      "note": "Optical recognition and a vector database support grading and recommendations."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "4-9",
+      "note": "A group manager coordinates transcription, solving and grading agents."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "4-14",
+      "note": "Grading feedback identifies areas of difficulty for individual learners."
+    },
+    "intended_educational_purpose": {
+      "value": "Grade handwritten mathematics and recommend resources for individual difficulties.",
+      "pages": "4-14",
+      "note": "Coordinated agents transcribe, solve and grade submitted work. The system recommends resources for areas of difficulty and displays results to instructors."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "4-14",
+      "note": "Grade handwritten mathematics and recommend resources for individual difficulties."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "4-14",
+      "note": "University mathematics"
+    },
+    "domain": {
+      "value": "University mathematics",
+      "pages": "4-14",
+      "note": "Grade handwritten mathematics and recommend resources for individual difficulties."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "4-14",
+      "note": "The authors compared machine and instructor grades and surveyed users."
+    }
+  },
+  {
+    "study_id": "S138",
+    "source_pages_checked": "2-9",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "2, 5-8",
+      "note": "A vision-language agent retrieves encyclopedia pages and generates explanations for young readers."
+    },
+    "residual_uncertainties": [
+      "Generated queries may differ from child questions",
+      "Presentation order is unclear",
+      "No independent comprehension test"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "2, 5-8",
+      "note": "Children can ask questions about encyclopedia content."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "2, 5-8",
+      "note": "Image and text embeddings support search for relevant pages."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "2, 5-8",
+      "note": "No explicit domain model accompanies the index."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "2, 5-8",
+      "note": "Responses target an age group. Individual profiles are unspecified."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "2, 5-8",
+      "note": "The pipeline retrieves a page before generation."
+    },
+    "external_tool_use": {
+      "value": "not_documented",
+      "pages": "2, 5-8",
+      "note": "The described pipeline relies on its retrieval and language models."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "2, 5-8",
+      "note": "No separate coordinating roles are identified."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "2-9",
+      "note": "Responses target an age group. Individual profiles are unspecified."
+    },
+    "intended_educational_purpose": {
+      "value": "Answer questions for children using an illustrated encyclopedia.",
+      "pages": "2-9",
+      "note": "A vision-language agent retrieves encyclopedia pages and generates explanations for young readers."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "2-9",
+      "note": "Answer questions for children using an illustrated encyclopedia."
+    },
+    "educational_level": {
+      "value": "primary",
+      "pages": "2-9",
+      "note": "Encyclopedia learning in grades 1 and 2"
+    },
+    "domain": {
+      "value": "Encyclopedia learning in grades 1 and 2",
+      "pages": "2-9",
+      "note": "Answer questions for children using an illustrated encyclopedia."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "2-9",
+      "note": "The authors tested retrieval models and obtained child ratings."
+    }
+  },
+  {
+    "study_id": "S139",
+    "source_pages_checked": "2, 20-34",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "20-23, 30-32",
+      "note": "Agents reformulate questions, retrieve code, check relevance and repeat retrieval when needed."
+    },
+    "residual_uncertainties": [
+      "Several components changed together",
+      "The narrative percentage changes differ from those calculated from Table 13",
+      "Queries include developer and synthetic examples"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "20-23, 30-32",
+      "note": "The system answers natural-language questions about code."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "20-23, 30-32",
+      "note": "Redis indexes repository content for search."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "20-23, 30-32",
+      "note": "The paper also describes dependencies among code definitions. The search index does not use this graph as an educational concept model (pp. 22-23)."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "20-23, 30-32",
+      "note": "Queries are not individual learner profiles."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "20-23, 30-32",
+      "note": "The controller can repeat search after checking relevance."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "20-23, 30-32",
+      "note": "The system accesses GitHub and a Redis index."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "20-23, 30-32",
+      "note": "Agents coordinate query reformulation, retrieval and verification."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "2, 20-34",
+      "note": "Queries are not individual learner profiles."
+    },
+    "intended_educational_purpose": {
+      "value": "Help students and instructors analyze software repositories.",
+      "pages": "2, 20-34",
+      "note": "Agents reformulate questions, retrieve code, check relevance and repeat retrieval when needed."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "2, 20-34",
+      "note": "Help students and instructors analyze software repositories."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "2, 20-34",
+      "note": "Computer science and software repositories"
+    },
+    "domain": {
+      "value": "Computer science and software repositories",
+      "pages": "2, 20-34",
+      "note": "Help students and instructors analyze software repositories."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "2, 20-34",
+      "note": "The benchmark compared a multi-stage workflow with conventional retrieval and generation."
+    }
+  },
+  {
+    "study_id": "S140",
+    "source_pages_checked": "8-23",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "8-11, 13",
+      "note": "A controller plans checks, retrieves course evidence and runs tests to provide feedback for the next assignment."
+    },
+    "residual_uncertainties": [
+      "No concurrent comparator",
+      "Tasks differ in content",
+      "No delayed or unaided assessment"
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "8-11, 13",
+      "note": "Assignment feedback is delivered after submission."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "8-11, 13",
+      "note": "A controller retrieves relevant course material."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "8-11, 13",
+      "note": "A bank of resources and assessment criteria is specified."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "8-11, 13",
+      "note": "Current submission diagnostics inform feedback. A separate model describes progress across tasks for analysis."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "8-11, 13",
+      "note": "The controller plans evidence and tests for each criterion."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "8-11, 13",
+      "note": "The system calls testing and analysis tools."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "8-11, 13",
+      "note": "One controller uses tools and revises its feedback."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "8-23",
+      "note": "Current submission diagnostics inform feedback. A separate model describes progress across tasks for analysis."
+    },
+    "intended_educational_purpose": {
+      "value": "Guide students through a sequence of programming assignments.",
+      "pages": "8-23",
+      "note": "A controller plans checks, retrieves course evidence and runs tests to provide feedback for the next assignment."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "8-23",
+      "note": "Guide students through a sequence of programming assignments."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "8-23",
+      "note": "University concurrent programming"
+    },
+    "domain": {
+      "value": "University concurrent programming",
+      "pages": "8-23",
+      "note": "Guide students through a sequence of programming assignments."
+    },
+    "assessment_setting": {
+      "value": "classroom_course",
+      "pages": "8-23",
+      "note": "The authors tracked successive scores in one course and assessed feedback quality."
+    }
+  },
+  {
+    "study_id": "S141",
+    "source_pages_checked": "4-12",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "mixed_prototype_and_proposal",
+    "implementation_evidence": {
+      "pages": "4-10",
+      "note": "A prototype combines patient dialogue, physiological simulation and formative evaluation in a shared workspace."
+    },
+    "residual_uncertainties": [
+      "Unspecified test set",
+      "No separate performance results for students"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4-10",
+      "note": "Learners converse with a simulated patient."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "4-10",
+      "note": "The system retrieves evidence from an approved reference collection."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "4-10",
+      "note": "A physiological model constrains case development."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "4-10",
+      "note": "The evaluator traces reasoning and flags errors."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "4-10",
+      "note": "The paper describes agent roles without an explicit adaptive planner."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-10",
+      "note": "Agents query a reference collection and use a physiology model."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "4-10",
+      "note": "Narrative, physiological and evaluation agents share a common workspace."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "4-12",
+      "note": "The evaluator traces reasoning and flags errors."
+    },
+    "intended_educational_purpose": {
+      "value": "Let nursing students practice clinical reasoning with a virtual patient.",
+      "pages": "4-12",
+      "note": "A prototype combines patient dialogue, physiological simulation and formative evaluation in a shared workspace."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "4-12",
+      "note": "Let nursing students practice clinical reasoning with a virtual patient."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "4-12",
+      "note": "Nursing education"
+    },
+    "domain": {
+      "value": "Nursing education",
+      "pages": "4-12",
+      "note": "Let nursing students practice clinical reasoning with a virtual patient."
+    },
+    "assessment_setting": {
+      "value": "conceptual_demonstration",
+      "pages": "4-12",
+      "note": "The framework is illustrated with clinical scenarios and an overall accuracy claim."
+    }
+  },
+  {
+    "study_id": "S142",
+    "source_pages_checked": "4-12",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "proposed",
+    "implementation_evidence": {
+      "pages": "5-6, 9",
+      "note": "A proposed agent combines memory, planning, access to course resources and citation checks for online discussion."
+    },
+    "residual_uncertainties": [
+      "No deployment",
+      "The design comparisons provide no performance estimates"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "5-6, 9",
+      "note": "Dialogue is the main educational interaction."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "5-6, 9",
+      "note": "Three collections supply course, classroom and external evidence."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "5-6, 9",
+      "note": "A formal concept graph is unspecified."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "5-6, 9",
+      "note": "The design calls for persistent memory of learning progress."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "5-6, 9",
+      "note": "The agent plans activities and selects resources."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "5-6, 9",
+      "note": "The proposal includes learning management system tools."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "5-6, 9",
+      "note": "No explicit coordination of independent agents is specified."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "4-12",
+      "note": "The design calls for persistent memory of learning progress."
+    },
+    "intended_educational_purpose": {
+      "value": "Support dialogue in online courses with verifiable sources.",
+      "pages": "4-12",
+      "note": "A proposed agent combines memory, planning, access to course resources and citation checks for online discussion."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "4-12",
+      "note": "Support dialogue in online courses with verifiable sources."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "4-12",
+      "note": "Dialogic online education"
+    },
+    "domain": {
+      "value": "Dialogic online education",
+      "pages": "4-12",
+      "note": "Support dialogue in online courses with verifiable sources."
+    },
+    "assessment_setting": {
+      "value": "conceptual_demonstration",
+      "pages": "4-12",
+      "note": "The paper compares architectural designs and outlines a possible evaluation."
+    }
+  },
+  {
+    "study_id": "S143",
+    "source_pages_checked": "4-15",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "4-10, 15",
+      "note": "A modular assistant routes requests to an academic tutor, quiz functions and programming exercises with test cases."
+    },
+    "residual_uncertainties": [
+      "Scoring procedure incompletely specified",
+      "No separate assessment of student knowledge"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4-10, 15",
+      "note": "Students can pose questions to an academic tutor."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "4-10, 15",
+      "note": "The knowledge module searches LanceDB."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "4-10, 15",
+      "note": "The paper describes a vector index without a domain concept model."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "4-10, 15",
+      "note": "Attempt counts govern when the solution is displayed. Algorithm 3 gives a cumulative progress score, with user memory deferred to future work."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "4-10, 15",
+      "note": "The task router selects predefined functions."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-10, 15",
+      "note": "The system calls code execution and retrieval services."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "4-10, 15",
+      "note": "The workflow coordinates specialist agents for questions, practice and code."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "4-15",
+      "note": "Attempt counts govern when the solution is displayed. Algorithm 3 gives a cumulative progress score, with user memory deferred to future work."
+    },
+    "intended_educational_purpose": {
+      "value": "Provide explanations and practice for undergraduate subjects.",
+      "pages": "4-15",
+      "note": "A modular assistant routes requests to an academic tutor, quiz functions and programming exercises with test cases."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "4-15",
+      "note": "Provide explanations and practice for undergraduate subjects."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "4-15",
+      "note": "Undergraduate computer science and related subjects"
+    },
+    "domain": {
+      "value": "Undergraduate computer science and related subjects",
+      "pages": "4-15",
+      "note": "Provide explanations and practice for undergraduate subjects."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "4-15",
+      "note": "A technical benchmark provides retrieval and generation scores."
+    }
+  },
+  {
+    "study_id": "S144",
+    "source_pages_checked": "3-5",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions."
+    },
+    "residual_uncertainties": [
+      "The comparison concerns an immediate test. Access to the tutor during testing and the scoring procedure are unclear."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions. Both versions retrieve course material. Only one expands retrieval through the graph. The task is to learn financial concepts."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions. Both versions retrieve course material. Only one expands retrieval through the graph. The task is to learn financial concepts."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions. Both versions retrieve course material. Only one expands retrieval through the graph. The task is to learn financial concepts."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "3-5",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "3-5",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions. Both versions retrieve course material. Only one expands retrieval through the graph. The task is to learn financial concepts."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "3-5",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "3-5",
+      "note": "Both versions retrieve course material. Only one expands retrieval through the graph. The task is to learn financial concepts."
+    },
+    "intended_educational_purpose": {
+      "value": "Financial literacy",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "3-5",
+      "note": "Financial literacy"
+    },
+    "domain": {
+      "value": "Financial literacy",
+      "pages": "3-5",
+      "note": "The tutor expands the set of course passages using graph relations when answering questions."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "3-5",
+      "note": "After self-study and 45 minutes with a tutor, mean scores on a ten-point test were 6.37 with graph expansion and 4.71 with standard retrieval. The study also measured satisfaction and response cost."
+    }
+  },
+  {
+    "study_id": "S145",
+    "source_pages_checked": "5-11",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph."
+    },
+    "residual_uncertainties": [
+      "Similarity can remain high for an incorrect answer."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph. Text passages and extracted entities support answers in three courses."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph. Text passages and extracted entities support answers in three courses."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph. Text passages and extracted entities support answers in three courses."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "5-11",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "5-11",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph. Text passages and extracted entities support answers in three courses."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "5-11",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "5-11",
+      "note": "Text passages and extracted entities support answers in three courses."
+    },
+    "intended_educational_purpose": {
+      "value": "University course questions",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "5-11",
+      "note": "University course questions"
+    },
+    "domain": {
+      "value": "University course questions",
+      "pages": "5-11",
+      "note": "The system retrieves evidence for answers and checks these answers against a multimodal course graph."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "5-11",
+      "note": "The reported similarity between answers and the top three passages ranged from 87% to 95%. Entity coverage was 0.712 versus 0.624 for standard retrieval."
+    }
+  },
+  {
+    "study_id": "S146",
+    "source_pages_checked": "3-5",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "proposed",
+    "implementation_evidence": {
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path."
+    },
+    "residual_uncertainties": [
+      "The paper provides no measured student outcomes or execution logs."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path. The design links course resources to concepts and assigns equal weight to process and final assessment."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path. The design links course resources to concepts and assigns equal weight to process and final assessment."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path. The design links course resources to concepts and assigns equal weight to process and final assessment."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path. The design links course resources to concepts and assigns equal weight to process and final assessment."
+    },
+    "planning": {
+      "value": "unclear",
+      "pages": "3-5",
+      "note": "The system description leaves this feature uncertain."
+    },
+    "external_tool_use": {
+      "value": "not_documented",
+      "pages": "3-5",
+      "note": "No specific use identified in the system description."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "3-5",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "3-5",
+      "note": "The design links course resources to concepts and assigns equal weight to process and final assessment."
+    },
+    "intended_educational_purpose": {
+      "value": "Vocational circuit instruction",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path."
+    },
+    "educational_level": {
+      "value": "secondary",
+      "pages": "3-5",
+      "note": "Vocational circuit instruction"
+    },
+    "domain": {
+      "value": "Vocational circuit instruction",
+      "pages": "3-5",
+      "note": "The design uses a diagnostic profile to select a concept subgraph and recommend a study path."
+    },
+    "assessment_setting": {
+      "value": "conceptual_demonstration",
+      "pages": "3-5",
+      "note": "The authors describe a teaching sequence for Circuit Fundamentals."
+    }
+  },
+  {
+    "study_id": "S147",
+    "source_pages_checked": "5-15",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions."
+    },
+    "residual_uncertainties": [
+      "One expert assessed the answers. No test of student knowledge was reported."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions. Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions. Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions. Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "5-15",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "5-15",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions. Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "5-15",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "5-15",
+      "note": "Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms."
+    },
+    "intended_educational_purpose": {
+      "value": "Data structures and algorithms",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "5-15",
+      "note": "Data structures and algorithms"
+    },
+    "domain": {
+      "value": "Data structures and algorithms",
+      "pages": "5-15",
+      "note": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "5-15",
+      "note": "Entity and relation F1 scores were 88.1% and 83.6%. The expert judged 82% of answers fully correct. Reported satisfaction was 86.7%."
+    }
+  },
+  {
+    "study_id": "S148",
+    "source_pages_checked": "3-7",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course."
+    },
+    "residual_uncertainties": [
+      "The survey combines responses of different strength."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course. Course materials and earlier approved answers support explanations. Unresolved questions go to an instructor."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course. Course materials and earlier approved answers support explanations. Unresolved questions go to an instructor."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "3-7",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "3-7",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "3-7",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course. Course materials and earlier approved answers support explanations. Unresolved questions go to an instructor."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "3-7",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "3-7",
+      "note": "Course materials and earlier approved answers support explanations. Unresolved questions go to an instructor."
+    },
+    "intended_educational_purpose": {
+      "value": "Data science tutoring",
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "3-7",
+      "note": "Data science tutoring"
+    },
+    "domain": {
+      "value": "Data science tutoring",
+      "pages": "3-7",
+      "note": "The agent answers questions, refers them to an instructor or flags them as outside the course."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "3-7",
+      "note": "Classification accuracy reached 0.965. The reported 94.4% combines definite and possible interest."
+    }
+  },
+  {
+    "study_id": "S149",
+    "source_pages_checked": "Methods and Results, Tables 1-2",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response."
+    },
+    "residual_uncertainties": [
+      "The embedding pilot used only three article and question pairs. No patient knowledge test was reported."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response. Retrieved articles support patient explanations. A second check filters unsafe content."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response. Retrieved articles support patient explanations. A second check filters unsafe content."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response. Retrieved articles support patient explanations. A second check filters unsafe content."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "Retrieved articles support patient explanations. A second check filters unsafe content."
+    },
+    "intended_educational_purpose": {
+      "value": "Arabic patient education",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response."
+    },
+    "educational_level": {
+      "value": "patient_public",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "Arabic patient education"
+    },
+    "domain": {
+      "value": "Arabic patient education",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "An agent retrieves health information and calls a model again to check the safety of the response."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "Methods and Results, Tables 1-2",
+      "note": "Configurations using retrieval led for ten of the twelve models."
+    }
+  },
+  {
+    "study_id": "S150",
+    "source_pages_checked": "1-2",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items."
+    },
+    "residual_uncertainties": [
+      "The evaluation concerns outputs judged by professionals."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items. The tutor retrieves curriculum material to support examination practice."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items. The tutor retrieves curriculum material to support examination practice."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "1-2",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items. The tutor retrieves curriculum material to support examination practice."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items. The tutor retrieves curriculum material to support examination practice."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "1-2",
+      "note": "The tutor retrieves curriculum material to support examination practice."
+    },
+    "intended_educational_purpose": {
+      "value": "Nigerian curriculum and examination preparation",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items."
+    },
+    "educational_level": {
+      "value": "secondary",
+      "pages": "1-2",
+      "note": "Nigerian curriculum and examination preparation"
+    },
+    "domain": {
+      "value": "Nigerian curriculum and examination preparation",
+      "pages": "1-2",
+      "note": "The tutor routes requests to specialist agents that answer questions and prepare practice items."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "1-2",
+      "note": "Normalized ratings ranged from 62.5% to 80% across three languages."
+    }
+  },
+  {
+    "study_id": "S151",
+    "source_pages_checked": "5-9",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers."
+    },
+    "residual_uncertainties": [
+      "The experiment introduced a change in the data. Teachers did not evaluate the recommendations."
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "5-9",
+      "note": "No specific use identified in the system description."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers. A recurrent model estimates learner progress. Retrieved activities target remediation."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "5-9",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers. A recurrent model estimates learner progress. Retrieved activities target remediation."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "5-9",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers. A recurrent model estimates learner progress. Retrieved activities target remediation."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "5-9",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "5-9",
+      "note": "A recurrent model estimates learner progress. Retrieved activities target remediation."
+    },
+    "intended_educational_purpose": {
+      "value": "Mathematics remediation",
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers."
+    },
+    "facing": {
+      "value": "teacher",
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "5-9",
+      "note": "Mathematics remediation"
+    },
+    "domain": {
+      "value": "Mathematics remediation",
+      "pages": "5-9",
+      "note": "The system updates a learner model when response patterns change and proposes remedial exercises to teachers."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "5-9",
+      "note": "Prediction accuracy rose from 0.606 with the frozen model to 0.851 with adaptation."
+    }
+  },
+  {
+    "study_id": "S152",
+    "source_pages_checked": "2-4",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient."
+    },
+    "residual_uncertainties": [
+      "The labels and sample size are unclear."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient. Clinical information supports explanations of rare diseases."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient. Clinical information supports explanations of rare diseases."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient. Clinical information supports explanations of rare diseases."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "2-4",
+      "note": "Clinical information supports explanations of rare diseases."
+    },
+    "intended_educational_purpose": {
+      "value": "Health education",
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient."
+    },
+    "educational_level": {
+      "value": "patient_public",
+      "pages": "2-4",
+      "note": "Health education"
+    },
+    "domain": {
+      "value": "Health education",
+      "pages": "2-4",
+      "note": "The system checks the relevance of retrieved passages and uses an alternative route when local evidence is insufficient."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "2-4",
+      "note": "The reported success rate on rare disease questions increased from 12% to 87% across configurations."
+    }
+  },
+  {
+    "study_id": "S153",
+    "source_pages_checked": "1-5",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "mixed_prototype_and_proposal",
+    "implementation_evidence": {
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers."
+    },
+    "residual_uncertainties": [
+      "The sample and scoring protocol are unclear."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers. Textbook passages support answers and practice. Individual progress tracking is described as a design aim."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers. Textbook passages support answers and practice. Individual progress tracking is described as a design aim."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "1-5",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "unclear",
+      "pages": "1-5",
+      "note": "The system description leaves this feature uncertain."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "1-5",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers. Textbook passages support answers and practice. Individual progress tracking is described as a design aim."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers. Textbook passages support answers and practice. Individual progress tracking is described as a design aim."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "1-5",
+      "note": "Textbook passages support answers and practice. Individual progress tracking is described as a design aim."
+    },
+    "intended_educational_purpose": {
+      "value": "Curriculum tutoring",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "1-5",
+      "note": "Curriculum tutoring"
+    },
+    "domain": {
+      "value": "Curriculum tutoring",
+      "pages": "1-5",
+      "note": "Four agents coordinate explanations and quizzes using material approved by teachers."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "1-5",
+      "note": "The authors report a faithfulness score of 0.98."
+    }
+  },
+  {
+    "study_id": "S154",
+    "source_pages_checked": "4-11",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services."
+    },
+    "residual_uncertainties": [
+      "Models and context lengths varied. The proposed comparative study had no results."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services. Indexed course resources supply material for explanations and quizzes."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services. Indexed course resources supply material for explanations and quizzes."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "4-11",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "4-11",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services. Indexed course resources supply material for explanations and quizzes."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services. Indexed course resources supply material for explanations and quizzes."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services. Indexed course resources supply material for explanations and quizzes."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "4-11",
+      "note": "Indexed course resources supply material for explanations and quizzes."
+    },
+    "intended_educational_purpose": {
+      "value": "Information technology courses",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "4-11",
+      "note": "Information technology courses"
+    },
+    "domain": {
+      "value": "Information technology courses",
+      "pages": "4-11",
+      "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "4-11",
+      "note": "Reported response times ranged from 2 to 5 seconds with short contexts and from 15 to 45 seconds with longer contexts."
+    }
+  },
+  {
+    "study_id": "S155",
+    "source_pages_checked": "3-7",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution."
+    },
+    "residual_uncertainties": [
+      "The comparison involves several system differences."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution. The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "3-7",
+      "note": "The system queries textbooks and a graph, records profiles and applies syllabus constraints. Use of the profile in a decision is unclear."
+    },
+    "intended_educational_purpose": {
+      "value": "Physics problem solving",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "3-7",
+      "note": "Physics problem solving"
+    },
+    "domain": {
+      "value": "Physics problem solving",
+      "pages": "3-7",
+      "note": "A router coordinates a symbolic solver and teaching agents to guide a student through a solution."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "3-7",
+      "note": "Table 1 contrasts responses with those from Kimi-k2 on six tasks."
+    }
+  },
+  {
+    "study_id": "S156",
+    "source_pages_checked": "3-9",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units."
+    },
+    "residual_uncertainties": [
+      "The focused search assumes that the correct document is known."
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "3-9",
+      "note": "No specific use identified in the system description."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units. The plan sets objectives and limits retrieval to a source document or the wider collection."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "3-9",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "3-9",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units. The plan sets objectives and limits retrieval to a source document or the wider collection."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units. The plan sets objectives and limits retrieval to a source document or the wider collection."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units. The plan sets objectives and limits retrieval to a source document or the wider collection."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "3-9",
+      "note": "The plan sets objectives and limits retrieval to a source document or the wider collection."
+    },
+    "intended_educational_purpose": {
+      "value": "Workplace course design",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units."
+    },
+    "facing": {
+      "value": "teacher",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units."
+    },
+    "educational_level": {
+      "value": "professional_adult",
+      "pages": "3-9",
+      "note": "Workplace course design"
+    },
+    "domain": {
+      "value": "Workplace course design",
+      "pages": "3-9",
+      "note": "Agents plan a course using objectives and select passages for generating learning units."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "3-9",
+      "note": "Recall at 15 was 0.817 within a specified document and 0.503 across the collection."
+    }
+  },
+  {
+    "study_id": "S157",
+    "source_pages_checked": "2-4",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes."
+    },
+    "residual_uncertainties": [
+      "The measures concern annotated pairs. The full pipeline comparison combines several changes."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes. Documents support explanations. A graph interface is mentioned without a documented role in the decision."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes. Documents support explanations. A graph interface is mentioned without a documented role in the decision."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes. Documents support explanations. A graph interface is mentioned without a documented role in the decision."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "2-4",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "2-4",
+      "note": "Documents support explanations. A graph interface is mentioned without a documented role in the decision."
+    },
+    "intended_educational_purpose": {
+      "value": "Document-based study support",
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "2-4",
+      "note": "Document-based study support"
+    },
+    "domain": {
+      "value": "Document-based study support",
+      "pages": "2-4",
+      "note": "The platform selects and reranks evidence before preparing responses in teacher and student modes."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "2-4",
+      "note": "Precision at five rose from 0.52 to 0.74 over several changes. Adding hybrid retrieval raised precision from 0.61 to 0.67 before the full pipeline reached 0.74."
+    }
+  },
+  {
+    "study_id": "S158",
+    "source_pages_checked": "1, 3-7, 9",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "3-6",
+      "note": "An affective tutor uses estimates of emotion from Moodle messages to guide its feedback. The teacher also sees these estimates."
+    },
+    "residual_uncertainties": [
+      "The text and Table 2 differ on the number of significant cognitive items",
+      "The stated team count differs from the breakdown by team size",
+      "Responses from students working in the same team may be related"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "3-6",
+      "note": "Students can pose questions and receive spoken or written feedback."
+    },
+    "retrieval": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "No search of educational resources is described."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "Named course objectives lack a concept model."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "3-6",
+      "note": "A fuzzy model infers emotions from each forum contribution and tracks changes over time."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "Feedback selection does not establish a planning process."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "3-6",
+      "note": "The tutor interfaces with Moodle and the text analysis service."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "The emotion analysis service is a tool. Coordination among multiple autonomous agents is not described."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "1, 3-7, 9",
+      "note": "A fuzzy model infers emotions from each forum contribution and tracks changes over time."
+    },
+    "intended_educational_purpose": {
+      "value": "Support collaborative web design with feedback on course tasks, participation and emotional responses.",
+      "pages": "1, 3-7, 9",
+      "note": "An affective tutor uses estimates of emotion from Moodle messages to guide its feedback. The teacher also sees these estimates."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "1, 3-7, 9",
+      "note": "Support collaborative web design with feedback on course tasks, participation and emotional responses."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "1, 3-7, 9",
+      "note": "Collaborative web design course"
+    },
+    "domain": {
+      "value": "Collaborative web design course",
+      "pages": "1, 3-7, 9",
+      "note": "Support collaborative web design with feedback on course tasks, participation and emotional responses."
+    },
+    "assessment_setting": {
+      "value": "classroom_course",
+      "pages": "1, 3-7, 9",
+      "note": "Students were randomly assigned to groups and worked in teams. They rated 19 feedback items on a five-point scale."
+    }
+  },
+  {
+    "study_id": "S159",
+    "source_pages_checked": "6-26",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "6-17, 20",
+      "note": "ELA Tutor routes requests to specialist agents using a learner profile, prior rewards and fallback rules."
+    },
+    "residual_uncertainties": [
+      "No concurrent student comparison",
+      "Illustrative traces do not quantify the benefit of using a learner profile",
+      "Student achievement was not assessed"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "6-17, 20",
+      "note": "The interface supports student queries and generated explanations."
+    },
+    "retrieval": {
+      "value": "unclear",
+      "pages": "6-17, 20",
+      "note": "The system fetches academic records. Searching a document collection for a relevant passage is not explicit."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "6-17, 20",
+      "note": "Relational storage of student records does not specify a model of subject concepts."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "6-17, 20",
+      "note": "Proficiency and sentiment inform agent selection. Simulations instantiate three levels of each."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "6-17, 20",
+      "note": "A routing decision alone does not establish multistep planning."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "6-17, 20",
+      "note": "Services query Moodle through APIs and invoke language models."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "6-17, 20",
+      "note": "A central router coordinates specialists and combines their responses."
+    },
+    "learner_state_origin": {
+      "value": "both",
+      "pages": "6-26",
+      "note": "Proficiency and sentiment inform agent selection. Simulations instantiate three levels of each."
+    },
+    "intended_educational_purpose": {
+      "value": "Route tutoring requests, propose learning resources, give formative feedback and provide access to academic records in Moodle.",
+      "pages": "6-26",
+      "note": "ELA Tutor routes requests to specialist agents using a learner profile, prior rewards and fallback rules."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "6-26",
+      "note": "Route tutoring requests, propose learning resources, give formative feedback and provide access to academic records in Moodle."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "6-26",
+      "note": "University multimedia and audiovisual production course"
+    },
+    "domain": {
+      "value": "University multimedia and audiovisual production course",
+      "pages": "6-26",
+      "note": "Route tutoring requests, propose learning resources, give formative feedback and provide access to academic records in Moodle."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "6-26",
+      "note": "An end-of-activity survey accompanied a separate simulation of agent selection."
+    }
+  },
+  {
+    "study_id": "S160",
+    "source_pages_checked": "3-7",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "4-5",
+      "note": "GPTAvatar plays a colleague asking about a child with reading difficulties. It responds to the trainee and offers hints at four stages of a diagnostic consultation."
+    },
+    "residual_uncertainties": [
+      "Small selected sample",
+      "Fixed order and different cases, devices and response formats",
+      "No separate test of independent diagnostic skill"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4-5",
+      "note": "The avatar engages in a spoken consultation with each student."
+    },
+    "retrieval": {
+      "value": "not_documented",
+      "pages": "4-5",
+      "note": "The case is supplied in advance. No external document search is described."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "4-5",
+      "note": "A vignette and procedural steps do not specify a concept graph."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "4-5",
+      "note": "The fictional pupil is part of the vignette. No model of the trainee is described."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "4-5",
+      "note": "The four diagnostic stages are specified in advance."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-5",
+      "note": "The system invokes speech recognition and synthesis alongside a language model."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "4-5",
+      "note": "The study describes one conversational avatar."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "3-7",
+      "note": "The fictional pupil is part of the vignette. No model of the trainee is described."
+    },
+    "intended_educational_purpose": {
+      "value": "Prepare future teachers to make diagnostic decisions through a simulated consultation.",
+      "pages": "3-7",
+      "note": "GPTAvatar plays a colleague asking about a child with reading difficulties. It responds to the trainee and offers hints at four stages of a diagnostic consultation."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "3-7",
+      "note": "Prepare future teachers to make diagnostic decisions through a simulated consultation."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "3-7",
+      "note": "University special education teacher training"
+    },
+    "domain": {
+      "value": "University special education teacher training",
+      "pages": "3-7",
+      "note": "Prepare future teachers to make diagnostic decisions through a simulated consultation."
+    },
+    "assessment_setting": {
+      "value": "classroom_course",
+      "pages": "3-7",
+      "note": "All students completed a click-based case and a different spoken case with the avatar two weeks later."
+    }
+  },
+  {
+    "study_id": "S161",
+    "source_pages_checked": "2-7, 9",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "3-4",
+      "note": "MathTales solves a problem, checks its steps and maps them to story events through three collaborating agents."
+    },
+    "residual_uncertainties": [
+      "No direct learning or teacher workload measure",
+      "The agent roles and generation process changed together",
+      "Survey responses came from three schools"
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "3-4",
+      "note": "A user supplies a problem. The system generates a story without a documented dialogue."
+    },
+    "retrieval": {
+      "value": "not_documented",
+      "pages": "3-4",
+      "note": "Evaluation problems are supplied as inputs. No search for teaching material is described."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "3-4",
+      "note": "The solution sequence does not specify a concept graph."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "3-4",
+      "note": "Personalization by learner profile is discussed as future work on p. 7."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "3-4",
+      "note": "A planning agent assigns solution steps to story events before the writing agent expands the plan."
+    },
+    "external_tool_use": {
+      "value": "not_documented",
+      "pages": "3-4",
+      "note": "Checking actions are illustrated without a specified external solver."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "3-4",
+      "note": "Teacher, Planner and Writer agents exchange intermediate outputs."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "2-7, 9",
+      "note": "Personalization by learner profile is discussed as future work on p. 7."
+    },
+    "intended_educational_purpose": {
+      "value": "Produce stories that explain mathematical problems to children and support teachers in preparing materials.",
+      "pages": "2-7, 9",
+      "note": "MathTales solves a problem, checks its steps and maps them to story events through three collaborating agents."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "2-7, 9",
+      "note": "Produce stories that explain mathematical problems to children and support teachers in preparing materials."
+    },
+    "educational_level": {
+      "value": "primary",
+      "pages": "2-7, 9",
+      "note": "Primary mathematics"
+    },
+    "domain": {
+      "value": "Primary mathematics",
+      "pages": "2-7, 9",
+      "note": "Produce stories that explain mathematical problems to children and support teachers in preparing materials."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "2-7, 9",
+      "note": "Reviewers compared anonymized stories with direct prompting. Children and teachers rated examples in online questionnaires."
+    }
+  },
+  {
+    "study_id": "S162",
+    "source_pages_checked": "3-6",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "proposed",
+    "implementation_evidence": {
+      "pages": "3-6",
+      "note": "The design uses age, grade and teacher feedback to simplify material or refer it for review."
+    },
+    "residual_uncertainties": [
+      "The evaluation set and the role of simulation and expert estimates are unclear."
+    ],
+    "dialogue": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "No specific use identified in the system description."
+    },
+    "retrieval": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "No specific use identified in the system description."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "3-6",
+      "note": "The design uses age, grade and teacher feedback to simplify material or refer it for review. The proposal links risks to a graph and specifies thresholds for warnings and review based on student profiles."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "3-6",
+      "note": "The design uses age, grade and teacher feedback to simplify material or refer it for review. The proposal links risks to a graph and specifies thresholds for warnings and review based on student profiles."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "No specific use identified in the system description."
+    },
+    "external_tool_use": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "No specific use identified in the system description."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "3-6",
+      "note": "No specific use identified in the system description."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "3-6",
+      "note": "The proposal links risks to a graph and specifies thresholds for warnings and review based on student profiles."
+    },
+    "intended_educational_purpose": {
+      "value": "School resource generation",
+      "pages": "3-6",
+      "note": "The design uses age, grade and teacher feedback to simplify material or refer it for review."
+    },
+    "facing": {
+      "value": "teacher",
+      "pages": "3-6",
+      "note": "The design uses age, grade and teacher feedback to simplify material or refer it for review."
+    },
+    "educational_level": {
+      "value": "multiple",
+      "pages": "3-6",
+      "note": "School resource generation"
+    },
+    "domain": {
+      "value": "School resource generation",
+      "pages": "3-6",
+      "note": "The design uses age, grade and teacher feedback to simplify material or refer it for review."
+    },
+    "assessment_setting": {
+      "value": "conceptual_demonstration",
+      "pages": "3-6",
+      "note": "It gives a detection rate of 92.3% for risk screening."
+    }
+  },
+  {
+    "study_id": "S163",
+    "source_pages_checked": "6-7, 12-13, 20-25, 30",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "6-7, 12-13, 20-22",
+      "note": "Specialist tutors use retrieved textbook passages and a plan based on the learner profile. A teacher checks the selected material."
+    },
+    "residual_uncertainties": [
+      "The pilot had no comparison group or test of language proficiency",
+      "The authors did not isolate the effect of using the learner profile"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "Specialist tutors exchange text and speech with learners."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "The orchestrator retrieves textbook passages from ChromaDB."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "CEFR levels and chapter tags organize material. The workflow graph describes software operations."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "The learner profile stores level, preferences and progress. Learners can accept the proposed sequence."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "The orchestrator plans an ordered sequence of tutor activities."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "Agents call a vector database, speech recognition and speech generation services."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "6-7, 12-13, 20-22",
+      "note": "The communicator, orchestrator and tracker coordinate specialist language tutors."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "6-7, 12-13, 20-25, 30",
+      "note": "The learner profile stores level, preferences and progress. Learners can accept the proposed sequence."
+    },
+    "intended_educational_purpose": {
+      "value": "Select language activities that match each learner and keep tutor answers close to the textbook.",
+      "pages": "6-7, 12-13, 20-25, 30",
+      "note": "Specialist tutors use retrieved textbook passages and a plan based on the learner profile. A teacher checks the selected material."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "6-7, 12-13, 20-25, 30",
+      "note": "Select language activities that match each learner and keep tutor answers close to the textbook."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "6-7, 12-13, 20-25, 30",
+      "note": "Luxembourgish language learning"
+    },
+    "domain": {
+      "value": "Luxembourgish language learning",
+      "pages": "6-7, 12-13, 20-25, 30",
+      "note": "Select language activities that match each learner and keep tutor answers close to the textbook."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "6-7, 12-13, 20-25, 30",
+      "note": "The pilot surveyed users. A separate benchmark used 200 questions drawn from textbooks."
+    }
+  },
+  {
+    "study_id": "S164",
+    "source_pages_checked": "9-19",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "9-12, 15, 17-18",
+      "note": "LPITutor retrieves course passages and builds prompts using learner information. A separate experiment supplies syllabus content within the prompt."
+    },
+    "residual_uncertainties": [
+      "The paper mentions both GPT-3.5 and GPT-4",
+      "The relationship between the two query sets is unclear",
+      "The study gives no measure of learning"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "9-12, 15, 17-18",
+      "note": "LPITutor answers student questions and retains interaction context."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "9-12, 15, 17-18",
+      "note": "Vector search supplies relevant course passages."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "9-12, 15, 17-18",
+      "note": "The document index describes course texts without a specified domain relation model."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "9-12, 15, 17-18",
+      "note": "The system uses learning preferences, prior knowledge and query history. The origin of the profiles used in the configuration test is unclear."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "9-12, 15, 17-18",
+      "note": "Query processing and prompt assembly follow a defined pipeline."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "9-12, 15, 17-18",
+      "note": "The response generator accesses an external course vector store."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "9-12, 15, 17-18",
+      "note": "The paper describes modular processing with one response generator."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "9-19",
+      "note": "The system uses learning preferences, prior knowledge and query history. The origin of the profiles used in the configuration test is unclear."
+    },
+    "intended_educational_purpose": {
+      "value": "Match answers to course content and the level of the question.",
+      "pages": "9-19",
+      "note": "LPITutor retrieves course passages and builds prompts using learner information. A separate experiment supplies syllabus content within the prompt."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "9-19",
+      "note": "Match answers to course content and the level of the question."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "9-19",
+      "note": "University courses including computer science"
+    },
+    "domain": {
+      "value": "University courses including computer science",
+      "pages": "9-19",
+      "note": "Match answers to course content and the level of the question."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "9-19",
+      "note": "The authors describe 300 queries by difficulty and a comparison of three configurations on computer science questions."
+    }
+  },
+  {
+    "study_id": "S165",
+    "source_pages_checked": "4, 9-13",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "mixed_prototype_and_proposal",
+    "implementation_evidence": {
+      "pages": "4, 9-13",
+      "note": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear."
+    },
+    "residual_uncertainties": [
+      "The first survey received only 28 responses from 266 invited students",
+      "The lecturer reviewed a mock-up",
+      "Changes in teaching and time saved were not measured"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4, 9-13",
+      "note": "Eva collects course feedback in dialogue and asks individual follow-up questions."
+    },
+    "retrieval": {
+      "value": "not_documented",
+      "pages": "4, 9-13",
+      "note": "Instructors provide course-specific questions. No external document search is described."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "4, 9-13",
+      "note": "The course survey lacks an explicit model of subject relations."
+    },
+    "learner_state": {
+      "value": "unclear",
+      "pages": "4, 9-13",
+      "note": "Individual follow-up is reported but the paper does not explain how responses are retained or represented."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "4, 9-13",
+      "note": "The paper describes survey delivery without an explicit planning mechanism."
+    },
+    "external_tool_use": {
+      "value": "not_documented",
+      "pages": "4, 9-13",
+      "note": "A mock-up shows login and reporting features without a documented agent call to external services."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "4, 9-13",
+      "note": "One evaluation bot interacts with participants."
+    },
+    "learner_state_origin": {
+      "value": "unclear",
+      "pages": "4, 9-13",
+      "note": "Individual follow-up is reported but the paper does not explain how responses are retained or represented."
+    },
+    "intended_educational_purpose": {
+      "value": "Collect student comments during a course and help instructors review proposed changes.",
+      "pages": "4, 9-13",
+      "note": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear."
+    },
+    "facing": {
+      "value": "both",
+      "pages": "4, 9-13",
+      "note": "Collect student comments during a course and help instructors review proposed changes."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "4, 9-13",
+      "note": "University course evaluation in business education"
+    },
+    "domain": {
+      "value": "University course evaluation in business education",
+      "pages": "4, 9-13",
+      "note": "Collect student comments during a course and help instructors review proposed changes."
+    },
+    "assessment_setting": {
+      "value": "classroom_course",
+      "pages": "4, 9-13",
+      "note": "The authors surveyed students and interviewed the lecturer after a course evaluation."
+    }
+  },
+  {
+    "study_id": "S166",
+    "source_pages_checked": "3-9",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "4-8",
+      "note": "The chatbot retrieves passages from indexed documents and passes them to GPT-4 to answer course questions."
+    },
+    "residual_uncertainties": [
+      "The demonstration provides no estimate of retrieval accuracy or student learning",
+      "This summary refers to the accessible preprint"
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4-8",
+      "note": "The tutor streams answers to questions in a web chat."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "4-8",
+      "note": "LlamaIndex searches vector representations of two course texts."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "4-8",
+      "note": "Document segments and embeddings do not specify conceptual relations."
+    },
+    "learner_state": {
+      "value": "not_documented",
+      "pages": "4-8",
+      "note": "The system stores conversation history without an explicit learner or task model."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "4-8",
+      "note": "A fixed sequence retrieves text and generates answers."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-8",
+      "note": "LlamaIndex accesses a course vector store in the TypeScript application."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "4-8",
+      "note": "The paper presents one chatbot."
+    },
+    "learner_state_origin": {
+      "value": "not_applicable",
+      "pages": "3-9",
+      "note": "The system stores conversation history without an explicit learner or task model."
+    },
+    "intended_educational_purpose": {
+      "value": "Answer questions about laboratory work using the materials assigned for the course.",
+      "pages": "3-9",
+      "note": "The chatbot retrieves passages from indexed documents and passes them to GPT-4 to answer course questions."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "3-9",
+      "note": "Answer questions about laboratory work using the materials assigned for the course."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "3-9",
+      "note": "University virtual instrumentation course"
+    },
+    "domain": {
+      "value": "University virtual instrumentation course",
+      "pages": "3-9",
+      "note": "Answer questions about laboratory work using the materials assigned for the course."
+    },
+    "assessment_setting": {
+      "value": "conceptual_demonstration",
+      "pages": "3-9",
+      "note": "The prototype illustrates a response to a question about Arduino and LabVIEW."
+    }
   }
 ]

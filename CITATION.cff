@@ -9,10 +9,10 @@ authors:
     given-names: "Marie-Hélène"
   - family-names: "Laforge"
     given-names: "Bertrand"
-version: "1.0.1"
-date-released: "2026-12-14"
+version: "2.0.0"
+date-released: "2026-12-15"
 repository-code: "https://github.com/lengocluyen/educational-ai-agents-survey"
-url: "https://github.com/lengocluyen/educational-ai-agents-survey/tree/v1.0.1"
+url: "https://github.com/lengocluyen/educational-ai-agents-survey/tree/v2.0.0"
 keywords:
   - educational AI agents
   - knowledge grounding
