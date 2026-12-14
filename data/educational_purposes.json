@@ -1,0 +1,1248 @@
+{
+  "unit": "One included paper. Purpose groups overlap; uncertain additional assignments are excluded from counts.",
+  "verification_status": "These AI-assisted purpose assignments have not been checked separately by the authors.",
+  "source_page_convention": "PDF page positions, including any cover page.",
+  "group_rules": {
+    "instruction": {
+      "label": "Tutoring, explanation and practice",
+      "rule": "Direct support for subject learning, explanation, inquiry, skill practice or educational guidance. Includes intended/proposed support; excludes research-only simulation and output-only assessment when no learner-facing support is stated."
+    },
+    "assessment": {
+      "label": "Assessment, diagnosis and feedback",
+      "rule": "Explicit scoring, assessment, diagnosis, error correction, formative feedback, learner-progress/risk interpretation, or checking the quality of educational artifacts (including generated questions/materials and tutor responses). The function must be stated in purpose/note or in a named task in the stored mechanism/grounding. A generic learner model, ordinary explanation/hints, a model self-reflection loop, or researcher evaluation of an otherwise unrelated system does not qualify. Artifact validation and learner assessment are both included and are not interchangeable."
+    },
+    "sequencing": {
+      "label": "Paths and resource recommendation",
+      "rule": "Explicit learning-path planning, resource recommendation/selection, adaptive item/activity selection, spaced-review scheduling or instructional-trajectory planning. Generic personalization/adaptive tutoring alone does not qualify. Teacher-facing curriculum recommendation can overlap with teaching support."
+    },
+    "teaching": {
+      "label": "Teaching and material support",
+      "rule": "Explicit teacher-facing authoring, grading, monitoring, analytics, instructional decisions, institutional teaching support or teacher professional preparation. Learner-facing generation of complete courses is also material authoring; this function is distinct from the extracted target-audience variable."
+    },
+    "reflection": {
+      "label": "Reflection, collaboration and teaching-to-learn",
+      "rule": "Explicit learner reflection/self-regulation/metacognition, peer/group or learner-agent collaborative/co-creative work, or learning by teaching an AI novice. Excludes model self-reflection, merely using a tutor in a class/group, and generic higher-order-thinking claims without one of these interaction functions."
+    },
+    "simulation": {
+      "label": "Simulation and role-play",
+      "rule": "Simulation is an explicit purpose: simulated learners/classes for research or scenario/role-play rehearsal for human learners or teachers. Merely evaluating an ordinary tutor with synthetic learners is not sufficient."
+    },
+    "infrastructure": {
+      "label": "Governance, access and infrastructure",
+      "rule": "Explicit educational privacy/safety/oversight, accessibility, institutional information or integration, enabling agent architecture/service, or construction of reusable educational knowledge structures. The presence of a safeguard as an incidental feature alone is insufficient."
+    }
+  },
+  "records": [
+    {
+      "study_id": "S001",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S002",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S003",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose explicitly includes evaluation within the learning-assistance workflow."
+      }
+    },
+    {
+      "study_id": "S004",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S005",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S006",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S007",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S008",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S009",
+      "purpose_groups": [
+        "instruction",
+        "teaching",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S010",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S011",
+      "purpose_groups": [
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S012",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S013",
+      "purpose_groups": [
+        "instruction",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S014",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S015",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S016",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S017",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S018",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S019",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S020",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose explicitly validates coding-comprehension questions; stored Generator/Validator agents implement educational-artifact checking."
+      }
+    },
+    {
+      "study_id": "S021",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S022",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism names an assessment agent alongside tutoring and tracking.",
+        "reflection": "Stored mechanism explicitly includes a collaboration agent; proposed/implemented status remains the original status."
+      }
+    },
+    {
+      "study_id": "S023",
+      "purpose_groups": [
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S024",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S025",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S026",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S027",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose includes quizzes and stored mechanism names a Quiz agent and mastery tracker."
+      }
+    },
+    {
+      "study_id": "S028",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S029",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism explicitly includes debugging and evaluation in collaborative programming support."
+      }
+    },
+    {
+      "study_id": "S030",
+      "purpose_groups": [
+        "instruction",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S031",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S032",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S033",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S034",
+      "purpose_groups": [
+        "sequencing",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S035",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S036",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S037",
+      "purpose_groups": [
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S038",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism names skill identification and feedback agents, distinct from generic personalization.",
+        "sequencing": "Stored grounding specifies goal-skill gaps and an updated learner profile; professional-upskilling purpose is interpreted together with the implemented planning mechanism."
+      }
+    },
+    {
+      "study_id": "S039",
+      "purpose_groups": [
+        "instruction",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S040",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S041",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S042",
+      "purpose_groups": [
+        "instruction",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S043",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism explicitly supplies CTAT rule-based feedback; this is feedback provision rather than the study comparison of warning messages."
+      }
+    },
+    {
+      "study_id": "S044",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S045",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S046",
+      "purpose_groups": [
+        "instruction",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S047",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note explicitly includes formative analysis."
+      }
+    },
+    {
+      "study_id": "S048",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note states feedback and the stored mechanism names CEFR assessment and feedback stages."
+      }
+    },
+    {
+      "study_id": "S049",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S050",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S051",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S052",
+      "purpose_groups": [
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S053",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S054",
+      "purpose_groups": [
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S055",
+      "purpose_groups": [
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S056",
+      "purpose_groups": [
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S057",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note includes teacher content validation; review this broad assessment/feedback membership if a narrower learner-assessment-only grouping is desired.",
+        "teaching": "Purpose note explicitly includes teacher content validation."
+      }
+    },
+    {
+      "study_id": "S058",
+      "purpose_groups": [
+        "instruction",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "sequencing": "Original architecture matrix planning note explicitly says topic decomposition produces increasing-difficulty subtopics as a learning path."
+      }
+    },
+    {
+      "study_id": "S059",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S060",
+      "purpose_groups": [
+        "instruction",
+        "reflection",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S061",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note explicitly includes strategy feedback."
+      }
+    },
+    {
+      "study_id": "S062",
+      "purpose_groups": [
+        "teaching",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S063",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S064",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S065",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored proposed design-studio architecture explicitly names an evaluation role; proposal status remains unchanged."
+      }
+    },
+    {
+      "study_id": "S066",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note explicitly states clarification, error diagnosis and feedback."
+      }
+    },
+    {
+      "study_id": "S067",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "sequencing": "Stored mechanism explicitly includes recommendation and grounding describes grading-based weak-point recommendations."
+      }
+    },
+    {
+      "study_id": "S068",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S069",
+      "purpose_groups": [
+        "instruction",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S070",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism supplies branching corrective step explanations, rather than ordinary explanation alone."
+      }
+    },
+    {
+      "study_id": "S071",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {
+        "reflection": "Epistemic thinking is stated, but the abbreviated extraction does not explicitly identify learner reflection or collaboration as an interaction function."
+      },
+      "grouping_basis": {
+        "assessment": "Stored grounding includes an explicit prototype rubric."
+      }
+    },
+    {
+      "study_id": "S072",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S073",
+      "purpose_groups": [
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S074",
+      "purpose_groups": [
+        "instruction",
+        "teaching",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "reflection": "Socratic research-question development is grouped with reflective research inquiry; institutional supervision is separately teaching support."
+      }
+    },
+    {
+      "study_id": "S075",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {
+        "teaching": "Human content validation is in progress, but the abbreviated extraction does not establish a distinct teacher-support purpose."
+      }
+    },
+    {
+      "study_id": "S076",
+      "purpose_groups": [
+        "assessment",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "The system purpose is benchmarking pedagogical teacher behavior; stored workflow uses an evaluator and 17 pedagogical rating dimensions."
+      }
+    },
+    {
+      "study_id": "S077",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S078",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S079",
+      "purpose_groups": [
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S080",
+      "purpose_groups": [
+        "assessment",
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S081",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S082",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S083",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note explicitly says feedback generation."
+      }
+    },
+    {
+      "study_id": "S084",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S085",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S086",
+      "purpose_groups": [
+        "instruction",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S087",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S088",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S089",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {
+        "sequencing": "Sound-library suggestions concern creative assets; the stored purpose does not establish learning-resource or learning-path recommendation."
+      },
+      "grouping_basis": {
+        "reflection": "Purpose explicitly states co-creative music and programming learning; this is a learner-agent collaborative function, not evidence of a completed learning trial."
+      }
+    },
+    {
+      "study_id": "S090",
+      "purpose_groups": [
+        "instruction",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S091",
+      "purpose_groups": [
+        "instruction",
+        "teaching",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S092",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S093",
+      "purpose_groups": [
+        "instruction",
+        "teaching",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S094",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S095",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {
+        "assessment": "Socratic strategy prompts are explicit, but a distinct feedback/assessment purpose is not sufficiently established in the stored fields."
+      }
+    },
+    {
+      "study_id": "S096",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S097",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {
+        "sequencing": "Gantt planning supports project management, but a distinct learning-path or educational-resource recommendation purpose is not established."
+      },
+      "grouping_basis": {
+        "assessment": "Stored intended workflow explicitly includes feedback in group-project support; proposed/full implementation qualification is retained."
+      }
+    },
+    {
+      "study_id": "S098",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored proposed architecture explicitly names assessment and monitoring agents.",
+        "sequencing": "Stored proposed adaptive-services architecture explicitly includes a recommender agent."
+      }
+    },
+    {
+      "study_id": "S099",
+      "purpose_groups": [
+        "instruction",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S100",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S101",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S102",
+      "purpose_groups": [
+        "assessment",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored conceptual mechanism explicitly envisions feedback; no implementation is inferred."
+      }
+    },
+    {
+      "study_id": "S103",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S104",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism explicitly extracts weak points from learner prompts."
+      }
+    },
+    {
+      "study_id": "S105",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S106",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S107",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored grounding includes operational cognitive-demand scoring of generated questions."
+      }
+    },
+    {
+      "study_id": "S108",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored learning-by-teaching mechanism explicitly supplies mentor feedback."
+      }
+    },
+    {
+      "study_id": "S109",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S110",
+      "purpose_groups": [
+        "instruction",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "simulation": "Stored mechanism explicitly provides simulated users for human requirements-elicitation practice, rather than merely using simulated learners to evaluate a tutor."
+      }
+    },
+    {
+      "study_id": "S111",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Question-to-concept tagging supports assessment-content interpretation; does not imply learner assessment."
+      }
+    },
+    {
+      "study_id": "S112",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored grounding specifies expected knowledge-point checks and progress control."
+      }
+    },
+    {
+      "study_id": "S113",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S114",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism validates graph paths and uses detectors plus iterative correction of four generated-question error types; comparable to S020 and S107 artifact validation."
+      }
+    },
+    {
+      "study_id": "S115",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored grounding states that explicit objectives and rubric alignment guide evaluator checks of generated course packages."
+      }
+    },
+    {
+      "study_id": "S116",
+      "purpose_groups": [
+        "instruction",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S117",
+      "purpose_groups": [
+        "instruction",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S118",
+      "purpose_groups": [
+        "instruction",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S119",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S120",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored mechanism explicitly includes cognitive-load measurement and a fuzzy knowledge evaluator."
+      }
+    },
+    {
+      "study_id": "S121",
+      "purpose_groups": [
+        "instruction",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S122",
+      "purpose_groups": [
+        "instruction",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S123",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S124",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S125",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {
+        "sequencing": "Adaptive lesson policies are described, but the stored fields do not specify learning-path planning or item/resource selection distinctly from generic adaptation."
+      },
+      "grouping_basis": {
+        "assessment": "Purpose explicitly includes pronunciation feedback."
+      }
+    },
+    {
+      "study_id": "S126",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored grounding specifies error relations, ability dimensions and student skill profiles."
+      }
+    },
+    {
+      "study_id": "S127",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose note explicitly includes knowledge-state prediction."
+      }
+    },
+    {
+      "study_id": "S128",
+      "purpose_groups": [
+        "instruction",
+        "infrastructure"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S129",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Purpose explicitly refines certification questions; stored mechanism includes proposed criterion checks and expert review."
+      }
+    },
+    {
+      "study_id": "S130",
+      "purpose_groups": [
+        "instruction"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S131",
+      "purpose_groups": [
+        "instruction",
+        "assessment"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "assessment": "Stored grounding specifies operational prompt-quality rubric feedback."
+      }
+    },
+    {
+      "study_id": "S132",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S133",
+      "purpose_groups": [
+        "assessment",
+        "reflection",
+        "simulation"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    }
+  ],
+  "source_evidence_reference": "architecture_context.json: intended_educational_purpose (value, note, pages), joined by study_id; review_extraction.json: implemented_mechanism and grounding_actually_used.",
+  "default_grouping_basis": "Purpose value and note interpreted under group_rules, with implemented mechanism and grounding as context. Record-level grouping_basis supplies specific exceptions or explanations."
+}

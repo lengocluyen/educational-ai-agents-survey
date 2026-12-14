@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the version of the review data and analysis code used in your research."
+type: dataset
+title: "A systematic survey of knowledge grounding in educational AI agents"
+authors:
+  - family-names: "Lê"
+    given-names: "Ngọc Luyện"
+  - family-names: "Abel"
+    given-names: "Marie-Hélène"
+  - family-names: "Laforge"
+    given-names: "Bertrand"
+version: "1.0.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/lengocluyen/educational-ai-agents-survey"
+url: "https://github.com/lengocluyen/educational-ai-agents-survey/tree/v1.0.0"
+keywords:
+  - educational AI agents
+  - knowledge grounding
+  - information retrieval
+  - knowledge graphs
+  - learner modeling
+  - multi-agent systems
