@@ -4,7 +4,7 @@
 
 This repository contains the review data and analysis code for **133 papers** on educational AI agents published from January 2019 through June 2026. It examines which knowledge an agent uses to make a decision and which part of that decision the evaluation tests.
 
-[Read the paper summaries](supplementary/paper_summaries.pdf) · [Browse the 133 papers](data/papers.csv) · [Read the coding guide](methodology/coding_guide.md) · [Inspect the selection records](methodology/search_strategy.md)
+[Supplementary PDF with 133 paper summaries and 29 appraisals](supplementary/paper_summaries.pdf) · [Browse the 133 papers](data/papers.csv) · [Read the coding guide](methodology/coding_guide.md) · [Inspect the selection records](methodology/search_strategy.md)
 
 ## An example from the survey
 
@@ -44,10 +44,11 @@ The second command produces the grounding comparisons and the contributing paper
 
 ## Find a paper and its evidence
 
-Use `study_id` (S001–S133) across the data files. For example, S008 describes graph-based diagnosis using simulated learners. Look up S008 in the paper list to identify the source, then check its grounding codes and cited page numbers in the extraction records. The same identifier appears in the PDF summaries. The field `bibkey` is a separate citation key.
+To find a paper cited in the survey, search for its title or DOI in the [paper list](data/papers.csv). Use its `study_id` (S001–S133) to find the corresponding [summary](supplementary/paper_summaries.pdf) and extraction records. For example, GraphMASAL is S008. The survey and the PDF have separate numbered reference lists. The `bibkey` field is the LaTeX citation key.
 
 | File | Contents |
 | --- | --- |
+| [Supplementary PDF](supplementary/paper_summaries.pdf) | Summaries of all 133 papers with source pages, references and six-domain appraisals for 29 papers |
 | [Paper list](data/papers.csv) | Cited versions, identifiers, source checksums and related papers |
 | [Extraction records](data/review_extraction.json) | Study designs, findings, grounding, limitations and source pages |
 | [Architecture and context](data/architecture_context.json) | Features, implementation status, audience and learner state |
@@ -66,6 +67,6 @@ The [coding guide](methodology/coding_guide.md) describes the author checks, AI 
 
 ## Citation
 
-Lê, N. L., Abel, M.-H., & Laforge, B. (2026). *A systematic survey of knowledge grounding in educational AI agents* [Review data and analysis code, version 1.0.0]. GitHub. [Version 1.0.0](https://github.com/lengocluyen/educational-ai-agents-survey/tree/v1.0.0)
+Lê, N. L., Abel, M.-H., & Laforge, B. (2026). *A systematic survey of knowledge grounding in educational AI agents* [Review data and analysis code, version 1.0.1]. GitHub. [Version 1.0.1](https://github.com/lengocluyen/educational-ai-agents-survey/tree/v1.0.1)
 
 Machine-readable citation metadata are available in [CITATION.cff](CITATION.cff).
