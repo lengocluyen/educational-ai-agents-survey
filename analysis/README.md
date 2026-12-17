@@ -10,10 +10,10 @@ Run the commands below from the root of Online Resource 2 with Python 3.9 or lat
 from analysis.dataset import Survey
 
 survey = Survey()
-print(len(survey.ids))                       # 242 included papers
-print(len(survey.technical))                 # 156 with technical outcomes
-print(len(survey.outcome["human_learning"])) # 61 with assessment results
-print(len(survey.reported))                  # 101 reported outcome records
+print(len(survey.ids))                       # 258 included papers
+print(len(survey.technical))                 # 167 with technical outcomes
+print(len(survey.outcome["human_learning"])) # 62 with assessment results
+print(len(survey.reported))                  # 102 reported outcome records
 ~~~
 
 ## Verify the results
@@ -26,7 +26,7 @@ python analysis/reproduce_counts.py
 python analysis/derive.py --output grounding_results.json
 ~~~
 
-The first command verifies the selection flow against included identifiers. The second checks the four derived tables for [overall results](../data/survey_counts.csv), [grounding inputs](../data/survey_inputs.csv), [architecture](../data/survey_architecture.csv) and [coverage](../data/survey_coverage.csv). The third compares decision coverage under both learner-profile rules, repeats the counts without the three papers whose codes the author confirmed separately and without all nine focused inclusions, checks the effect of including R00566 or R01216 separately, omits four examples with incomplete joint-use evidence and calculates the effect of counting the five separately selected tutoring studies. It also checks the 38 matched tasks in Appendix B. The fourth checks the [manuscript counts](manuscript_counts.csv) and co-occurrences. The final command writes a detailed analysis by grounding mechanism, coordination, educational purpose and evidence type.
+The first two commands reconcile selection with the included identifiers and verify the four tables of [overall results](../data/survey_counts.csv), [grounding inputs](../data/survey_inputs.csv), [architecture](../data/survey_architecture.csv) and [coverage](../data/survey_coverage.csv). The third reproduces the Appendix B checks. It reports comparison counts for all technical papers and separately for papers with multiple active mechanisms. It also examines the influence of the eight papers from the stratified sample, the 13 from the check of missing screening reasons and the transfer of learner information in S080. Each omission starts from the full sample. See [comparison evidence](../data/independent_variation.csv) and [decision rules](../methodology/action_rules.md). The fourth command verifies all [manuscript counts](manuscript_counts.csv) and network links. The final command produces results by mechanism, coordination, educational purpose and evidence type.
 
 To regenerate derived files after editing the inputs, run `python analysis/reconcile.py --write`, then `python analysis/survey_tables.py --write`. Inspect the results of `python analysis/reproduce_counts.py --output counts.csv` before updating the published counts.
 

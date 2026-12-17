@@ -169,11 +169,11 @@
         "source_pdf_pages": "PDF pp. 2-4, Figs. 1-2"
       },
       "outcome_validity": {
-        "value": "Verify whether the test items assessed diagram design beyond practiced constraints.",
+        "value": "Coverage beyond the practiced diagram constraints is unclear.",
         "source_pdf_pages": "PDF pp. 2-4, Figs. 1-2"
       },
       "assessment_independence": {
-        "value": "Verify whether automated diagram checks remained available during the post-test.",
+        "value": "Access to automated checks at posttest is unclear.",
         "source_pdf_pages": "PDF pp. 2-4, Figs. 1-2"
       },
       "attrition": {
@@ -181,7 +181,7 @@
         "source_pdf_pages": "PDF pp. 2-4, Figs. 1-2"
       },
       "reporting_completeness": {
-        "value": "Figure 2 gives score bands. Verify the uncertainty around the paired change.",
+        "value": "Figure 2 shows score bands. Precision of the paired change is unclear.",
         "source_pdf_pages": "PDF pp. 2-4, Figs. 1-2"
       },
       "human_sample": {
@@ -226,15 +226,15 @@
         "source_pdf_pages": "Sections 3.2, 6.6.1 and 7.1-7.7, Table 9"
       },
       "assessment_independence": {
-        "value": "Verify whether players could consult either aid during the quiz.",
+        "value": "Access to help during the quiz is unclear.",
         "source_pdf_pages": "Sections 3.2, 6.6.1 and 7.1-7.7, Table 9"
       },
       "attrition": {
-        "value": "Verify the number of complete quiz pairs among the 16 players.",
+        "value": "Complete pairs are unclear.",
         "source_pdf_pages": "Sections 3.2, 6.6.1 and 7.1-7.7, Table 9"
       },
       "reporting_completeness": {
-        "value": "The paper gives both means and SDs. Verify the 14 degrees of freedom.",
+        "value": "The paper gives means and standard deviations. The reported 14 degrees of freedom need clarification.",
         "source_pdf_pages": "Sections 3.2, 6.6.1 and 7.1-7.7, Table 9"
       },
       "human_sample": {
@@ -1597,7 +1597,7 @@
         "source_pdf_pages": "Sections 3.2-3.4, equations 1-3, Fig. 5 and Tables 9-11, pp. 7-11"
       },
       "assessment_independence": {
-        "value": "Verify whether the final test allowed tutor help and who scored it.",
+        "value": "Scoring and tutor access are unclear.",
         "source_pdf_pages": "Sections 3.2-3.4, equations 1-3, Fig. 5 and Tables 9-11, pp. 7-11"
       },
       "attrition": {
@@ -1979,11 +1979,11 @@
         "source_pdf_pages": "Sections 3.1, 3.3, 4 and 5.1, Fig. 3 and Tables 4–5, pp. 4121–4130"
       },
       "assessment_independence": {
-        "value": "Verify who scored the responses and whether students had help on Google Forms.",
+        "value": "Scoring and access to help are unclear.",
         "source_pdf_pages": "Sections 3.1, 3.3, 4 and 5.1, Fig. 3 and Tables 4–5, pp. 4121–4130"
       },
       "attrition": {
-        "value": "Tables 3 and 4 cover 67 students. Verify whether any randomized students were excluded.",
+        "value": "The tables include 67 students. Prior exclusions are unclear.",
         "source_pdf_pages": "Sections 3.1, 3.3, 4 and 5.1, Fig. 3 and Tables 4–5, pp. 4121–4130"
       },
       "reporting_completeness": {
@@ -2341,7 +2341,7 @@
         "source_pdf_pages": "Sections 3-5, Figure 5 and Table 1, pp. 6-11"
       },
       "assessment_independence": {
-        "value": "The examiner checked word meanings. Verify masking and robot access during testing.",
+        "value": "An examiner checked meanings. Masking and robot access are unclear.",
         "source_pdf_pages": "Sections 3-5, Figure 5 and Table 1, pp. 6-11"
       },
       "attrition": {
@@ -2488,7 +2488,7 @@
     "study_id": "R00054",
     "appraisal": {
       "comparator_suitability": {
-        "value": "The comparison tutor omitted fuzzy inference. Verify its alternative estimation method.",
+        "value": "The alternative to fuzzy inference is unspecified.",
         "source_pdf_pages": "Sections 4, 5.3, 5.4.2 and 5.4.4, Tables 4, 10 and 15, pp. 6458–6474"
       },
       "baseline_differences": {
@@ -2500,7 +2500,7 @@
         "source_pdf_pages": "Sections 4, 5.3, 5.4.2 and 5.4.4, Tables 4, 10 and 15, pp. 6458–6474"
       },
       "assessment_independence": {
-        "value": "Verify who graded the exercises and whether tutor access continued.",
+        "value": "Scoring and tutor access are unclear.",
         "source_pdf_pages": "Sections 4, 5.3, 5.4.2 and 5.4.4, Tables 4, 10 and 15, pp. 6458–6474"
       },
       "attrition": {
@@ -2508,7 +2508,7 @@
         "source_pdf_pages": "Sections 4, 5.3, 5.4.2 and 5.4.4, Tables 4, 10 and 15, pp. 6458–6474"
       },
       "reporting_completeness": {
-        "value": "Verify how the means of 8.31 and 7.15 relate to the stated 0-100 scale.",
+        "value": "The tabulated means are difficult to reconcile with the stated 0–100 scale.",
         "source_pdf_pages": "Sections 4, 5.3, 5.4.2 and 5.4.4, Tables 4, 10 and 15, pp. 6458–6474"
       },
       "human_sample": {
@@ -2587,7 +2587,7 @@
         "source_pdf_pages": "PDF pp. 5-11, sections 3.1 and 3.3 and Table 2"
       },
       "assessment_independence": {
-        "value": "Verify who scored open responses and whether students could access teacher tips.",
+        "value": "Scoring of open answers and access to help are unclear.",
         "source_pdf_pages": "PDF pp. 5-11, sections 3.1 and 3.3 and Table 2"
       },
       "attrition": {
@@ -6690,11 +6690,11 @@
         "source_pdf_pages": "Sections III-VI, pp. 6-13, especially skill and action definitions, baselines, human study and Table 3"
       },
       "assessment_independence": {
-        "value": "Verify scoring and access to assistance at both post-tests.",
+        "value": "Scoring and access to help are unclear.",
         "source_pdf_pages": "Sections III-VI, pp. 6-13, especially skill and action definitions, baselines, human study and Table 3"
       },
       "attrition": {
-        "value": "Verify how many of the 30 students per arm returned after one week.",
+        "value": "Return rates by group are unclear.",
         "source_pdf_pages": "Sections III-VI, pp. 6-13, especially skill and action definitions, baselines, human study and Table 3"
       },
       "reporting_completeness": {
@@ -6930,11 +6930,11 @@
         "source_pdf_pages": "2025, Participants, The AI feedback coach, Tables 1-2"
       },
       "assessment_independence": {
-        "value": "Two coders checked agreement on samples. Verify whether group labels were hidden.",
+        "value": "Two coders checked samples. Masking is unclear.",
         "source_pdf_pages": "2025, Participants, The AI feedback coach, Tables 1-2"
       },
       "attrition": {
-        "value": "The quality comparison covers 46 students. Verify missing peer comments by group.",
+        "value": "Missing comments by group are unclear.",
         "source_pdf_pages": "2025, Participants, The AI feedback coach, Tables 1-2"
       },
       "reporting_completeness": {
@@ -7862,7 +7862,7 @@
         "source_pdf_pages": "Sections 6-7, pp. 12-17, especially p. 13 for the active control"
       },
       "assessment_independence": {
-        "value": "Verify access to Guru during both tests and how the cloze responses were scored.",
+        "value": "Tutor access and cloze scoring are unclear.",
         "source_pdf_pages": "Sections 6-7, pp. 12-17, especially p. 13 for the active control"
       },
       "attrition": {
@@ -8273,15 +8273,15 @@
         "source_pdf_pages": "PDF pp. 5 and 8, section 3.1.3 and Table 6. Appendix G on role assignment."
       },
       "assessment_independence": {
-        "value": "Verify access to the dialogue during testing and who scored the responses.",
+        "value": "Dialogue access and scoring are unclear.",
         "source_pdf_pages": "PDF pp. 5 and 8, section 3.1.3 and Table 6. Appendix G on role assignment."
       },
       "attrition": {
-        "value": "Table 6 includes 13 patient participants. Verify enrollment and losses against the version used.",
+        "value": "Table 6 includes 13 students in the patient role. Losses are unclear.",
         "source_pdf_pages": "PDF pp. 5 and 8, section 3.1.3 and Table 6. Appendix G on role assignment."
       },
       "reporting_completeness": {
-        "value": "Section 3.1.3 and Table 6 reverse groups B and C. Check the sample counts by version.",
+        "value": "Section 3.1.3 and Table 6 reverse labels B and C for the expert and chatbot conditions.",
         "source_pdf_pages": "PDF pp. 5 and 8, section 3.1.3 and Table 6. Appendix G on role assignment."
       },
       "human_sample": {
@@ -10168,15 +10168,15 @@
         "source_pdf_pages": "2025, sections 3-4, Figs. 1, 3, 7 and 11-12"
       },
       "assessment_independence": {
-        "value": "The platform computes gains during use. Verify help available on individual questions.",
+        "value": "The platform scores practice. Help on individual items is unclear.",
         "source_pdf_pages": "2025, sections 3-4, Figs. 1, 3, 7 and 11-12"
       },
       "attrition": {
-        "value": "Ten students completed both surveys. Verify the separate number contributing quiz data.",
+        "value": "Ten students completed both surveys. The quiz sample is unclear.",
         "source_pdf_pages": "2025, sections 3-4, Figs. 1, 3, 7 and 11-12"
       },
       "reporting_completeness": {
-        "value": "The median gain is per session and concept. Verify how repeated sessions were weighted.",
+        "value": "The median refers to sessions and concepts. Weighting of repeated sessions is unclear.",
         "source_pdf_pages": "2025, sections 3-4, Figs. 1, 3, 7 and 11-12"
       },
       "human_sample": {
@@ -10337,7 +10337,7 @@
         "source_pdf_pages": "Sections 2.2–3.2, Table 1, Fig. 1 and Appendix A.2, Fig. 7, pp. 250–252 and 256"
       },
       "attrition": {
-        "value": "Only 75 students present at both midterms were analyzed. Verify the starting enrollment.",
+        "value": "The analysis included 75 students present at both exams.",
         "source_pdf_pages": "Sections 2.2–3.2, Table 1, Fig. 1 and Appendix A.2, Fig. 7, pp. 250–252 and 256"
       },
       "reporting_completeness": {
@@ -10386,7 +10386,7 @@
         "source_pdf_pages": "Repository PDF pp. 6-9, sections 3.2-3.3 and Fig. 2"
       },
       "assessment_independence": {
-        "value": "Verify test access restrictions and marking of the short answer.",
+        "value": "Access to assistance and marking of the short answer are unclear.",
         "source_pdf_pages": "Repository PDF pp. 6-9, sections 3.2-3.3 and Fig. 2"
       },
       "attrition": {
@@ -11684,11 +11684,11 @@
         "source_pdf_pages": "Sections 3.3.2, 3.4.1–3.4.3, 3.7, 4.1–4.4 and 5.2.1, Tables 1–2 and Fig. 5, pp. 11–20 and 23–28"
       },
       "assessment_independence": {
-        "value": "Verify whether design experts could identify the interface from the interaction logs.",
+        "value": "Condition masking is unclear.",
         "source_pdf_pages": "Sections 3.3.2, 3.4.1–3.4.3, 3.7, 4.1–4.4 and 5.2.1, Tables 1–2 and Fig. 5, pp. 11–20 and 23–28"
       },
       "attrition": {
-        "value": "Verify that both session logs were available for each of the 24 participants.",
+        "value": "Paired log completeness is unclear.",
         "source_pdf_pages": "Sections 3.3.2, 3.4.1–3.4.3, 3.7, 4.1–4.4 and 5.2.1, Tables 1–2 and Fig. 5, pp. 11–20 and 23–28"
       },
       "reporting_completeness": {
@@ -12255,7 +12255,7 @@
         "source_pdf_pages": "Author manuscript, abstract, sections 2.1–2.2 and Tables 1–2"
       },
       "baseline_differences": {
-        "value": "Verify baseline sprint times and jump distances by group.",
+        "value": "Group-specific starting scores are unclear.",
         "source_pdf_pages": "Author manuscript, abstract, sections 2.1–2.2 and Tables 1–2"
       },
       "outcome_validity": {
@@ -12263,15 +12263,15 @@
         "source_pdf_pages": "Author manuscript, abstract, sections 2.1–2.2 and Tables 1–2"
       },
       "assessment_independence": {
-        "value": "Two doctoral raters assessed peer teaching. Verify who measured the physical tests.",
+        "value": "Two raters assessed peer teaching. The physical test assessors are unclear.",
         "source_pdf_pages": "Author manuscript, abstract, sections 2.1–2.2 and Tables 1–2"
       },
       "attrition": {
-        "value": "Verify how many of the 96 students completed both physical assessments.",
+        "value": "The number completing both tests is unclear.",
         "source_pdf_pages": "Author manuscript, abstract, sections 2.1–2.2 and Tables 1–2"
       },
       "reporting_completeness": {
-        "value": "Verify how the 31.2% improvement combines sprint times and jump distances.",
+        "value": "The paper gives no clear account of how the two measures contributed to the percentage change.",
         "source_pdf_pages": "Author manuscript, abstract, sections 2.1–2.2 and Tables 1–2"
       },
       "human_sample": {
@@ -12682,7 +12682,7 @@
         "source_pdf_pages": "Sections 3.2–3.4, 4.3.2–4.3.3, Tables 1, 8–11, pp. 25945–25947, 25953–25954 and 25961–25962"
       },
       "baseline_differences": {
-        "value": "Classes had similar prior coursework. Verify initial AI literacy across all four conditions.",
+        "value": "Prior coursework was similar. Initial AI literacy is unclear.",
         "source_pdf_pages": "Sections 3.2–3.4, 4.3.2–4.3.3, Tables 1, 8–11, pp. 25945–25947, 25953–25954 and 25961–25962"
       },
       "outcome_validity": {
@@ -12694,7 +12694,7 @@
         "source_pdf_pages": "Sections 3.2–3.4, 4.3.2–4.3.3, Tables 1, 8–11, pp. 25945–25947, 25953–25954 and 25961–25962"
       },
       "attrition": {
-        "value": "The tables cover 114 students and 16 groups. Verify missing work at each assessment.",
+        "value": "The tables cover 114 students. Completeness by task is unclear.",
         "source_pdf_pages": "Sections 3.2–3.4, 4.3.2–4.3.3, Tables 1, 8–11, pp. 25945–25947, 25953–25954 and 25961–25962"
       },
       "reporting_completeness": {
@@ -12743,11 +12743,11 @@
         "source_pdf_pages": "2024, Fig. 2, Table 1, sections 5.3-5.4 and 6-7, Tables 4-5 and 8"
       },
       "assessment_independence": {
-        "value": "Verify quiz scoring and student access to assistance while answering.",
+        "value": "Scoring and access to assistance are unclear.",
         "source_pdf_pages": "2024, Fig. 2, Table 1, sections 5.3-5.4 and 6-7, Tables 4-5 and 8"
       },
       "attrition": {
-        "value": "Table 8 accounts for all 280 students across versions. Verify missing responses by item.",
+        "value": "Table 8 accounts for all 280 students. Missingness by item is unclear.",
         "source_pdf_pages": "2024, Fig. 2, Table 1, sections 5.3-5.4 and 6-7, Tables 4-5 and 8"
       },
       "reporting_completeness": {
@@ -12767,8 +12767,8 @@
         "instructional_action"
       ],
       "evidence_form": "qualitative_account",
-      "measure": "Instructors used simulated responses to revise questions. Check the revision examples against the comparison of quiz versions.",
-      "finding": "Instructors used simulated responses to revise questions. Check the revision examples against the comparison of quiz versions.",
+      "measure": "Revisions to quiz items after instructors examined simulated answers.",
+      "finding": "Instructors revised four questions. The classroom comparison measured responses to different item versions.",
       "source_pdf_pages": "2024, Fig. 2, Table 1, sections 5.3-5.4 and 6-7, Tables 4-5 and 8",
       "source_reference": "https://arxiv.org/pdf/2405.11591v1",
       "measured": "yes"
@@ -13220,15 +13220,15 @@
         "source_pdf_pages": "Sections 3-6, pp. 5, 8-11, Fig. 3 and Table 2"
       },
       "assessment_independence": {
-        "value": "Verify rubric scorers and access to HypoCompass during the timed tests.",
+        "value": "Access to help and scoring are unclear.",
         "source_pdf_pages": "Sections 3-6, pp. 5, 8-11, Fig. 3 and Table 2"
       },
       "attrition": {
-        "value": "Nineteen students passed screening. Verify how many contributed paired scores and times.",
+        "value": "Nineteen students passed screening. Paired counts by outcome are unclear.",
         "source_pdf_pages": "Sections 3-6, pp. 5, 8-11, Fig. 3 and Table 2"
       },
       "reporting_completeness": {
-        "value": "Percentage changes and paired tests are reported. Verify the raw score distributions.",
+        "value": "The paper gives percentage changes and paired tests.",
         "source_pdf_pages": "Sections 3-6, pp. 5, 8-11, Fig. 3 and Table 2"
       },
       "human_sample": {
@@ -13244,8 +13244,8 @@
         "time_effort"
       ],
       "evidence_form": "quantitative",
-      "measure": "Human editing and verification times in Table 2, PDF p. 9. Verify who performed this work before treating it as teacher time.",
-      "finding": "Human editing and verification times in Table 2, PDF p. 9. Verify who performed this work before treating it as teacher time.",
+      "measure": "Time spent verifying and editing generated programming exercises.",
+      "finding": "The authors timed verification and editing as a proxy for instructor workload. An external instructor checked a sample, and one author annotated the remaining material.",
       "source_pdf_pages": "Sections 3-6, pp. 5, 8-11, Fig. 3 and Table 2",
       "source_reference": "https://arxiv.org/pdf/2310.05292v5",
       "measured": "yes"
@@ -15804,7 +15804,7 @@
         "source_pdf_pages": "Method, Assessment of clinical skills and ITS; Results, Waves 1 and 2"
       },
       "baseline_differences": {
-        "value": "Verify initial therapy skill in each cohort before comparing pass rates.",
+        "value": "Initial clinical skill is unclear.",
         "source_pdf_pages": "Method, Assessment of clinical skills and ITS; Results, Waves 1 and 2"
       },
       "outcome_validity": {
@@ -15987,7 +15987,7 @@
         "source_pdf_pages": "PDF pp. 4-5 and 7-10, Table 1 and NLP Accuracy and Errors"
       },
       "assessment_independence": {
-        "value": "Study 1 recall was graded manually. Verify recognition scoring and app access during tests.",
+        "value": "Recall was graded manually in Study 1. Access to help is unclear.",
         "source_pdf_pages": "PDF pp. 4-5 and 7-10, Table 1 and NLP Accuracy and Errors"
       },
       "attrition": {
@@ -16305,8 +16305,8 @@
       "inputs": "L|C",
       "rationale": "Critics use the briefing on understanding and engagement. The evaluator synthesizes the debate using defined labels. Benchmark F1 tests those labels. Removing the entire briefing changes several analyses.",
       "locator": "pp. 1-2, §§2-3, Tables 1-2 and p. 3 Appendices A-B.",
-      "uncertainty": "Appendix B lists the winning argument and stress analysis. The learner information preserved in these summaries can vary.",
-      "sensitivity": "Exclude if the final prompt must show the exact learner fields. Count the briefing only as a mixed stage.",
+      "uncertainty": "The final prompt names the debate winner and stress analysis. It does not show which details of the earlier learner briefing reached the final evaluator.",
+      "sensitivity": "Omit S080 from the common-decision analysis if evidence must explicitly identify the learner information reaching the final evaluator.",
       "source": "https://arxiv.org/abs/2512.22496v1",
       "source_check": "yes"
     },
@@ -17354,7 +17354,7 @@
         "source_pdf_pages": "Sections 3-4, Figs. 1-2, pp. 363-365"
       },
       "baseline_differences": {
-        "value": "Verify starting scores for the two groups in this quasi-experiment.",
+        "value": "Baseline comparability is unclear.",
         "source_pdf_pages": "Sections 3-4, Figs. 1-2, pp. 363-365"
       },
       "outcome_validity": {
@@ -17362,11 +17362,11 @@
         "source_pdf_pages": "Sections 3-4, Figs. 1-2, pp. 363-365"
       },
       "assessment_independence": {
-        "value": "Verify how the post-test was scored and whether pupils could use the tutor.",
+        "value": "Scoring and tutor access are unclear.",
         "source_pdf_pages": "Sections 3-4, Figs. 1-2, pp. 363-365"
       },
       "attrition": {
-        "value": "Verify how many of the 39 and 37 pupils supplied paired scores.",
+        "value": "Complete pairs by group are unclear.",
         "source_pdf_pages": "Sections 3-4, Figs. 1-2, pp. 363-365"
       },
       "reporting_completeness": {
@@ -17415,7 +17415,7 @@
         "source_pdf_pages": "Sections 4.1 and 4.4.1-4.6, Fig. 5, Tables 1, 3 and 5"
       },
       "assessment_independence": {
-        "value": "Verify access to the tutor and scoring arrangements during the post-test.",
+        "value": "Scoring and tutor access are unclear.",
         "source_pdf_pages": "Sections 4.1 and 4.4.1-4.6, Fig. 5, Tables 1, 3 and 5"
       },
       "attrition": {
@@ -17423,7 +17423,7 @@
         "source_pdf_pages": "Sections 4.1 and 4.4.1-4.6, Fig. 5, Tables 1, 3 and 5"
       },
       "reporting_completeness": {
-        "value": "Verify the effect size of .742 against F = 5.52 in Table 5.",
+        "value": "The relation between the reported effect size of .742 and F = 5.52 in Table 5 is unclear.",
         "source_pdf_pages": "Sections 4.1 and 4.4.1-4.6, Fig. 5, Tables 1, 3 and 5"
       },
       "human_sample": {
@@ -17578,7 +17578,7 @@
         "source_pdf_pages": "Sections 3.1, 4.1 and 5.2-5.4, Tables 1 and 9-12"
       },
       "attrition": {
-        "value": "Verify group membership before assessing losses among the 60 volunteers.",
+        "value": "Conflicting group counts prevent a clear account of losses.",
         "source_pdf_pages": "Sections 3.1, 4.1 and 5.2-5.4, Tables 1 and 9-12"
       },
       "reporting_completeness": {
@@ -19296,15 +19296,15 @@
         "source_pdf_pages": "2021, pp. 46-47 and 49-50, section 4.3 and Table 3"
       },
       "assessment_independence": {
-        "value": "Verify chatbot access during testing and who marked the answers.",
+        "value": "Scoring and chatbot access are unclear.",
         "source_pdf_pages": "2021, pp. 46-47 and 49-50, section 4.3 and Table 3"
       },
       "attrition": {
-        "value": "Verify how many of the 36 students supplied both semester test scores.",
+        "value": "The number with both scores is unclear.",
         "source_pdf_pages": "2021, pp. 46-47 and 49-50, section 4.3 and Table 3"
       },
       "reporting_completeness": {
-        "value": "Table 3 gives paired results. Verify the exact p-value displayed as 0.00.",
+        "value": "Table 3 presents paired results and a rounded p-value of 0.00.",
         "source_pdf_pages": "2021, pp. 46-47 and 49-50, section 4.3 and Table 3"
       },
       "human_sample": {
@@ -20600,7 +20600,7 @@
         "source_pdf_pages": "PDF pp. 4, 6-7 and 10-12, Tables 1-5"
       },
       "baseline_differences": {
-        "value": "Verify initial science scores across the odd and even student-number groups.",
+        "value": "Allocation followed odd and even student numbers. Starting scores are unclear.",
         "source_pdf_pages": "PDF pp. 4, 6-7 and 10-12, Tables 1-5"
       },
       "outcome_validity": {
@@ -20608,7 +20608,7 @@
         "source_pdf_pages": "PDF pp. 4, 6-7 and 10-12, Tables 1-5"
       },
       "assessment_independence": {
-        "value": "Verify who scored the tests and whether feedback remained available.",
+        "value": "Scoring and feedback access are unclear.",
         "source_pdf_pages": "PDF pp. 4, 6-7 and 10-12, Tables 1-5"
       },
       "attrition": {
@@ -22027,7 +22027,7 @@
         "source_pdf_pages": "PDF pp. 3-5 and 7-9, Figs. 3 and 6b, Tables 1-3"
       },
       "baseline_differences": {
-        "value": "The same students tried both formats. Verify case difficulty and order balance.",
+        "value": "Students tried both formats. Case and order balance are unclear.",
         "source_pdf_pages": "PDF pp. 3-5 and 7-9, Figs. 3 and 6b, Tables 1-3"
       },
       "outcome_validity": {
@@ -22035,15 +22035,15 @@
         "source_pdf_pages": "PDF pp. 3-5 and 7-9, Figs. 3 and 6b, Tables 1-3"
       },
       "assessment_independence": {
-        "value": "Patient identity was masked. Verify who completed and scored the checklist.",
+        "value": "Patient identity was masked. The scorer is unclear.",
         "source_pdf_pages": "PDF pp. 3-5 and 7-9, Figs. 3 and 6b, Tables 1-3"
       },
       "attrition": {
-        "value": "Verify how many of the 20 students supplied paired checklist results.",
+        "value": "Complete pairs among the 20 students are unclear.",
         "source_pdf_pages": "PDF pp. 3-5 and 7-9, Figs. 3 and 6b, Tables 1-3"
       },
       "reporting_completeness": {
-        "value": "Figure 6b gives elicitation proportions. Verify uncertainty for the paired differences.",
+        "value": "Figure 6b gives elicitation proportions. Precision of the paired difference is unclear.",
         "source_pdf_pages": "PDF pp. 3-5 and 7-9, Figs. 3 and 6b, Tables 1-3"
       },
       "human_sample": {
@@ -22516,8 +22516,8 @@
         "time_effort"
       ],
       "evidence_form": "quantitative",
-      "measure": "Teacher workload under two formats. Verify the workload instrument and the role of the examiner.",
-      "finding": "Teacher workload under two formats. Verify the workload instrument and the role of the examiner.",
+      "measure": "Perceived teacher workload in oral assessment with AIvaluate and face-to-face assessment.",
+      "finding": "Responses to item A4 indicated lower perceived workload with AIvaluate. A single perception item cannot establish the time saved.",
       "source_pdf_pages": "PDF pp. 9, 14, 18-21 and 23-25, sections 3.2.1 to 3.2.3 and workload results.",
       "source_reference": "https://link.springer.com/content/pdf/10.1007/s10639-025-13755-7.pdf",
       "measured": "yes"
@@ -23406,11 +23406,11 @@
         "source_pdf_pages": "Sections 4.2, 5 and 6, pp. 7-8, 10-15, Fig. 4"
       },
       "assessment_independence": {
-        "value": "Three researchers rated reports independently. Verify whether they knew the condition.",
+        "value": "Three researchers scored independently. Masking is unclear.",
         "source_pdf_pages": "Sections 4.2, 5 and 6, pp. 7-8, 10-15, Fig. 4"
       },
       "attrition": {
-        "value": "Twelve students completed both tasks. Verify the number of reports scored in each condition.",
+        "value": "Twelve students completed both tasks.",
         "source_pdf_pages": "Sections 4.2, 5 and 6, pp. 7-8, 10-15, Fig. 4"
       },
       "reporting_completeness": {
@@ -24879,6 +24879,12 @@
       "eligibility": "included",
       "coding": "accept",
       "suggestions_available": true
+    },
+    "learner_contrast": {
+      "source_pdf_pages": "Sections 3.1–3.6, Figures 2–3, Section 4, Tables 2–4 and Section 5.3",
+      "knowledge_or_skill_outcome": "Change in state mathematics test scores",
+      "conditions_or_analysis": "The authors related scores to the content students chose and the focus of their explanations in Math Nation.",
+      "rationale": "The study measured associations across learners. It did not vary hint selection or access to guidance."
     }
   },
   {
@@ -24973,6 +24979,12 @@
       "eligibility": "included",
       "coding": "accept",
       "suggestions_available": true
+    },
+    "learner_contrast": {
+      "source_pdf_pages": "Preprint, Sections 3.1–3.4, pp. 5–10, Sections 4.1–4.3, pp. 11–20 and Section 5.5, pp. 22–23",
+      "knowledge_or_skill_outcome": "Parallel pretest and posttest of course knowledge",
+      "conditions_or_analysis": "Students took tests before and after the course. The separate comparison with a MOOC concerned engagement.",
+      "rationale": "The knowledge scores do not compare two instructional policies or two versions of an agent."
     }
   },
   {
@@ -25098,6 +25110,12 @@
       "coding": "accept",
       "suggestions_available": true,
       "confirmation": "Sections 3.2–3.3 and 5.2. Image-derived characteristics personalize the story. Recall is descriptive. The denominator is 30 characters. The number of children and assessment timing are unreported."
+    },
+    "learner_contrast": {
+      "source_pdf_pages": "Author manuscript, pp. 4–8, sections 3.1–3.5, 4.1–4.4 and 5.1–5.5.2",
+      "knowledge_or_skill_outcome": "Recall of characters in illustrated stories",
+      "conditions_or_analysis": "The authors report 28 of 30 characters recalled for personalized stories and 10 of 30 for conventional stories. The sample size and timing of recall are unclear.",
+      "rationale": "Format and personalization changed together. The authors did not compare the same storytelling system with two profile rules."
     }
   },
   {
@@ -25256,6 +25274,660 @@
       "eligibility": "included",
       "coding": "accept",
       "suggestions_available": true
+    },
+    "learner_contrast": {
+      "source_pdf_pages": "PDF pp. 5–12, sections 3.1–3.4 and 4.1–4.3.2, Tables 1–4, Figs. 1–2 and 4",
+      "knowledge_or_skill_outcome": "Rubric scores on student portfolios",
+      "conditions_or_analysis": "The assistant rated 120 portfolios. Two instructors supplied comparison ratings for a 12-portfolio calibration sample.",
+      "rationale": "Calibration measured scoring agreement. Students did not receive different feedback policies or grounding configurations."
+    }
+  },
+  {
+    "study_id": "R00566",
+    "selection": {
+      "eligibility_reason": "The agent uses a mathematical competency estimate and the concept graph to adjust the difficulty of the next question. This is an educational decision. Code the evidence for question selection separately from evidence of learning.",
+      "eligibility_pages": "Section 3.4, especially 3.4.1 and the reinforcement learning policy"
+    },
+    "source": {
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s44163-026-00924-x.pdf",
+      "source_location": "PDF pp. 5, 8–12 and 18–26, sections 3.3–3.4, 3.7.4 and 4.1–4.5, Tables 2–3 and 5–7, Figs. 6–7"
+    },
+    "verification_status": "Eligibility confirmed by the author after full-text review. The author accepted the proposed coding.",
+    "architecture": {
+      "notes": "A graph neural network updates a concept profile from Moodle response records. A deep Q-network uses that profile to adjust exercise difficulty."
+    },
+    "educational_purpose": {
+      "notes": "Estimate proficiency in mathematics and choose the next exercise for each learner."
+    },
+    "interpretation": {
+      "design": "The authors use exercise banks and retrospective Moodle logs to compare prediction models. They remove graph edges and compare question selection under a learned policy, fixed rules and random choice.",
+      "findings": "Reported assignment accuracy was 88% for the learned policy, 75% for fixed rules and 68% for random choice. Removing half the graph links reduced prediction accuracy from 0.91 to 0.75. The two comparisons address different decisions.",
+      "limitations": "Teacher marks in Table 3 serve as a grading benchmark. Assignment accuracy has an unclear reference standard. Platform retention and progression rates provide no separate mathematics test result.",
+      "grounding": "The agent chooses among existing questions. Its state combines estimated mastery of named skills with the position of each concept in a dependency graph."
+    },
+    "notes": "The 1,000 figure refers to students on p. 5 and responses on p. 18. Table 7 reports satisfaction but gives no survey procedure. A change to question selection counts once under retrieval, consistent with the survey rule for an existing item bank. No external retrieval service is specified. The graph comparison targets prediction only. The human marks in Table 3 serve solely as a reference benchmark. No separate assessment of learning under the compared policies is reported.",
+    "decision": {
+      "actor": "Deep Q-network",
+      "action": "Select the next mathematics question",
+      "rationale": "The policy chooses an exercise from the bank using a state that weights mastery probabilities for individual concepts by graph representations. Table 7 compares selection strategies. Figure 7B relates the difficulty assigned by each strategy to student proficiency. The edge-removal test addresses prediction.",
+      "uncertainty": "The reference for student proficiency in Figure 7B and the controls on the available question pool are incompletely specified.",
+      "sensitivity": "Retain the selection output test but omit the component contrast if an identical candidate set must be documented. Treat the graph perturbation as a separate test.",
+      "inputs": "R|G|L|C",
+      "locator": "PDF pp. 5, 8–12 and 18–26, sections 3.3–3.4, 3.7.4 and 4.1–4.5, Tables 2–3 and 5–7, Figs. 6–7",
+      "source": "https://link.springer.com/content/pdf/10.1007/s44163-026-00924-x.pdf",
+      "source_check": "no"
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00053",
+    "selection": {
+      "eligibility_reason": "In PharmaSimText, simulated pharmacy trainees use the case history and patient responses to choose a question or propose a diagnosis. The system models learner behavior in a diagnostic practice task.",
+      "eligibility_pages": "PDF pp. 3-10, Sections 3.2, 4 and 5, Table 1 and Figs. 3, 5-8",
+      "original_report": "XH010"
+    },
+    "source": {
+      "source_url": "https://arxiv.org/abs/2404.18978v1",
+      "source_location": "PDF pp. 3-10, Sections 3.2, 4 and 5, Table 1 and Figs. 3, 5-8",
+      "eligibility_date": "2024-04-29",
+      "eligibility_reference": "https://arxiv.org/abs/2404.18978v1",
+      "eligibility_basis": "arXiv v1 dated 29 April 2024. The proceedings paper was issued on 12 July 2024.",
+      "analysis_form": "arXiv_pdf",
+      "analysis_version_date": "2024-04-29",
+      "publication_comparison": {
+        "comparison_url": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.15/2024.EDM-long-papers.15.pdf",
+        "publication_doi": "10.5281/zenodo.12729794",
+        "source_pdf_sha256": "816f993c55625f3c1fe8bbcae5e76721121bed1c4e8afabe689b27a301c01e0d",
+        "publication_pdf_sha256": "2cc79b940a41a1e4874d393032bcf471c0914446080837f17466c299636d4bbb",
+        "comparison_status": "The title and authors agree. Extracted text on PDF pages 2 to 13 matched the proceedings version exactly."
+      }
+    },
+    "verification_status": "An author reviewed the full text and confirmed eligibility and the proposed codes.",
+    "architecture": {
+      "notes": "A simulated trainee asks a patient questions and selects a likely cause. In one hybrid model, the language model proposes actions and the reinforcement learning policy chooses among them. The other model reverses these roles."
+    },
+    "educational_purpose": {
+      "notes": "In PharmaSimText, simulated pharmacy trainees use the case history and patient responses to choose a question or propose a diagnosis. The system models learner behavior in a diagnostic practice task."
+    },
+    "interpretation": {
+      "design": "A simulation benchmark compared reinforcement learning, language models and two hybrid approaches on reworded pharmacy cases.",
+      "findings": "The suggestion-assisted policy achieved the highest combined score for diagnostic accuracy and coverage of key questions. The reinforcement learning agent often reached a correct diagnosis after asking few key questions.",
+      "limitations": "The test used new wording for familiar cases. The post-test assessed a simulated trainee. The study did not measure learning by pharmacy students.",
+      "grounding": "The diagnostic objective, dialogue history and available actions guide the next choice. The case scenarios link questions to possible causes. The agents track interactions without estimating individual mastery."
+    },
+    "notes": "Like S031, this paper concerns a simulated learner in an educational environment. The authors call their agents learner models, but the history represents task progress. No separate learner profile drives the action. The case structure is part of the simulator. The list of valid dialogue actions is not a teaching resource bank. Reflection across trials leaves planning uncertain. The hybrid combines two policies within a simulated trainee, with no clear evidence of independent coordinating agents.",
+    "source_confirmation": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00175",
+    "selection": {
+      "eligibility_reason": "For a question from a student or counselor, the campus agent identifies policy entities and ranks graph facts to select supporting information for its reply. The intended service is university access to administrative information.",
+      "eligibility_pages": "Proceedings pp. 725-730, Sections 2-5, Tables 1-2 and Fig. 2",
+      "original_report": "XH011"
+    },
+    "source": {
+      "source_url": "https://doi.org/10.1145/3797552.3797669",
+      "source_location": "Proceedings pp. 725-730, Sections 2-5, Tables 1-2 and Fig. 2",
+      "eligibility_date": "2025-11-21",
+      "eligibility_reference": "https://doi.org/10.1145/3797552.3797669",
+      "eligibility_basis": "ACM reference on p. 725 and publication date recorded by Crossref. The DOI was deposited on 23 April 2026.",
+      "analysis_form": "conference_proceedings"
+    },
+    "verification_status": "An author reviewed the full text and confirmed eligibility and the proposed codes.",
+    "architecture": {
+      "notes": "The agent answers university policy questions using document search and a Neo4j graph. Separate agents plan and simulate dialogues to prepare training data."
+    },
+    "educational_purpose": {
+      "notes": "For a question from a student or counselor, the campus agent identifies policy entities and ranks graph facts to select supporting information for its reply. The intended service is university access to administrative information."
+    },
+    "interpretation": {
+      "design": "A technical benchmark compared policy answers from the same language model under several retrieval methods. Students and counselors provided questions.",
+      "findings": "Answer relevance was 0.74 without retrieval, 0.78 with vector retrieval and 0.92 with retrieval from the uncertainty graph. Context relevance was 0.21 with vector retrieval and 0.65 with the uncertainty graph.",
+      "limitations": "Table 1 lists 680 questions, whereas Section 5.2 reports 420 for the benchmark. The relation between these sets is unclear. The study measured response quality without assessing learning.",
+      "grounding": "Entity and relation rules guide graph construction. During retrieval, the system filters facts by confidence and ranks them by similarity to the question."
+    },
+    "notes": "The function is comparable to S079. The Director plans role order and coordinates dialogue simulation for training. The authors describe no individual learner model for answering policy questions. As in S147, ontology types guide extraction but their effect on selection at query time is unspecified. The graph comparison changes the retrieval method as well.",
+    "decision": {
+      "actor": "Policy retrieval module",
+      "action": "Select facts supporting a response to a university policy question",
+      "inputs": "R|G",
+      "rationale": "The module searches for policy entities, filters graph statements by confidence and ranks them against the query. The ontology guides graph construction. No type or relation constraint on the ranking is specified.",
+      "locator": "Proceedings pp. 725-730, Sections 2-5, Tables 1-2 and Fig. 2",
+      "source": "https://doi.org/10.1145/3797552.3797669",
+      "source_check": "no",
+      "uncertainty": "No decision explicitly uses all three categories together."
+    },
+    "source_confirmation": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00237",
+    "selection": {
+      "eligibility_reason": "Auto-Slides supports learning from research papers. A verification agent identifies missing concepts, and an adjustment agent locates supporting material to revise the slide plan. Learners can request explanations from cited works.",
+      "eligibility_pages": "PDF pp. 2-6, Sections II and III, Figs. 2-3 and Tables I-IV"
+    },
+    "source": {
+      "source_url": "https://arxiv.org/abs/2509.11062v3",
+      "source_location": "PDF pp. 2-6, Sections II and III, Figs. 2-3 and Tables I-IV",
+      "eligibility_date": "2025-09-14",
+      "eligibility_reference": "https://arxiv.org/abs/2509.11062v1",
+      "eligibility_basis": "arXiv v1 posted 14 September 2025. Version 3 posted 1 April 2026 preceded the ICME 2026 publication.",
+      "analysis_form": "arXiv_pdf",
+      "analysis_version_date": "2026-04-01"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "Auto-Slides organizes a research paper for study. One agent checks the proposed slides and another adds missing material. Learners can ask an editor to explain unfamiliar concepts."
+    },
+    "educational_purpose": {
+      "notes": "Auto-Slides supports learning from research papers. A verification agent identifies missing concepts, and an adjustment agent locates supporting material to revise the slide plan. Learners can request explanations from cited works."
+    },
+    "interpretation": {
+      "design": "Thirty undergraduates rated slide editing. A second group of 24 researchers compared slides with chat in a counterbalanced study. Eight experts rated alternative slide structures. Automated comparisons covered 14 papers.",
+      "findings": "The researchers rated structural clarity at 5.90 out of seven for slides and 5.00 for chat. Overall satisfaction showed no significant difference. Content accuracy ratings were usually tied with and without verification and repair.",
+      "limitations": "Perceptions and expert ratings do not measure student understanding. Removing the entire verification and repair stage changes more than retrieval.",
+      "grounding": "The verifier checks whether essential methods, results and conclusions are present. The adjustment agent uses flagged omissions to locate material in the source. The editor can also search cited papers."
+    },
+    "notes": "Section I states that learning from academic papers is the purpose. Learners act as readers. Editing requests and the current deck provide task state, with no explicit learner model. The contrast in narrative structure changes presentation order rather than a grounding mechanism. Testing the parser against the original tables concerns extraction, before revision.",
+    "decision": {
+      "actor": "Adjustment agent",
+      "action": "Select source material to repair a flagged omission",
+      "inputs": "R|C",
+      "rationale": "The adjustment agent uses the high-priority coverage gaps identified by the verifier to locate and incorporate specific text from the paper.",
+      "locator": "PDF pp. 2-6, Sections II and III, Figs. 2-3 and Tables I-IV",
+      "source": "https://arxiv.org/abs/2509.11062v3",
+      "source_check": "no",
+      "uncertainty": "The verification step has the structured paper as input. The first explicit targeted lookup for a specific gap occurs during repair."
+    }
+  },
+  {
+    "study_id": "R00344",
+    "selection": {
+      "eligibility_reason": "MEDCO compares a simulated medical student’s report with a clinical record to select feedback. The student recalls earlier suggestions and disease information to choose further questions during practice.",
+      "eligibility_pages": "Published pp. 124-131, Sections 3.1-3.3 and 4.1-4.6, Tables 1-4 and Fig. 3"
+    },
+    "source": {
+      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-91813-1_8.pdf",
+      "source_location": "Published pp. 124-131, Sections 3.1-3.3 and 4.1-4.6, Tables 1-4 and Fig. 3",
+      "eligibility_date": "2024-08-22",
+      "eligibility_reference": "https://arxiv.org/abs/2408.12496v1",
+      "eligibility_basis": "arXiv v1 posted 22 August 2024. The proceedings chapter appeared online on 12 May 2025.",
+      "analysis_form": "publisher_pdf",
+      "analysis_version_date": "2025-05-12"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "Virtual medical students question simulated patients and radiologists. An expert agent reviews the diagnosis. Students use the feedback in later cases and can discuss a diagnosis with another student agent."
+    },
+    "educational_purpose": {
+      "notes": "MEDCO compares a simulated medical student’s report with a clinical record to select feedback. The student recalls earlier suggestions and disease information to choose further questions during practice."
+    },
+    "interpretation": {
+      "design": "MEDCO simulated clinical training on 259 cases and evaluated diagnostic reports on 247 cases. A separate analysis varied access to memory for 16 training cases in neurology.",
+      "findings": "The average diagnostic rating for GPT-3.5 was 1.965 out of four without training and 2.169 with recalled disease knowledge. The memory experiment measured performance on the final diagnosis.",
+      "limitations": "The study used simulated students. The scores do not establish how well a human learner would choose follow-up questions.",
+      "grounding": "The expert compares the report with a clinical record across five aspects of diagnosis and treatment. In later practice the student retrieves information and suggestions by symptom, disease and case identifier."
+    },
+    "notes": "The memory stores medical facts and suggestions, not explicit estimates of learner competence. The expert sees a complete case. Criteria guide feedback, while symptom-based recall occurs later. Disease identifiers organize records. The ICD hierarchy scores results outside the instructional process.",
+    "decision": {
+      "actor": "Simulated student",
+      "action": "Choose a follow-up question using recalled case information",
+      "inputs": "R",
+      "rationale": "The student retrieves learned information by symptom and disease. The expert used the diagnostic criteria to evaluate a different output in the training scenario.",
+      "locator": "Published pp. 124-131, Sections 3.1-3.3 and 4.1-4.6, Tables 1-4 and Fig. 3",
+      "source": "https://link.springer.com/content/pdf/10.1007/978-3-031-91813-1_8.pdf",
+      "source_check": "no",
+      "uncertainty": "The paper does not establish that the five diagnostic assessment criteria are supplied to the student as criteria for selecting a question."
+    }
+  },
+  {
+    "study_id": "R00366",
+    "selection": {
+      "eligibility_reason": "In ChemVR-AI, the procedural agent uses the current experiment step, object and action detected in a virtual laboratory to select guidance or a warning.",
+      "eligibility_pages": "ACM full text, Sections 3.1-3.2 and 4.1-4.2, Tables 1-2",
+      "original_report": "R00366"
+    },
+    "source": {
+      "source_url": "https://doi.org/10.1145/3737821.3748530",
+      "source_location": "ACM full text, Sections 3.1-3.2 and 4.1-4.2, Tables 1-2",
+      "eligibility_date": "2025-09-21",
+      "eligibility_reference": "https://doi.org/10.1145/3737821.3748530",
+      "eligibility_basis": "ACM, 21 September 2025, article 22",
+      "analysis_form": "publisher_html",
+      "analysis_version_date": "2025-09-21"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "The Sahayak assistant has two agents. One monitors actions in the virtual laboratory and provides guidance or safety warnings. The other answers conceptual questions in the language selected by the student."
+    },
+    "educational_purpose": {
+      "notes": "In ChemVR-AI, the procedural agent uses the current experiment step, object and action detected in a virtual laboratory to select guidance or a warning."
+    },
+    "interpretation": {
+      "design": "Ten high school students took knowledge tests before and after a virtual chemistry experiment and rated the system.",
+      "findings": "Mean knowledge scores rose from 46% to 84%. Students rated the helpfulness of the assistant and engagement at 4.6 out of five.",
+      "limitations": "All students used the same system. The study gave little information about the test or scoring and included no follow-up.",
+      "grounding": "A state machine tracks the experiment. The procedural agent uses the current step, the detected action and the target object to check the sequence and select the next instruction."
+    },
+    "notes": "The system uses procedural and safety criteria in the laboratory. Its experiment state is a task record without a separate estimate of mastery. The examples in Table 1 show the proposed responses to events but give no numerical performance measure. The two agents divide procedural and conceptual support. The voice interface uses transcription and speech synthesis. The study treats safety as an explicit purpose of the training environment.",
+    "appraisal": {
+      "setting": {
+        "value": "A virtual chemistry laboratory in which students performed a hydrogen experiment.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "human_sample": {
+        "value": "Ten high school students with paired scores.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "intervention": {
+        "value": "A virtual laboratory session with procedural guidance, safety warnings and explanations from the Sahayak assistant.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "comparator": {
+        "value": "The same students took a test before the session.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "knowledge_skill_measure": {
+        "value": "A knowledge test scored as a percentage before and after the activity.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "ai_during_assessment": {
+        "value": "The paper does not state whether students could use the assistant during either test.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "timing": {
+        "value": "The posttest followed the laboratory session. No separate follow-up is reported.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "principal_finding": {
+        "value": "Table 2 reports a mean of 46% before the activity and 84% afterwards, a difference of 38 percentage points.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "comparator_suitability": {
+        "value": "All students used both agents. The design cannot separate AI guidance from practice in the virtual laboratory.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "baseline_differences": {
+        "value": "Table 2 gives baseline scores for each student. There was no comparison group.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "outcome_validity": {
+        "value": "The paper gives percentage scores without the items, scoring rules or evidence of test validity.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "assessment_independence": {
+        "value": "The scorer and access to AI during the tests are unspecified.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "attrition": {
+        "value": "All ten participants have paired scores in Table 2.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "reporting_completeness": {
+        "value": "Table 2 gives individual scores and means. Test reliability and uncertainty around the gain are unreported.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      },
+      "causal_interpretation": {
+        "value": "The observed change cannot establish the effect of the agent or retention after the session.",
+        "source_pdf_pages": "ACM full text, Section 4 and Table 2"
+      }
+    },
+    "learner_contrast": {
+      "source_pdf_pages": "ACM full text, Section 4 and Table 2",
+      "knowledge_or_skill_outcome": "Knowledge scores before and after a simulated chemistry experiment",
+      "conditions_or_analysis": "Table 2 reports a mean of 46% before the activity and 84% afterwards, a difference of 38 percentage points.",
+      "rationale": "The same ten students used a single version of the laboratory. Neither the grounding mechanism nor access to adaptive guidance varied between groups."
+    }
+  },
+  {
+    "study_id": "R00427",
+    "selection": {
+      "eligibility_reason": "A campus assistant selects application instructions from the software named in a request. Its agents use these instructions and the screen state to locate course assignments and add them to a task list.",
+      "eligibility_pages": "PDF pp. 1, 3-6, Figs. 1-2, Sections III.A-B and IV.B-D, Table II",
+      "original_report": "R00427"
+    },
+    "source": {
+      "source_url": "https://arxiv.org/abs/2601.01366v1",
+      "source_location": "PDF pp. 1, 3-6, Figs. 1-2, Sections III.A-B and IV.B-D, Table II",
+      "eligibility_date": "2026-01-04",
+      "eligibility_reference": "https://arxiv.org/abs/2601.01366v1",
+      "eligibility_basis": "IEEE SMC 2025, pp. 7586-7591. The source copy was posted on 4 January 2026.",
+      "analysis_form": "arXiv_pdf",
+      "analysis_version_date": "2026-01-04"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "A central agent directs Windows and Android agents to complete campus requests. One task requires finding the assignments for a specific course and adding them to a task list."
+    },
+    "educational_purpose": {
+      "notes": "A campus assistant selects application instructions from the software named in a request. Its agents use these instructions and the screen state to locate course assignments and add them to a task list."
+    },
+    "interpretation": {
+      "design": "The benchmark compared three multimodal models with and without access to application instructions on 104 university tasks.",
+      "findings": "The mean proportion of completed steps was 75.26% with the knowledge base and 60.02% without it.",
+      "limitations": "The benchmark covers campus software tasks. It measures completion and efficiency without assessing student understanding.",
+      "grounding": "The system identifies the software named in the task and retrieves descriptions of its pages and controls. The agents use this information and the current screen to select actions."
+    },
+    "notes": "The installation-specific application records have an explicit structure. The two graphs score execution and do not provide subject relations for the agent. The task sequence and screen state do not represent individual mastery. Application names control retrieval of records. The comparison varies the availability of the interface descriptions while retaining the same models and tasks.",
+    "component_contrast": {
+      "source_pdf_pages": "PDF pp. 3-6, Sections III.B and IV.C-D, Table II",
+      "conditions_or_analysis": "The agent can use a knowledge base of campus software or rely on the same multimodal model without it.",
+      "rationale": "The same application tasks and scoring framework are retained. The change concerns the resource retrieval module."
+    }
+  },
+  {
+    "study_id": "R00465",
+    "selection": {
+      "eligibility_reason": "Flute X GPT uses the musician’s performance events and requests to select practice settings and correct errors. The paper demonstrates the tutor in a scripted trial and two improvised trials.",
+      "eligibility_pages": "PDF pp. 3-8 and 13-15, Fig. 2, Table 1 and Appendix A"
+    },
+    "source": {
+      "source_url": "https://arxiv.org/abs/2405.13050v2",
+      "source_location": "PDF pp. 3-8 and 13-15, Fig. 2, Table 1 and Appendix A",
+      "eligibility_date": "2024-05-19",
+      "eligibility_reference": "https://arxiv.org/abs/2405.13050v1",
+      "eligibility_basis": "arXiv v1 posted 19 May 2024 and v2 on 23 September 2024. The proceedings chapter appeared online on 8 July 2025.",
+      "analysis_form": "arXiv_pdf",
+      "analysis_version_date": "2024-09-23"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "An agent receives spoken requests and performance events. It can change the tempo, select a practice segment and adjust visual or haptic guidance."
+    },
+    "educational_purpose": {
+      "notes": "Flute X GPT uses the musician’s performance events and requests to select practice settings and correct errors. The paper demonstrates the tutor in a scripted trial and two improvised trials."
+    },
+    "interpretation": {
+      "design": "The authors demonstrated Flute X GPT in a scripted trial and two improvised trials in which a developer played the learner.",
+      "findings": "In an improvised example the tutor detected that the player continued blowing during rests and asked for another attempt.",
+      "limitations": "The demonstrations provide no systematic evaluation of skill or of the accuracy of the feedback.",
+      "grounding": "The tutor compares playing with the score and can call functions to load a song or select a segment. Its instructions distinguish sight-reading from playing from memory."
+    },
+    "notes": "The study illustrates a general interface through an implemented music tutor. The action history and current performance support decisions without an explicit mastery model. Selecting a stored song or segment counts as retrieval."
+  },
+  {
+    "study_id": "R00484",
+    "selection": {
+      "eligibility_reason": "The proposed tutor responds to a change in input scaling by showing the relevant transformation and checking the resulting range. This specifies a student action and the corresponding instructional response.",
+      "eligibility_pages": "PDF pp. 5-8, Sections 4.3, 5 and 6, Figs. 2-3",
+      "original_report": "R00484"
+    },
+    "source": {
+      "source_url": "https://conference.pixel-online.net/files/npse/ed0015/FP/10103-STM7823-FP-NPSE15.pdf",
+      "source_location": "PDF pp. 5-8, Sections 4.3, 5 and 6, Figs. 2-3",
+      "eligibility_date": "2026-03-20",
+      "eligibility_reference": "https://doi.org/10.82075/NPSE_2026_15_480",
+      "eligibility_basis": "Pixel conference library, published 20 March 2026, pp. 480-488",
+      "analysis_form": "proceedings_pdf",
+      "analysis_version_date": "2026-03-20"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "Three agents coordinate the presentation of empirical results, software architecture and mathematical explanations."
+    },
+    "educational_purpose": {
+      "notes": "The proposed tutor responds to a change in input scaling by showing the relevant transformation and checking the resulting range. This specifies a student action and the corresponding instructional response."
+    },
+    "interpretation": {
+      "design": "The authors propose a tutoring environment for undergraduate and graduate computer science courses.",
+      "findings": "The paper illustrates how an action in one view would change the explanations in the other views.",
+      "limitations": "The authors describe prototype development and tests with students as future work.",
+      "grounding": "When a student changes input scaling, the proposed system displays the transformation and checks the updated variable range. Scientific reasoning guides the design."
+    },
+    "notes": "Section 4.3 gives an explicit trigger for showing a mathematical explanation. The proposal describes actions on software variables and related mathematical concepts. No representation of student mastery, retrieval mechanism or implemented educational criterion is established. The range check concerns model variables, not a score for student work. The three agents have coordinated roles. The paper does not establish whether the system calls an external computation tool."
+  },
+  {
+    "study_id": "R00594",
+    "selection": {
+      "eligibility_reason": "The ChaoXing assistant selects example-based guidance for a learner’s specific programming difficulty. The paper distinguishes reasoning about integer parity from using Python’s modulo operator and illustrates the different responses.",
+      "eligibility_pages": "Published pp. 61-63, Figs. 5.2-5.4 and Section 5.3.1"
+    },
+    "source": {
+      "source_url": "https://ijesd.com/index.php/ijesd/article/download/208/204",
+      "source_location": "Published pp. 61-63, Figs. 5.2-5.4 and Section 5.3.1",
+      "eligibility_date": "2025-08-20",
+      "eligibility_reference": "https://ijesd.com/index.php/ijesd/article/download/208/204",
+      "eligibility_basis": "International Journal of Education and Social Development 4(1), 20 August 2025.",
+      "analysis_form": "publisher_pdf",
+      "analysis_version_date": "2025-08-20"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "The ChaoXing assistant responds to a specific coding difficulty with questions and examples. A separate programming platform runs tests and displays errors."
+    },
+    "educational_purpose": {
+      "notes": "The ChaoXing assistant selects example-based guidance for a learner’s specific programming difficulty. The paper distinguishes reasoning about integer parity from using Python’s modulo operator and illustrates the different responses."
+    },
+    "interpretation": {
+      "design": "The authors illustrate a vocational college course on data analysis with Python and describe how students request programming help.",
+      "findings": "The examples show how the assistant can help a learner reason through a problem before writing code.",
+      "limitations": "The authors provide no comparison of learner performance with and without the assistant. The grading rules belong to the course.",
+      "grounding": "Queries guide the explanation. The assistant uses examples of integer parity and the modulo operator. The course objectives guide the lesson design."
+    },
+    "notes": "Figures 5.2 and 5.3 distinguish the support offered for two programming problems. Section 5.3.1 describes requests for troubleshooting. The paper does not establish that the assistant itself calls the code checker, retrieves the course materials, uses the grading rubric or maintains a learner profile."
+  },
+  {
+    "study_id": "R00747",
+    "selection": {
+      "eligibility_reason": "Cognitive Mirror uses a score for the learner’s explanation to choose among four responses, including a request for clarification and an accurate restatement. The authors illustrate the prototype in a grammar lesson.",
+      "eligibility_pages": "PDF pp. 2-5, Sections 2.1, 2.4 and 3, Fig. 1"
+    },
+    "source": {
+      "source_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1697554/pdf",
+      "source_location": "PDF pp. 2-5, Sections 2.1, 2.4 and 3, Fig. 1",
+      "eligibility_date": "2025-10-09",
+      "eligibility_reference": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1697554/pdf",
+      "eligibility_basis": "Published 9 October 2025.",
+      "analysis_form": "publisher_pdf",
+      "analysis_version_date": "2025-10-09"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "Students explain a grammar concept to an AI novice. The system can restate an unclear explanation, ask for clarification, point out a gap or give an accurate restatement."
+    },
+    "educational_purpose": {
+      "notes": "Cognitive Mirror uses a score for the learner’s explanation to choose among four responses, including a request for clarification and an accurate restatement. The authors illustrate the prototype in a grammar lesson."
+    },
+    "interpretation": {
+      "design": "The authors demonstrated the Cognitive Mirror prototype in a secondary school grammar lesson with 36 students.",
+      "findings": "During the lesson students revised explanations of relative adverbs after the novice gave incorrect answers.",
+      "limitations": "The observations are anecdotal. Errors on the example quiz were made by the AI novice. Student learning was not scored.",
+      "grounding": "A Teaching Quality Index guides the response. The design also specifies curriculum restrictions and a profile across sessions."
+    },
+    "notes": "The paper describes a working prototype and a demonstration. The index represents explanation quality. Long-term profiling and curriculum retrieval are specified in the design, with insufficient evidence of their operation during the demonstration."
+  },
+  {
+    "study_id": "R00754",
+    "selection": {
+      "eligibility_reason": "Teachers and therapists design role-play for social skills practice. A robot chooses its replies from spoken input, its assigned role and retrieved examples. The pilot assesses language during practice rather than treatment outcomes.",
+      "eligibility_pages": "HAL PDF pp. 2-5, Fig. 1 and Sections 3-4"
+    },
+    "source": {
+      "source_url": "https://hal.science/hal-04811662/document",
+      "source_location": "HAL PDF pp. 2-5, Fig. 1 and Sections 3-4",
+      "eligibility_date": "2024-07-08",
+      "eligibility_reference": "https://hal.science/hal-04811662/document",
+      "eligibility_basis": "ACM CUI conference, 8-10 July 2024. The author copy was deposited on 29 November 2024.",
+      "analysis_form": "author_pdf",
+      "analysis_version_date": "2024-11-29"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "Teachers or therapists assign a social role to a robot. The robot responds to speech during a practice activity, such as a visit to a veterinarian."
+    },
+    "educational_purpose": {
+      "notes": "Teachers and therapists design role-play for social skills practice. A robot chooses its replies from spoken input, its assigned role and retrieved examples. The pilot assesses language during practice rather than treatment outcomes."
+    },
+    "interpretation": {
+      "design": "The authors tested online and offline robot prototypes in English and German with eight adults and two children. Both versions ran with and without retrieval.",
+      "findings": "The authors observed more consistent use of role information with retrieval. Problems with social distance and staying in character persisted.",
+      "limitations": "The pilot provides qualitative observations without a numerical effect estimate. It does not measure changes in social skills.",
+      "grounding": "The system retrieves stories and example dialogues from a vector store. The stories describe the robot and its role."
+    },
+    "notes": "The intended activity is social skills practice with a learning companion under supervision. Figure 1 describes the teacher authoring the exercise. The evaluation concerns robot language. The six evaluation dimensions are applied by the researchers. They are not established as criteria driving the robot."
+  },
+  {
+    "study_id": "R00846",
+    "selection": {
+      "eligibility_reason": "SAGE uses a skill hierarchy and a learning objective to generate a staged lesson. During discussion the agents use that plan and recent turns to decide when to intervene.",
+      "eligibility_pages": "Author manuscript, Phase 1, Phase 2, Algorithms 1-2, Experimental Setup, Evaluation Metrics and Table 2"
+    },
+    "source": {
+      "source_url": "https://www.researchgate.net/publication/400077856_SAGE_A_Compositional_Multi-Agent_LLM_Framework_with_Pedagogical_Reasoning_for_Structured_Collaborative_Problem_Solving",
+      "source_location": "Author manuscript, Phase 1, Phase 2, Algorithms 1-2, Experimental Setup, Evaluation Metrics and Table 2",
+      "eligibility_date": "2026-03-14",
+      "eligibility_reference": "https://doi.org/10.1609/aaai.v40i48.42120",
+      "eligibility_basis": "2026-03-14, Crossref proceedings publication. Author manuscript posted 2026-01-26.",
+      "analysis_form": "author_manuscript_html",
+      "analysis_version_date": "2026-01-26"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "A planner drafts a lesson. Another agent scores it, and an optimizer revises it when the score is low. Conversational agents then select contributions as the group works through the problem."
+    },
+    "educational_purpose": {
+      "notes": "SAGE uses a skill hierarchy and a learning objective to generate a staged lesson. During discussion the agents use that plan and recent turns to decide when to intervene."
+    },
+    "interpretation": {
+      "design": "Researchers compared simulated replies and observed 200 mathematics discussions involving secondary students and agents. The number of individual students was unclear.",
+      "findings": "A model preferred the replies from SAGE in 72.13% of simulated comparisons with a next-speaker prediction baseline. The human study described dialogue roles and scaffolding across turns.",
+      "limitations": "Ratings concerned the resulting messages. Neither evaluation measured the quality of the original lesson plan or changes in student knowledge.",
+      "grounding": "The planner takes a skill tree and a learning objective as inputs. A rubric guides revision. The scenario supplies stage objectives and expected errors for later interventions."
+    },
+    "notes": "The skill tree is explicitly passed to the lesson planner in Algorithm 1. Its construction and exact edges are unspecified. Conversational state concerns group progress and anticipated errors. The eight behavior categories in Table 1 are external evaluation criteria. The authors report no separate test of the hierarchy or the objectives and rubric used for planning.",
+    "decision": {
+      "actor": "SAGE Planner",
+      "action": "Draft the initial pedagogical scenario",
+      "inputs": "G|C",
+      "rationale": "Algorithm 1 combines the skill tree with a learning objective before optimization. The empirical evaluation concerns later messages.",
+      "locator": "Author manuscript, Phase 1, Phase 2, Algorithms 1-2, Experimental Setup, Evaluation Metrics and Table 2",
+      "uncertainty": "The skill tree appears as an argument to the planner without an example of its edges in use.",
+      "sensitivity": "Requiring observed traversal of a specific relation would make the hierarchy uncertain.",
+      "source": "https://www.researchgate.net/publication/400077856_SAGE_A_Compositional_Multi-Agent_LLM_Framework_with_Pedagogical_Reasoning_for_Structured_Collaborative_Problem_Solving",
+      "source_check": "no"
+    }
+  },
+  {
+    "study_id": "R00853",
+    "selection": {
+      "eligibility_reason": "ReQUESTA selects text segments according to a cognitive target, assigns them to specialized question generators and returns ambiguous items for revision against explicit criteria.",
+      "eligibility_pages": "PDF pp. 6-8, 10-12 and 14-18, Sections 3.1, 3.2.2, 3.3.2, 4.1, 4.4, 4.7 and 5, Fig. 1 and Tables 2 and 4-5"
+    },
+    "source": {
+      "source_url": "https://www.mdpi.com/2079-9292/15/6/1209",
+      "source_location": "PDF pp. 6-8, 10-12 and 14-18, Sections 3.1, 3.2.2, 3.3.2, 4.1, 4.4, 4.7 and 5, Fig. 1 and Tables 2 and 4-5",
+      "eligibility_date": "2026-03-13",
+      "eligibility_reference": "https://doi.org/10.3390/electronics15061209",
+      "eligibility_basis": "2026-03-13, publisher and PDF p. 1",
+      "analysis_form": "published_article"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "The planner selects parts of a passage for questions about facts, inferences or the main idea. A controller assigns the material to specialized generators. An evaluator can request revision."
+    },
+    "educational_purpose": {
+      "notes": "ReQUESTA selects text segments according to a cognitive target, assigns them to specialized question generators and returns ambiguous items for revision against explicit criteria."
+    },
+    "interpretation": {
+      "design": "A randomized comparison assigned passage blocks from both question sources to each of 572 adults. Two experts rated the 200 items without knowing their source.",
+      "findings": "Mean item discrimination was 0.39 for ReQUESTA and 0.17 for single-pass GPT-5. The evaluator returned one of 100 items for revision.",
+      "limitations": "The comparison changes planning, generation, evaluation and formatting together. Adult responses served to calibrate item quality. The experiment did not evaluate instruction or gains in reading comprehension.",
+      "grounding": "The requested question type guides the choice of text. A checklist covers clarity, consistency with the correct answer and the plausibility of distractors."
+    },
+    "notes": "The planner chooses specific segments from a user-supplied passage. That selection differs from copying the same complete document into every prompt. The controller performs internal routing. The participant sample was adult. Psychometric item analysis was not a test of learning after instruction.",
+    "decision": {
+      "actor": "ReQUESTA Planner",
+      "action": "Select text segments for each question type",
+      "inputs": "R|C",
+      "rationale": "The planner assigns parts of the passage to cognitive targets before generators draft questions. The expert rubric and discrimination tests concern finished items.",
+      "locator": "PDF pp. 6-8, 10-12 and 14-18, Sections 3.1, 3.2.2, 3.3.2, 4.1, 4.4, 4.7 and 5, Fig. 1 and Tables 2 and 4-5",
+      "uncertainty": "The planner selects within a supplied passage. It does not search an external collection.",
+      "sensitivity": "A definition limited to corpus search would leave only the criteria active.",
+      "source": "https://www.mdpi.com/2079-9292/15/6/1209",
+      "source_check": "no"
+    }
+  },
+  {
+    "study_id": "R00862",
+    "selection": {
+      "eligibility_reason": "In the teacher and student simulation, one agent selects hints and follow-up questions from the mathematics problem and dialogue history. Its partner responds to the guidance and can request clarification.",
+      "eligibility_pages": "PDF pp. 3-6, Sections 2-3, Fig. 1 and Table 1"
+    },
+    "source": {
+      "source_url": "https://arxiv.org/abs/2507.17753v1",
+      "source_location": "PDF pp. 3-6, Sections 2-3, Fig. 1 and Table 1",
+      "eligibility_date": "2025-07-21",
+      "eligibility_reference": "https://doi.org/10.1007/978-3-031-99264-3_32",
+      "eligibility_basis": "2025-07-21, Springer first online. The accepted manuscript was used for extraction.",
+      "analysis_form": "arXiv_pdf"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "Two agents took turns as teacher and student, collaborators, reciprocal tutors or participants in a debate."
+    },
+    "educational_purpose": {
+      "notes": "In the teacher and student simulation, one agent selects hints and follow-up questions from the mathematics problem and dialogue history. Its partner responds to the guidance and can request clarification."
+    },
+    "interpretation": {
+      "design": "The authors compared four pairs of simulated roles with one GPT-4o assistant on 700 difficult mathematics problems over three runs.",
+      "findings": "Mean answer accuracy was 52.33% for the teacher and student pair, 54.10% for peer collaboration and 47.43% for a single assistant.",
+      "limitations": "The agents solved benchmark problems. No study measured whether the hints helped human learners.",
+      "grounding": "The teacher uses the problem and dialogue history to offer hints and ask questions. The student explains intermediate reasoning and can request clarification."
+    },
+    "notes": "Dialogue history records the state of the exchange. No explicit mastery model is specified. The pedagogical goal guides role design. Reference answers are used to evaluate the agents after solving the problem."
+  },
+  {
+    "study_id": "R00995",
+    "selection": {
+      "eligibility_reason": "Simulated students generate responses and errors for a mathematics problem according to assigned proficiency. The corpus combines recorded interactions with synthetic reasoning sequences.",
+      "eligibility_pages": "PDF pp. 3-8, 10 and 12, Sections 3.2-3.3, 4.3, 5.1 and 5.5, Eq. 3 and Tables 2, 4 and 9"
+    },
+    "source": {
+      "source_url": "https://xingyezn.cn/img/papers/sim_stu/paper.pdf",
+      "source_location": "PDF pp. 3-8, 10 and 12, Sections 3.2-3.3, 4.3, 5.1 and 5.5, Eq. 3 and Tables 2, 4 and 9",
+      "eligibility_date": "2025-12-11",
+      "eligibility_reference": "https://doi.org/10.1016/j.eswa.2025.130753",
+      "eligibility_basis": "2025-12-11, first online on PDF p. 1. Expert Systems with Applications volume 304 appeared in 2026.",
+      "analysis_form": "published_article"
+    },
+    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "architecture": {
+      "notes": "CogTutor uses annotated interaction traces to train a language model to respond as a student with a specified level of proficiency."
+    },
+    "educational_purpose": {
+      "notes": "Simulated students generate responses and errors for a mathematics problem according to assigned proficiency. The corpus combines recorded interactions with synthetic reasoning sequences."
+    },
+    "interpretation": {
+      "design": "The authors evaluated models trained on real and synthetic reasoning sequences from middle school mathematics tasks. They compared responses across three proficiency levels.",
+      "findings": "For the fine-tuned Qwen2-7B model, answer accuracy was 25.93% for the low proficiency profile, 40.74% for the middle profile and 59.26% for the high profile.",
+      "limitations": "These scores describe simulated responses. The examples on a shared problem illustrate differences across profiles. They do not measure changes in student knowledge.",
+      "grounding": "Problem metadata link skills and prerequisites. The training data connect each step to skills and feedback. Accuracy, requests for hints and corrections determine proficiency labels."
+    },
+    "notes": "Equation 3 represents prerequisite links but does not show traversal of these edges during response selection. Knowledge components and scoring criteria support reconstruction of the training traces. The role-play model receives a task and proficiency label. Traces reflect both recorded and synthetic behavior. An evaluator interviewing the simulator is outside its architecture.",
+    "decision": {
+      "actor": "Fine-tuned student simulator",
+      "action": "Produce a simulated answer for a proficiency level",
+      "inputs": "L",
+      "rationale": "The model receives a problem and target proficiency. Skills and scoring criteria guide the preparation of training narratives. The authors do not establish that the criteria reach the same response decision as explicit inputs.",
+      "locator": "PDF pp. 3-8, 10 and 12, Sections 3.2-3.3, 4.3, 5.1 and 5.5, Eq. 3 and Tables 2, 4 and 9",
+      "uncertainty": "A proficiency label conditions the response. A domain model used during training need not be consulted at inference.",
+      "sensitivity": "The same-item profile contrast is a qualitative illustration. Requiring a quantified within-item contrast would exclude this example.",
+      "source": "https://xingyezn.cn/img/papers/sim_stu/paper.pdf",
+      "source_check": "no"
     }
   }
 ]

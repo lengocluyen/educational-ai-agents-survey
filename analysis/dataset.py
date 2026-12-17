@@ -62,8 +62,8 @@ class Survey:
         self.papers = indexed(read_csv(path / "survey_coding.csv"), "papers")
         self.ids = set(self.papers)
         indexed(self.papers.values(), "papers", "citation")
-        if len(self.ids) != 242:
-            raise ValueError("The included population must contain 242 unique papers")
+        if len(self.ids) != 258:
+            raise ValueError("The included population must contain 258 unique papers")
         self.evidence = indexed(read("evidence"), "evidence", expected=self.ids)
         self.rules = read("purpose_rules")
         if set(self.rules) != set(PURPOSES):
@@ -165,7 +165,14 @@ class Survey:
                    "assessment_independence", "attrition", "reporting_completeness"}
         if any(not domains <= a.keys() for a in self.appraisals.values()):
             raise ValueError("Incomplete appraisal")
-        if len(self.appraisals) != 67 or len(self.conditions) != 104 or len(self.reported) != 101:
+        for sid in learning:
+            if not self.evidence[sid].get("learner_contrast", {}).get("conditions_or_analysis"):
+                raise ValueError(f"{sid}: missing learner comparison evidence")
+        for sid, item in self.appraisals.items():
+            for field in domains:
+                if re.search(r"\b(?:Verify|Check)\b", str(item[field])):
+                    raise ValueError(f"{sid}: unresolved appraisal prompt in {field}")
+        if len(self.appraisals) != 68 or len(self.conditions) != 105 or len(self.reported) != 102:
             raise ValueError("Check appraisal or outcome record coverage")
 
     def read_tests(self, rows):
@@ -194,6 +201,11 @@ class Survey:
             "excluding_separate_code_check": {s for s, r in self.papers.items() if r["separate_code_check"] == "no"},
             "excluding_focused_screen": {s for s, r in self.papers.items() if r["focused_check"] == "no"},
             "without_uncertain_mechanisms": {s for s in self.ids if None not in self.levels[s].values()},
+            "without_stratified_inclusions": self.ids - {'R00241', 'R00702', 'R00532', 'R00550', 'R00497', 'R00161', 'R00472', 'R00954'},
+            "without_reason_check": self.ids - {'R00427', 'R00754', 'R00366', 'R00995', 'R00846', 'R00484', 'R00747', 'R00594', 'R00344', 'R00862', 'R00853', 'R00237', 'R00465'},
+            "without_hpo": self.ids - {"S080"},
+            "without_adaptive_math": self.ids - {"R00566"},
+            "without_service_and_simulation_cases": self.ids - {"R00053","R00175"},
             "excluding_targeted_routes": {s for s, r in self.papers.items() if r["omit_targeted"] == "no"},
             "excluding_two_screening_groups": {s for s, r in self.papers.items() if r["omit_two_groups"] == "no"},
         }

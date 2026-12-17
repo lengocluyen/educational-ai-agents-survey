@@ -184,7 +184,7 @@ class Chart:
 def publication_years(years):
     g = Chart(166, "Survey papers by year of the cited version")
     total = sum(years.values())
-    left, right, base = 22, WIDTH - 2, 145
+    left, right, base = 28, WIDTH - 2, 145
     columns = range(2019, 2027)
     width = (right - left) / len(columns)
     maximum = max(years.values())

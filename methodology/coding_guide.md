@@ -10,7 +10,7 @@ The survey codes dialogue, resource retrieval, structured domain knowledge, lear
 
 Planning requires the system to select, construct or revise a sequence of actions. A fixed sequence of prompts alone does not qualify. Software used only to access a language model is outside the tool-use category. A task state may record progress or errors without estimating mastery. Where a state is described, `learner_state_origin` distinguishes real learners, simulated learners, both and uncertain cases. Intended audience and observed participants are separate attributes.
 
-The [coordination table](../data/survey_architecture.csv) groups the 78 technical papers using several inputs by `multi_agent_coordination`. The columns count papers with a shared decision, a test of that decision, and a comparison varying an input at that decision. The `untraced` column counts papers where the evidence did not establish joint use. In the [network data](../visualization/age/age_outcomes.csv), coordination and use of a learner model co-occur in 46 papers. Of these, 37 report technical outcomes and 11 directly test the model. Six report learner assessment results. None of the six directly tests the learner model.
+The [coordination table](../data/survey_architecture.csv) groups the 85 technical papers using several inputs by `multi_agent_coordination`. The columns count papers with a shared decision, a test of that decision, and a comparison varying an input at that decision. The `untraced` column counts papers where the evidence did not establish joint use. In the [network data](../visualization/age/age_outcomes.csv), coordination and use of a learner model co-occur in 46 papers. Of these, 37 report technical outcomes and 11 directly test the model. Six report learner assessment results. None of the six directly tests the learner model.
 
 ## Knowledge grounding
 
@@ -34,19 +34,18 @@ The five `level_` columns give the highest level supported for each grounding me
 | `learner_model` | An explicit representation of the learner, such as a mastery estimate, a misconception or a profile of characteristics used to personalize learning material. Conversation history alone does not qualify. |
 | `competency_outcome` | Objectives, assessment criteria, rubrics or explicit competency representations. A rubric used solely by evaluators provides no evidence that the agent used it. |
 
-Figure 8 starts from the 156 papers with technical outcomes. Of these, 140 have at least one active category (level 4 or 5). For each category, [derive.py](../analysis/derive.py) places a paper in one column according to the test evidence.
+Figure 8 starts from the 167 papers with technical outcomes. Of these, 150 used or directly tested a mechanism (level 4 or 5). In each bar, the dark segment counts direct tests of that mechanism (level 5) and the light segment counts use without a direct test of that mechanism (level 4).
 
-- **This type tested** means level 5 for the mechanism in that row. Other tests may also be present.
+The [analysis by mechanism](../analysis/derive.py) subdivides level 4 according to whether the authors tested another mechanism in the same system.
 - **Only other types tested** means level 4 in the row and level 5 for at least one other mechanism.
-- **No type tested directly** means level 4 in the row and no documented level 5 in that paper.
 
-For example, S008 evaluated graph-based diagnosis using simulated profiles. Its graph code is 5 and its retrieval code is 4. It therefore contributes to the first column for the graph and the second for retrieval. The evidence supports a comparison in simulation. The design leaves effects on actual learners open.
+For instance, S008 evaluated graph-based diagnosis using simulated profiles. Its graph code is 5 and its retrieval code is 4. It contributes to the dark segment for graphs and the light segment for retrieval.
 
 Use `objective` for an educational goal, `criteria` for assessment criteria or a rubric and `competency` for an explicit representation of skills or mastery targets. The most specific representation determines `criterion_type`.
 
 ## Evaluation and educational purposes
 
-Each of the 242 papers has one primary design. Human evaluations may be randomized, nonrandomized comparative, uncontrolled pre/post or observational. Other categories are technical benchmark, conceptual design or demonstration, and unclear design. Expert ratings of system outputs alone count as technical evaluation.
+Each of the 258 papers has one primary design. Human evaluations may be randomized, nonrandomized comparative, uncontrolled pre/post or observational. Other categories are technical benchmark, conceptual design or demonstration, and unclear design. Expert ratings of system outputs alone count as technical evaluation.
 
 The five outcome categories overlap. Technical outputs include quality checks on retrieval, generated content and grading. Assisted performance covers tasks completed with help. Knowledge or skill assessment findings require an identifiable assessment and a reported result. A perception survey measures acceptance or usability. Teacher workflow covers time, judgment, delegation or instructional action. Safety, privacy, fairness and cognitive load are interpreted in the relevant settings. A paper can have more than one outcome and may have no completed evaluation.
 
@@ -54,7 +53,7 @@ In the coding table, `human_learning` in `outcomes` corresponds to `assessment_f
 
 ## Assessment conditions and appraisals
 
-The [assessment file](../data/survey_assessments.csv) distinguishes outcomes, conditions and time points. Count each paper once within a category when `result_reported=yes`. A paper can contribute to several categories. Of 67 appraised papers, 61 reported an identifiable result, three were unclear and three lacked a qualifying result. Appraisals cover comparator suitability, baseline differences, outcome validity, assessment independence, attrition and completeness of reporting.
+The [assessment file](../data/survey_assessments.csv) distinguishes outcomes, conditions and time points. Count each paper once within a category when `result_reported=yes`. A paper can contribute to several categories. Of 68 appraised papers, 62 reported an identifiable result, three were unclear and three lacked a qualifying result. The learner_contrast entry records the comparison or the reason why no eligible contrast was identified for each of the 62 papers. Appraisals cover comparator suitability, baseline differences, outcome validity, assessment independence, attrition and completeness of reporting.
 
 | Field | Values |
 | --- | --- |
@@ -64,9 +63,9 @@ The [assessment file](../data/survey_assessments.csv) distinguishes outcomes, co
 
 Human scoring alone does not establish unaided work. A delayed assessment requires a separate follow-up result. Six records in five papers meet this criterion. R00580 contributes two follow-ups. A repeated test can measure later performance without establishing transfer to another task.
 
-Transfer requires a separate result on a new task. No such result was identified in 29 papers. For the other 32, the evidence was unclear. Both categories remain distinct.
+Transfer requires a separate result on a new task. No such result was identified in 29 papers. For the other 33, the evidence was unclear. Both categories remain distinct.
 
-The `learner_comparison` codes describe comparisons reporting a learner result. A narrow comparison varies one documented operation or setting. A module comparison changes how an input is constructed or used while retaining the same instructional function. The component count includes both. A policy comparison varies when or how support is offered. The broader policy count includes component comparisons. The code `none` indicates that no qualifying comparison was identified.
+The `learner_comparison` codes describe comparisons reporting a learner result. A narrow comparison varies one documented operation or setting. A module comparison changes how an input is constructed or used while retaining the same instructional function. The component count includes both. A policy comparison varies access to, or the timing of, grounded support in the same interactive environment and task. Replacing the adviser or changing who delivers instruction does not qualify. The broader policy count includes component comparisons. The code `none` indicates that no qualifying comparison was identified.
 
 ## Mechanism tests
 
@@ -82,7 +81,7 @@ The [test table](../data/survey_tests.csv) covers each active mechanism in each 
 
 A comparison of two complete systems cannot identify the contribution of a component. A technical score for an answer, latency alone, a proposed metric or an illustrative screenshot does not establish a test of passage selection. A simulation qualifies for the process it measures. For a technical paper with multiple mechanisms compare the number at level 5 to the number at levels 4 or 5. Zero tests, a strict subset and equality give the categories none, some and all.
 
-The [coverage table](../data/survey_coverage.csv) compares evidence requirements across the 78 technical papers with multiple active categories. Under the primary rule, 27 tested none, 45 tested some and six tested all. Requiring a component comparison leaves 59, 17 and two respectively. This count concerns any eligible task in the paper. The columns `tested_at_decision` and `component_at_decision` in the test table additionally require a link to the selected decision. Restrict the denominator to `common_decision=yes` for that analysis.
+The [coverage table](../data/survey_coverage.csv) compares 85 technical papers with several active mechanisms. Direct tests covered none, some and all mechanisms in 29, 49 and seven papers respectively. Requiring component comparisons gives 62, 21 and two. Requiring [separate variation](../data/independent_variation.csv) of each mechanism gives 66, 19 and zero. These counts concern any eligible task in the paper. For coverage at the selected decision, use only common_decision=yes and examine tested_at_decision and component_at_decision.
 
 ## Decisions and sensitivity analyses
 
@@ -105,6 +104,8 @@ One researcher screened, extracted and coded the initial records. Two others che
 | 7 | Educational actions, inputs and measures in 26 full texts. |
 | 8 | Eligibility decisions and checks of selected inputs, actions and tests in 41 papers. |
 | 9 | Paper-level classifications, including 53 assessment records from 30 papers. Six evidence notes required clarification. |
-| 10 | Full-text decisions on 11 proposed inclusions from the focused title screen. Nine were included and two excluded. An author checked the proposed codes against the sources for all nine included papers. |
+| 10 | An author examined all 11 proposed inclusions from the title screen, accepted ten with their suggested codes, and excluded R01216. |
 
-The `source_check` flag within `decision` records joint coverage by checks 7 and 8. These checks cover 30 of the 49 shared decisions, including 14 of the 15 with a test at that decision and all four component comparisons. Check 10 concerns the 11 proposed inclusions among [47 priority B records](focused_screening.csv). It leaves the scope of checks 7 and 8 unchanged. The other 36 screening decisions have no recorded author response in this check. The separate_code_check field marks R00376, R00418 and R00987. The author confirmed these three sets of codes separately. In the focused screening table, initial_code_review records the worksheet entry and code_review records the final decision. General coding checks do not imply a separate verification of every decision link.
+The source_check flag in decision records refers to checks 7 and 8 only. These cover 30 of the 53 common decisions, including 14 of the 16 with a linked test and four of the five component comparisons. Check 10 concerns the 11 proposed inclusions among [47 priority B records](focused_screening.csv). The other 36 decisions in that screen were AI-assisted. The separate_code_check field marks R00376, R00418 and R00987, whose codes the author confirmed after the worksheet. R00566 was included after a full-text decision and confirmation of its codes. The initial_code_review column preserves the initial worksheet entry and code_review records the final decision.
+
+The 16 targeted abstract checks, the 110 checks of missing screening reasons and the separate-variation classifications used AI assistance. The field source_check has the narrower scope described above. An author checked the pharmacy simulation (R00053) and the campus information service (R00175) against the full papers and accepted both sets of codes. The 13 papers included from the [110-record check](screening.csv) received AI-assisted full-text classifications without a separate author check. They are R00237, R00344, R00366, R00427, R00465, R00484, R00594, R00747, R00754, R00846, R00853, R00862, R00995. The field `verification_status` identifies them in the data. Excluding them gives 16 of 50 decisions tested and five component comparisons, compared with 16 of 53 and five in the full survey.

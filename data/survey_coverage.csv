@@ -1,6 +1,7 @@
 ﻿rule,papers,none,some,all
-any_direct_test,78,27,45,6
-exclude_representation_only,78,38,36,4
-component_comparison,78,59,17,2
-omit_uncertain_grounding,64,20,40,4
-merge_graph_and_ontology,78,27,44,7
+any_direct_test,85,29,49,7
+exclude_representation_only,85,40,40,5
+component_comparison,85,62,21,2
+separate_variation,85,66,19,0
+omit_uncertain_grounding,71,22,44,5
+merge_graph_and_ontology,85,29,47,9

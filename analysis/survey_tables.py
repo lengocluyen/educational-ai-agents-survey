@@ -53,7 +53,7 @@ def checked_tables(folder):
                               test_type=d.tests[i, m], common_decision=paper['common'],
                               tested_at_decision='yes' if c in paper['action_tests'] else 'no',
                               component_at_decision='yes' if c in paper['action_comparisons'] else 'no'))
-    if len(d.ids) != 242 or len(set(r['outcome_id'] for r in d.conditions)) != len(d.conditions):
+    if len(d.ids) != 258 or len(set(r['outcome_id'] for r in d.conditions)) != len(d.conditions):
         raise ValueError('Check survey and assessment IDs')
     if ({r['study_id'] for r in d.reported if r['timing_category'] == 'delayed'}
             != {s for s, r in records.items() if r['delayed'] == 'yes'}):
@@ -68,6 +68,14 @@ def checked_tables(folder):
                                  varied=sum(r['action_comparisons'] != '-' for r in common),
                                  untraced=len(eligible)-len(common)))
     sensitivity = []
+    contrast_rows = read_csv(folder / 'independent_variation.csv')
+    flags = {(r['study_id'], r['mechanism']): r['separate_variation'] for r in contrast_rows}
+    eligible_pairs = {key for key, t in d.tests.items() if t == 'comparison'}
+    if (len(flags) != len(contrast_rows) or set(flags) != eligible_pairs or
+            not set(flags.values()) <= {'yes', 'no', 'unclear'} or
+            not all(r['source_location'].strip() and r['reason'].strip() for r in contrast_rows)):
+        raise ValueError('Check component-level source notes and separate variation')
+
     def coverage(rule, pool, kinds, combine=False):
         counts = Counter()
         for s in pool:
@@ -77,7 +85,7 @@ def checked_tables(folder):
                     continue
                 key = 'graph_or_ontology' if combine and m in ('knowledge_graph', 'ontology_semantic_web') else m
                 used.add(key)
-                if d.tests[s, m] in kinds:
+                if d.tests[s, m] in kinds and (rule != 'separate_variation' or flags[s, m] == 'yes'):
                     tested.add(key)
             if len(used) >= 2:
                 counts['all' if used == tested else 'some' if tested else 'none'] += 1
@@ -87,6 +95,7 @@ def checked_tables(folder):
     coverage('any_direct_test', multi, all_types)
     coverage('exclude_representation_only', multi, all_types - {'representation'})
     coverage('component_comparison', multi, {'comparison'})
+    coverage('separate_variation', multi, {'comparison'})
     coverage('omit_uncertain_grounding', {s for s in multi if None not in d.levels[s].values()}, all_types)
     coverage('merge_graph_and_ontology', multi, all_types, True)
     totals, inputs = [], []
