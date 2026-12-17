@@ -10,13 +10,13 @@ Run the commands below from the root of Online Resource 2 with Python 3.9 or lat
 from analysis.dataset import Survey
 
 survey = Survey()
-print(len(survey.ids))                       # 233 included papers
-print(len(survey.technical))                 # 150 with technical outcomes
-print(len(survey.outcome["human_learning"])) # 57 with assessment results
-print(len(survey.reported))                  # 96 reported outcome records
+print(len(survey.ids))                       # 242 included papers
+print(len(survey.technical))                 # 156 with technical outcomes
+print(len(survey.outcome["human_learning"])) # 61 with assessment results
+print(len(survey.reported))                  # 101 reported outcome records
 ~~~
 
-## Verify the published results
+## Verify the results
 
 ~~~sh
 python analysis/reconcile.py
@@ -26,7 +26,7 @@ python analysis/reproduce_counts.py
 python analysis/derive.py --output grounding_results.json
 ~~~
 
-The first command verifies the selection flow against included identifiers. The second checks the four derived tables for [overall results](../data/survey_counts.csv), [grounding inputs](../data/survey_inputs.csv), [architecture](../data/survey_architecture.csv) and [coverage](../data/survey_coverage.csv). The third checks the task-level comparison in Appendix B. The fourth checks the [manuscript counts](manuscript_counts.csv) and co-occurrences. The final command writes a detailed analysis by grounding mechanism, coordination, educational purpose and evidence type.
+The first command verifies the selection flow against included identifiers. The second checks the four derived tables for [overall results](../data/survey_counts.csv), [grounding inputs](../data/survey_inputs.csv), [architecture](../data/survey_architecture.csv) and [coverage](../data/survey_coverage.csv). The third compares decision coverage under both learner-profile rules, repeats the counts without the three papers whose codes the author confirmed separately and without all nine focused inclusions, checks the effect of including R00566 or R01216 separately, omits four examples with incomplete joint-use evidence and calculates the effect of counting the five separately selected tutoring studies. It also checks the 38 matched tasks in Appendix B. The fourth checks the [manuscript counts](manuscript_counts.csv) and co-occurrences. The final command writes a detailed analysis by grounding mechanism, coordination, educational purpose and evidence type.
 
 To regenerate derived files after editing the inputs, run `python analysis/reconcile.py --write`, then `python analysis/survey_tables.py --write`. Inspect the results of `python analysis/reproduce_counts.py --output counts.csv` before updating the published counts.
 

@@ -2,7 +2,7 @@
 
 The survey covers English-language papers published or posted from 1 January 2019 through 30 June 2026. A paper had to describe how an agent used information to select an educational action. A proposed system qualified if it specified the choice and its inputs. This rule includes tutoring, assessment, learner simulation and educational services with a specified decision. A prediction, static interface or offline tagging process alone was insufficient. The survey excluded retracted articles.
 
-We matched publication versions by title, authors, system, tasks and participants. An extension that reanalysed the same participants, tasks and outcomes counted once. Separate papers on one system could qualify when the tasks, designs or evidence differed. These papers may share participants. The [survey data](../data/survey_coding.csv) give the cited year for Figure 2 and a link to the source used for coding. When an exact public availability date was uncertain, screening used the conference dates for S027, S081 and S151 and the May 2026 indexing record for S098.
+We matched publication versions by title, authors, system, tasks and participants. An extension that reanalysed the same participants, tasks and outcomes counted once. Separate papers on one system could qualify when the tasks, designs or evidence differed. These papers may share participants. The [survey data](../data/survey_coding.csv) give the cited year for Figure 2 and a link to the source used for coding. When an exact public availability date was uncertain, screening used conference dates for S027, S081 and S151. We used indexing evidence for S098 (May 2026) and R00688 (April 2026).
 
 ## Figure 1
 
@@ -12,11 +12,11 @@ The [screening records](screening.csv) contain one row per database record after
 | --- | --- | --- |
 | Identification | 1,498 database entries and five recorded manual additions | 78 distinct OpenAlex records from two title searches |
 | Screening | 1,463 records after removal of 40 duplicates | 24 outside scope and two linked versions |
-| Selected for full-text review | 360 reports after screening out 1,099 records and merging four links | 52 reports |
-| Assessed for eligibility | 268 reports, with 92 lacking usable full text | 29 reports, with 23 unavailable |
-| Included | 213 papers after 50 exclusions, two linked versions and three unresolved decisions | 19 papers after accounting for ten overlaps, plus one known paper |
+| Selected for full-text review | 393 reports after screening out 1,065 records and merging five links | 52 reports |
+| Assessed for eligibility | 284 reports, with 109 lacking usable full text | 29 reports, with 23 unavailable |
+| Included | 222 papers after 55 exclusions, two linked versions and five unresolved decisions | 19 papers after accounting for ten overlaps, plus one known paper |
 
-The two routes contributed **233 papers**. Three unavailable reports (NR005, R00062 and R00692) also appear in the OpenAlex list. Unavailable totals are specific to each route.
+The two routes contributed **242 papers**. Three unavailable reports (NR005, R00062 and R00692) also appear in the OpenAlex list. Unavailable totals are specific to each route.
 
 Run `python analysis/reconcile.py` from the package root to check the record links, decisions, sampling strata, query positions, omission flags and included identifiers. The `--write` option rebuilds the report index from the screening records.
 
@@ -24,21 +24,29 @@ Run `python analysis/reconcile.py` from the package root to check the record lin
 
 The original collection combined an export of 1,147 records with 351 Scopus entries. The combined export identified Semantic Scholar in 508 entries, OpenAlex in 401, Crossref in 237 and HAL in 20. An entry could identify several sources. Complete source-specific queries, execution dates, database hit totals, limits, sorting and pagination were unavailable for these exports. The search expressions below preserve the concepts and recorded query variants.
 
-The 1,458 database records have identifiers R00001 to R01458. Among the selected reports, 359 database records refer to 355 reports. S018, S073, S090 and S113 each have two links. XH002 was matched using a title variant. No database link was established for S122, U005 or XH005 to XH007. The search summary records five manual additions, but their identities cannot be inferred from this numerical match.
+The 1,458 database records have identifiers R00001 to R01458. Among the selected reports, 393 database records refer to 388 reports. R00059, S018, S073, S090 and S113 each have two links. XH002 was matched using a title variant. No database link was established for S122, U005 or XH005 to XH007. The search summary records five manual additions, but their identities cannot be inferred from this numerical match.
 
 - `record` identifies the screening entry. `report` links to the report index and, for included papers, to `study_id`. The identifiers of unlinked reports serve as both keys. A `merged` row supplies an additional link to an existing report.
 - `decision` records the disposition used in Figure 1. `reason` and `evidence_basis` describe the decision, and `source_reference`, `source_location`, `source_sha256` and `access_evidence` identify available evidence. A blank entry means the information was unavailable or inapplicable. For X006 the record gives the title and exclusion reason, but no source link or file checksum. The `reference_id` and `related_record` columns preserve cross-references.
 - `screening_reason` preserves an earlier screening label when it differs from the final reason. `eligibility_evidence` and `uncertainty` retain qualifications. Six exclusion or removal records (XH008 to XH011, XH013 and XH014) lack a specific original reason. XH007, XH010 and XH011 remain excluded, although a reviewer judged their educational scope uncertain. The notes on the available sources do not establish the original exclusion reasons.
 
-We followed available DOI, publisher, repository and OpenAlex links. Individual retrieval attempts were incompletely recorded. The 92 reports without usable full text include a partial preview (U002). R00008 and R00565 each have one entry despite multiple checks. NR032 was excluded using language metadata. Of the assessed reports, R00037 and R00360 were linked to S010 and S035. The available texts of R00388, R00494 and R00735 left the role of the agent in selecting educational support unresolved.
+We followed available DOI, publisher, repository and OpenAlex links. Individual retrieval attempts were incompletely recorded. The 109 reports without usable full text include a partial preview (U002). R00008 and R00565 each have one entry despite multiple checks. NR032 was excluded using language metadata. Of the assessed reports, R00037 and R00360 were linked to S010 and S035. The available texts of R00367, R00388, R00494, R00735 and R01054 left the role of the agent in selecting educational support unresolved.
 
 ## Screening priorities and sensitivity analyses
 
 We prioritized titles and abstracts using terms for educational contexts, agents, adaptation and evaluation. The case-insensitive title expression for retrieval and graph systems was `\brag\b|retrieval[\W_]*augment|graph[\W_]*rag|knowledge[\W_]*graph`. The screening file records the route used for each decision. We examined all 65 records where relevant cues appeared together in one sentence and sampled ten records in each of seven other abstract or missing-abstract groups. Within each group, records were ordered by the hexadecimal SHA-256 digest of the UTF-8 string `KAIS-AGE-2026-12-16|` followed immediately by the database identifier. The first ten were selected. Six other records were examined directly.
 
-For the remaining 899 prioritized records, `review_priority` and `priority_basis` describe the indications of adaptive support. We examined 24 of these records for eligibility. The 875 other records retained their screening decisions. This purposive check does not estimate the number of eligible papers among them.
+For the remaining 899 prioritized records, `review_priority` and `priority_basis` describe the indications of adaptive support. We examined 24 for adaptive support. The [focused screen](focused_screening.csv) covers all 47 remaining priority B records with only title evidence. The other 828 retained their decisions. These checks do not estimate the number of eligible studies in the remaining records.
 
-The omission analyses each start from the complete survey. `omit_targeted=yes` identifies five included title matches and the 19 OpenAlex additions, leaving 209 papers. `omit_two_groups=yes` identifies 15 inclusions from the bibliographic screen and 14 from the adaptive support check, leaving 204. Neither flag changes eligibility.
+An author checked the 11 proposed inclusions against full texts. The author confirmed nine inclusions and excluded two. The other 36 records retain the AI-assisted screening decisions. The author checked and accepted the proposed codes for all nine papers, six in the worksheet and three in a subsequent source check (R00376, R00418 and R00987). In the focused screen, author_evidence and author_decision record the author's assessment after clarification. No author response is inferred from an empty field. The focused screen gives the original labels, source evidence, dates and current decisions. R00688 has April 2026 indexing evidence and an October issue. R00847 has a May 2026 index record and a September issue. Its introduction alone was available, so it remains outside the survey.
+
+R00100 duplicates R00059 despite a letter/digit difference in the DOI. R00549 is correspondence about S085. Thirteen records were screened out using abstracts or publication details. We sought the remaining 33 full texts. Seventeen were unavailable or incomplete. Among 16 assessed papers, nine were included, five were excluded and two remained unresolved. R00367 leaves the allocation of instructional choices between teacher and tutor unclear. R01054 estimates learner motivation but gives insufficient information on which feedback the estimate selects.
+
+The author excluded R01216 after reading the full article because the design left the selection of a particular activity insufficiently specified. The initial worksheet recorded a preview. The author subsequently confirmed full-text review. R00693 qualifies because the agent selects portfolio evidence and uses it to assess performance against rubric criteria.
+
+The author classified R00566 as a neural-network assessment paper and retained the exclusion. Its policy selects the next question using a proficiency estimate. This is an exception to the functional rule. Counting it increases the number of specified common decisions from 49 to 50, those with a linked test from 15 to 16 and component comparisons from four to five. The [alternative codes](eligibility_sensitivity.csv) are AI-assisted and apply only to this sensitivity analysis. The file also records R01216 as a design-only alternative. Neither paper is counted in the 242 survey papers. R01002, R00689 and R00829 remain without a usable full text. Their abstracts identify adaptive music learning, a two-agent nursing simulation and tailored patient education respectively. The abstracts leave the operative selection rules unclear.
+
+The omission analyses each start from the complete survey. `omit_targeted=yes` identifies five included title matches and the 19 OpenAlex additions, leaving 218 papers. `omit_two_groups=yes` identifies 15 inclusions from the bibliographic screen and 14 from the adaptive support check, leaving 213. An additional check in the analysis files omits the three papers whose codes the author confirmed separately. It leaves 239 papers, 15 of 48 with a test at the selected decision and four component comparisons. Omitting all nine focused inclusions leaves 233.
 
 ## Additional sources
 
@@ -48,7 +56,7 @@ On 15 December 2026 a known-study check identified [Na Nongkhai and colleagues](
 
 ## Separate instructional comparisons
 
-The [three searches](coverage_queries.json) and [38 result positions](coverage_screen.csv) concerned changes in instructional support within a tutor and measured learner outcomes. They allowed studies without agent terminology. The [five comparison studies](external_cases.csv) include three search matches and two other known papers. They supply examples of teaching comparisons and remain outside Figure 1 and the survey counts.
+The [three searches](coverage_queries.json) and [38 result positions](coverage_screen.csv) concerned changes in instructional support within a tutor and measured learner outcomes. They allowed studies without agent terminology. The [five comparison studies](external_cases.csv) include three search matches and two other known papers. They met the functional and date requirements. The ADVENTURE check concerned a known system irrespective of its evaluation. The five instructional cases were selected specifically for a comparison and a measured learner outcome. We kept this outcome-selected set separate when estimating frequencies. We found no matches by title, DOI or source checksum to the survey papers. This check cannot establish participant independence. Counting all five as additional papers with scores gives 7 of 66 under the component rule and 16 of 66 under the policy rule. These calculations do not add cases to the 49 shared decisions.
 
 ## Search expressions for the original collection
 

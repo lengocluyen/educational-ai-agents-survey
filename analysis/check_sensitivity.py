@@ -1,8 +1,8 @@
 """Reproduce the matched tasks in Appendix B and the single-rule alternatives.
 
-Run python analysis/check_sensitivity.py. Only survey_coding.csv and evidence.json
-are read. Paper identifiers link source judgments to the analysis. Counts refer
-to distinct papers, even when several measures test the same input.
+Run python analysis/check_sensitivity.py. Use survey_coding.csv, evidence.json and
+methodology/external_cases.csv. Paper identifiers link source judgments to the analysis. Each paper contributes once to paper totals.
+The paired analysis counts distinct combinations of paper and input.
 """
 import argparse
 import json
@@ -120,8 +120,7 @@ def alternatives(papers, evidence):
         "Treat SeisTutor as one module": (len(components | {"R00128"}), len(learners)),
         "Require a specified alternative estimator": (len(components - {"R00054"}), len(learners)),
     }
-    require(list(rows.values()) == [(14, 46), (16, 46), (15, 46), (4, 46), (3, 46),
-                                    (3, 57), (3, 59), (3, 56), (11, 57), (4, 57), (2, 57)],
+    require(list(rows.values()) == [(15, 49), (17, 49), (16, 49), (4, 49), (3, 49), (3, 61), (3, 63), (3, 60), (11, 61), (4, 61), (2, 61)],
             "Appendix B alternatives")
     return rows
 
@@ -145,13 +144,78 @@ def source_versions(papers, evidence):
     require({s for s, e in evidence.items() if "alternative_copy" in e.get("source", {})}
             == {"S050", "S117"}, "Source-copy comparison")
     primary = coverage(False)
-    require(len(primary) == 74 and primary == coverage(True), "Source versions")
+    require(len(primary) == 78 and primary == coverage(True), "Source versions")
     checks = {s for s, e in evidence.items() if e.get("decision", {}).get("source_check") == "yes"}
     common = {s for s, r in papers.items() if r["common"] == "yes"}
     tested = {s for s in common if papers[s]["action_tests"] != "-"}
     varied = {s for s in tested if papers[s]["action_comparisons"] != "-"}
-    require(len(checks & common) == 30 and tested <= checks and len(varied) == 4,
+    require(len(checks & common) == 30 and len(tested & checks) == 14 and len(varied & checks) == 4,
             "Decision check coverage")
+
+
+def focused(papers, evidence, folder):
+    """Compare the same papers under one different criterion at a time."""
+    base = {i for i, r in papers.items() if r["focused_check"]=="no"}
+    subset = {i for i, r in papers.items() if r["separate_code_check"]=="no"}
+    require(len(base)==233 and len(subset)==239, "focused and follow-up samples")
+    common = {i for i, x in papers.items() if x["common"] == "yes"}
+    require({"S024","R00441","S045","R00486"} <= common, "profile and design examples")
+    def profile(ids, broad):
+        pairs = {(i, k) for i in ids for k in papers[i]["active"].split("|")}
+        tests = {(i, k) for i in ids for k in papers[i]["action_tests"].split("|") if k != "-"}
+        if broad:
+            tests.add(("S024", "L"))
+        touched = {i for i, k in tests}
+        all_inputs = ids - {i for i, k in pairs - tests}
+        return (len(touched), len(all_inputs), len(ids), sum(k=="L" for i,k in tests),
+                sum(k=="L" for i,k in pairs), len(tests), len(pairs))
+    require(profile(base & common,False)==(14,2,46,2,30,16,116) and
+            profile(base & common,True)==(14,3,46,3,30,17,116), "profile sensitivity without focused title screen")
+    require(profile(common,False)==(15,2,49,2,31,17,123)
+            and profile(common,True)==(15,3,49,3,31,18,123), "learner input coverage")
+    require(profile(subset & common,False)==(15,2,48,2,30,17,120) and
+            profile(subset & common,True)==(15,3,48,3,30,18,120), "separately confirmed codes")
+    alternatives = read_csv(folder.parent / "methodology" / "eligibility_sensitivity.csv")
+    require(not set(papers) & {r["study_id"] for r in alternatives}, "sensitivity-only records")
+    expected = {"R00566": (243,50,16,5), "R01216": (243,49,15,4)}
+    require(len(alternatives)==2 and {r["study_id"] for r in alternatives}==set(expected), "alternative eligibility cases")
+    for candidate in alternatives:
+        sample = list(papers.values()) + [candidate]
+        linked = [x for x in sample if x["common"]=="yes"]
+        actual = (len(sample), len(linked), sum(x["action_tests"]!="-" for x in linked),
+                  sum(x["action_comparisons"]!="-" for x in linked))
+        require(actual == expected[candidate["study_id"]], "alternative decision coverage")
+        print("If included",candidate["study_id"],"papers",len(sample),"decisions",len(linked),
+              "tested",sum(x["action_tests"]!="-" for x in linked),
+              "varied",sum(x["action_comparisons"]!="-" for x in linked))
+    cases = read_csv(folder.parent / "methodology" / "external_cases.csv")
+    require(len({x["case_id"] for x in cases}) == len(cases) == 5 and all(
+        x["within_publication_window"] == x["meets_functional_criterion"] == "yes"
+        and x["outcome"] and x["source_sha256"] for x in cases), "instructional studies")
+    require(len({r["source_sha256"] for r in cases}) == 5 and
+            not {x["source_sha256"] for x in cases} & {x["source_sha256"] for x in papers.values()},
+            "duplicate tutoring source")
+    extra = {x["case_id"] for x in cases if x["single_module_comparison"]=="yes"}
+    require(extra == {"Rimac","Tithi","Yannier","Koike"}, "external component and policy comparisons")
+    for group, ids in [("Survey",set(papers)),("Omit separately confirmed papers",subset),("Omit focused screen",base)]:
+        shared = ids & common
+        print(group, "any, all, decisions, learner tests/inputs, tested/total pairs")
+        for broad in [False, True]:
+            print("Include global fit" if broad else "Primary", profile(shared, broad))
+        restricted = shared - {"S045","R00486","S027","R01025"}
+        if group == "Survey":
+            require((len(restricted),sum(papers[i]["action_tests"]!="-" for i in restricted),
+                     sum(papers[i]["action_comparisons"]!="-" for i in restricted)) == (45,14,4),
+                    "illustrative exclusions")
+        print("Omit four illustrative design cases", len(restricted),
+              "tested", sum(papers[i]["action_tests"]!="-" for i in restricted),
+              "varied", sum(papers[i]["action_comparisons"]!="-" for i in restricted))
+        learners = {i for i in ids if papers[i]["learner"] == "yes"}
+        component = sum(papers[i]["learner_comparison"] in {"module","narrow"} for i in learners)
+        policy = sum(papers[i]["learner_comparison"]!="none" for i in learners)
+        print("Component, policy and learner papers", component, policy, len(learners))
+        print("If the five distinct cases are counted", component + len(extra),
+              policy + len(extra), len(learners) + len(cases))
 
 
 def verify(folder=DATA):
@@ -159,6 +223,7 @@ def verify(folder=DATA):
     evidence = indexed(json.loads((folder / "evidence.json").read_text(encoding="utf-8-sig")),
                        "source evidence", expected=papers.keys())
     source_versions(papers, evidence)
+    focused(papers, evidence, folder)
     print("Matched tasks | Papers | Across tasks (any, all) | Selected task (any, all)")
     for name, row in task_table(evidence).items():
         print(name, *row)

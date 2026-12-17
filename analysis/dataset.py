@@ -62,8 +62,8 @@ class Survey:
         self.papers = indexed(read_csv(path / "survey_coding.csv"), "papers")
         self.ids = set(self.papers)
         indexed(self.papers.values(), "papers", "citation")
-        if len(self.ids) != 233:
-            raise ValueError("The included population must contain 233 unique papers")
+        if len(self.ids) != 242:
+            raise ValueError("The included population must contain 242 unique papers")
         self.evidence = indexed(read("evidence"), "evidence", expected=self.ids)
         self.rules = read("purpose_rules")
         if set(self.rules) != set(PURPOSES):
@@ -92,7 +92,7 @@ class Survey:
             outcomes = self.review[s]["outcome_type"]
             if set(outcomes) - set(OUTCOMES) - {"no_completed_evaluation", "unclear"} or len(outcomes) != len(set(outcomes)):
                 raise ValueError(f"{s}: unexpected outcome")
-            for key in ("technical", "learner", "delayed", "common", "omit_targeted", "omit_two_groups"):
+            for key in ("technical", "learner", "delayed", "common", "focused_check", "separate_code_check", "omit_targeted", "omit_two_groups"):
                 if r[key] not in ("yes", "no"):
                     raise ValueError(f"{s}: invalid flag {key}")
             if r["learner_comparison"] not in ("none", "narrow", "module", "policy"):
@@ -165,7 +165,7 @@ class Survey:
                    "assessment_independence", "attrition", "reporting_completeness"}
         if any(not domains <= a.keys() for a in self.appraisals.values()):
             raise ValueError("Incomplete appraisal")
-        if len(self.appraisals) != 63 or len(self.conditions) != 99 or len(self.reported) != 96:
+        if len(self.appraisals) != 67 or len(self.conditions) != 104 or len(self.reported) != 101:
             raise ValueError("Check appraisal or outcome record coverage")
 
     def read_tests(self, rows):
@@ -191,6 +191,8 @@ class Survey:
     def samples(self):
         return {
             "overall": self.ids,
+            "excluding_separate_code_check": {s for s, r in self.papers.items() if r["separate_code_check"] == "no"},
+            "excluding_focused_screen": {s for s, r in self.papers.items() if r["focused_check"] == "no"},
             "without_uncertain_mechanisms": {s for s in self.ids if None not in self.levels[s].values()},
             "excluding_targeted_routes": {s for s, r in self.papers.items() if r["omit_targeted"] == "no"},
             "excluding_two_screening_groups": {s for s, r in self.papers.items() if r["omit_two_groups"] == "no"},

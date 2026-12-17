@@ -1,7 +1,7 @@
 """Verify Figure 1 against the screening evidence and the single paper-level survey.
 
 By default the script only reads public files. Use --write to refresh the
-360-row report index after changing the screening evidence.
+393-row report index after changing the screening evidence.
 """
 import argparse
 import csv
@@ -72,6 +72,32 @@ def selection_counts(data=DATA, write=False):
             checked <= prioritized and len(checked) == 24 and len(prioritized - checked) == 875,
             "Check screening priorities and the adaptive support check.")
 
+    focus = index(table(source / "focused_screening.csv"), "record")
+    require(len(focus) == 47 and focus.keys() == {i for i,r in records.items() if r["route"] == "focused_title"}
+            and focus.keys() <= prioritized - checked and len(prioritized - checked - focus.keys()) == 828,
+            "Focused review of priority B records")
+    for sid, case in focus.items():
+        r = records[sid]
+        require(r["decision"] == case["decision"] and r["review_priority"] == "B"
+                and r["screening_reason"] == case["initial_reason"]
+                and r["source_reference"] == case["source"] and r["source_location"]
+                and r["reason"] == case["rationale"], f"Check focused decision for {sid}.")
+        if r["decision"] == "included":
+            require(case["evidence_basis"] == "full_text" and case["author_decision"] == "included"
+                    and case["code_review"] == "accept" and case["author_evidence"] == "full_text"
+                    and survey[sid]["verification_status"] == case["verification"]
+                    and survey[sid]["focused_check"] == "yes"
+                    and (survey[sid]["separate_code_check"] == "yes") == (case["initial_code_review"] == "defer"),
+                    f"Check the verification status for {sid}.")
+
+    require({k for k,r in focus.items() if r["decision"]=="included"} ==
+            {k for k,r in survey.items() if r["focused_check"]=="yes"}, "focused sample")
+    require(sum(bool(r["author_decision"]) for r in focus.values())==11
+            and sum(r["code_review"]=="accept" for r in focus.values())==9
+            and sum(r["initial_code_review"]=="accept" for r in focus.values())==6
+            and {k for k,r in focus.items() if r["initial_code_review"]=="defer" and r["clarification"]} == {"R00376","R00418","R00987"}
+            and {k for k,r in focus.items() if r["author_decision"]=="excluded" and r["author_evidence"]=="full_text"} == {"R00566","R01216"},
+            "author verification coverage")
     links, selected = defaultdict(list), {}
     screen = Counter(r["decision"] for r in records.values())
     for key, r in records.items():
@@ -100,7 +126,7 @@ def selection_counts(data=DATA, write=False):
         selected[report] = r
 
     require(links.keys() == selected.keys() - unlinked, "Orphaned or missing database links.")
-    require({k for k, v in links.items() if len(v) > 1} == {"S018", "S073", "S090", "S113"},
+    require({k for k, v in links.items() if len(v) > 1} == {"S018", "S073", "S090", "S113", "R00059"},
             "Check merged reports.")
     merged = sum(len(v) - 1 for v in links.values())
     screened_out = screen["screened_out"]
@@ -108,11 +134,11 @@ def selection_counts(data=DATA, write=False):
             "Screening does not reconcile with the report count.")
     counts = Counter(r["decision"] for r in selected.values())
     assessed = len(selected) - counts["no_usable_full_text"]
-    require(counts == {"included": 213, "no_usable_full_text": 92, "excluded": 50,
-                       "linked_version": 2, "unresolved": 3},
+    require(counts == {"included": 222, "no_usable_full_text": 109, "excluded": 55,
+                       "linked_version": 2, "unresolved": 5},
             "Unexpected eligibility totals.")
     require({k for k, r in selected.items() if r["decision"] == "unresolved"}
-            == {"R00388", "R00494", "R00735"}, "Check the unresolved papers.")
+            == {"R00388", "R00494", "R00735", "R00367", "R01054"}, "Check the unresolved papers.")
     included = {k for k, r in selected.items() if r["decision"] == "included"}
     for report, matched in {"R00037": "S010", "R00360": "S035"}.items():
         r = selected[report]
@@ -137,7 +163,7 @@ def selection_counts(data=DATA, write=False):
             "Check publication matches across search routes.")
     known = {k for k, r in survey.items() if r["doi"].lower() == "10.1016/j.caeai.2025.100526"}
     require(known == {"S167"} and not included & additional and not known & (included | additional)
-            and included | additional | known == survey.keys() and len(survey) == 233,
+            and included | additional | known == survey.keys() and len(survey) == 242,
             "The included identifiers do not match survey_coding.csv.")
 
     # Both omissions start from this same population. Source routes are used

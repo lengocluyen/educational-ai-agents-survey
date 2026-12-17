@@ -2567,7 +2567,8 @@
       "uncertainty": "Both inputs are specified in the design. Joint use in a single turn is not illustrated.",
       "sensitivity": "Exclude if requiring an execution trace for a specific turn.",
       "source": "https://arxiv.org/pdf/2507.12484v1",
-      "source_check": "yes"
+      "source_check": "yes",
+      "joint_use": "Specified in design. Joint execution not established."
     }
   },
   {
@@ -2734,8 +2735,8 @@
       "inputs": "L|C",
       "rationale": "The prompt receives rubric information as well as scores and explanations. The feedback rating checks whether guidance addresses rubric gaps. Scoring agreement concerns an earlier step.",
       "locator": "arXiv:2508.01503v2, PDF pp. 3–4, sections 4.1–4.2 and Fig. 2, pp. 4–6, sections 5.1–5.2 and Tables 1–2.",
-      "uncertainty": "Initial guidance is separately rated for fit to mastery.",
-      "sensitivity": "Include L under the profile fit alternative.",
+      "uncertainty": "Table 2 distinguishes a judgment of initial guidance relative to prior mastery from a check for next steps related to rubric gaps. The first is a global fit rating. Neither validates the estimate.",
+      "sensitivity": "Count L alongside C when an overall judgment of fit to assessed knowledge qualifies.",
       "source": "https://arxiv.org/abs/2508.01503v2",
       "source_check": "yes"
     },
@@ -7276,7 +7277,8 @@
       "uncertainty": "The formal specification is more detailed than the prototype trace.",
       "sensitivity": "Exclude if the implemented run must confirm joint use.",
       "source": "https://doi.org/10.3390/app16094400",
-      "source_check": "yes"
+      "source_check": "yes",
+      "joint_use": "Specified in design. Joint execution not established."
     }
   },
   {
@@ -15690,7 +15692,9 @@
       "source": "https://researchmgt.monash.edu/ws/files/731014658/727401711-oa.pdf",
       "action": "The generator selects scaffolding advice from individual process counts and targeted self-regulation processes.",
       "inputs": "L|C",
-      "source_check": "yes"
+      "source_check": "yes",
+      "uncertainty": "Human annotations identify advice about specific processes flagged as mastered in the prompt. Table 3 concerns that advice. Table 2 tests the parser.",
+      "sensitivity": "Qualifies with either an explicit process match or the broader fit criterion."
     }
   },
   {
@@ -16136,7 +16140,8 @@
       "uncertainty": "The difficulty rule refers to recent responses. The example in Figure 7 does not show the learner input.",
       "sensitivity": "Restricting joint use to a traced run could exclude this design-level link.",
       "source": "https://doi.org/10.5220/0014418900004052",
-      "source_check": "yes"
+      "source_check": "yes",
+      "joint_use": "Input specified but its use in an individual example was unclear."
     },
     "measures": [
       {
@@ -24705,6 +24710,552 @@
       "knowledge_or_skill_outcome": "Factual and conceptual history test scores",
       "conditions_or_analysis": "Four conditions varied whether a virtual agent switched roles or actions.",
       "rationale": "Role and action switching are interaction features outside the five grounding mechanisms."
+    }
+  },
+  {
+    "study_id": "R00376",
+    "selection": {
+      "eligibility_reason": "The tutoring policy uses a simulated learner’s current knowledge and each Python lesson’s concepts to choose the next lesson. The authors train the policy in simulation and compare exploration strategies.",
+      "eligibility_pages": "Sections 3 and 4, PDF pp. 3–4. Publication date in the CEUR-WS vol. 2872 index."
+    },
+    "source": {
+      "source_url": "https://ceur-ws.org/Vol-2872/paper02.pdf",
+      "source_location": "Sections 3–5, Figures 3–14, proceedings pp. 13–16 (PDF pp. 3–6)"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "The tutoring module trains a deep Q-network with experience replay and a target network in a simulated course."
+    },
+    "educational_purpose": {
+      "notes": "Sequence Python lessons for a learner who may need further work on the current concepts."
+    },
+    "interpretation": {
+      "design": "The authors compared random, greedy, epsilon-greedy and Boltzmann exploration during training and tested each learned policy for 100 simulated episodes with randomized initial knowledge.",
+      "findings": "The policy trained with Boltzmann exploration yielded the highest test rewards and shortest episodes. The greedy policy had the lowest test rewards.",
+      "limitations": "The experiment varied exploration and measured whole episodes. It did not isolate the role of concept mastery or measure learning in people.",
+      "grounding": "The agent selects among existing lessons using the concepts each lesson teaches and the concepts the simulated learner knows. Advancement requires mastery of the current lesson. The authors mention prerequisites without specifying a graph operation."
+    },
+    "notes": "The CEUR-WS vol. 2872 index lists publication on 1 June 2021, pages 11–17. The source and index provide no DOI. R00071 is a different sequencing experiment. Prerequisite requirements inform the design, with no explicit graph operation traced.",
+    "decision": {
+      "actor": "Deep Q-learning tutoring module",
+      "action": "Select the next Python lesson",
+      "inputs": "R|L|C",
+      "rationale": "The policy chooses among existing lessons according to what the learner knows and which concepts each lesson teaches. The learner must acquire the current concepts before advancing. The comparisons change exploration strategy and report episode reward and length.",
+      "locator": "Sections 3–5, Figures 3–14, proceedings pp. 13–16 (PDF pp. 3–6)",
+      "uncertainty": "The paper describes prerequisite concepts but does not show a graph lookup. It gives no separate measure of individual lesson choices.",
+      "sensitivity": "Requiring a named repository would remove R. The simulated lesson set supplies the alternatives.",
+      "source": "https://ceur-ws.org/Vol-2872/paper02.pdf",
+      "source_check": "no"
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true,
+      "confirmation": "Sections 3–5 and Figs. 3–14. The policy uses known concepts and lesson content to choose a lesson for a simulated learner. Rewards and episode length describe the policy as a whole."
+    }
+  },
+  {
+    "study_id": "R00418",
+    "selection": {
+      "eligibility_reason": "After an entry questionnaire and test, the scheduler uses learner parameters, cross-course links and the base course configuration to select units, study depth and assessment requirements.",
+      "eligibility_pages": "Chapter 4, pp. 54–55, example of individualized course composition. Springer First Online date."
+    },
+    "source": {
+      "source_url": "https://iis-international.org/_downloads/978-3-031-98281-1.pdf",
+      "source_location": "Sections 4–5, Figures 3–4, pp. 53–57 (PDF pp. 76–80)"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "The AESU scheduler calls external FLM Builder functions and applies expert rules, decision trees and fuzzy logic. A template explains the resulting choices."
+    },
+    "educational_purpose": {
+      "notes": "Allow researchers to revise how a university tutor assesses competencies and assembles an individual course."
+    },
+    "interpretation": {
+      "design": "This case study describes changes to an experimental university tutor and illustrates the steps required to replace two decision procedures.",
+      "findings": "The author reports that the team expanded from three to eight active researchers and that parts of the update process remained manual. The chapter reports no test of recommendation accuracy or learner outcomes.",
+      "limitations": "The results concern software development. The chapter cites other papers for individual calculations and evaluation of course selection.",
+      "grounding": "The course scheduler combines entry responses, a learner model, cross-course links and cognitive maps to select units from the base course and specify depth and assessment requirements. A separate example defines confidence values for individual competencies."
+    },
+    "notes": "Springer dates the online chapter to 29 July 2025 and cites it as 2026. Sections 4–5 distinguish deployed cognitive maps and individualization from illustrative competency scoring. The development team’s work is neither teacher workflow nor a measured educational output. No learner sample is reported. The whole proceedings PDF supplied the checksum.",
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true,
+      "confirmation": "Pages 53–57. The system uses resources, a graph and learner information in course selection. Competency scores are proposed. Staff effort concerns system development."
+    }
+  },
+  {
+    "study_id": "R00688",
+    "selection": {
+      "eligibility_reason": "Math Nation’s teachable agent presents a misconception aligned to a lesson and offers a guiding hint when the learner overlooks the error or introduces a new one. The article was indexed before its October issue.",
+      "eligibility_pages": "Section 3.2, Data collection, Figures 2–3. April date from OpenAlex and Scilit."
+    },
+    "source": {
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0360131526000801",
+      "source_location": "Sections 3.1–3.6, Figures 2–3, Section 4, Tables 2–4 and Section 5.3"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "A language model plays a struggling peer. It presents a faulty solution and asks guiding questions if a student misses the error or introduces a new one."
+    },
+    "educational_purpose": {
+      "notes": "Have middle-school students explain and correct a simulated peer’s mathematical errors in Math Nation."
+    },
+    "interpretation": {
+      "design": "The authors modeled changes in Florida mathematics scores over three months against students’ choices of video content and the focus of their explanations. Participation was voluntary.",
+      "findings": "Among 169 students, gains on state mathematics assessments were associated with conceptual video study and procedural explanations in regular classes. In accelerated classes, conceptual focus in each phase predicted larger gains.",
+      "limitations": "Course placement approximated preparedness. Self-selected exposure and the absence of a randomized comparison limit causal interpretation.",
+      "grounding": "The agent generates a problem aligned with a lesson benchmark and a wrong solution illustrating a target misconception. It responds to errors in the current explanation. Researchers classified the dialogue afterwards."
+    },
+    "notes": "Open-access article text, indexed 15 April 2026 by OpenAlex and Scilit before the October 2026 issue. Math Nation also appears in S108. That study randomized personality emphasis across problems for 534 students and used a 15-item assessment. This analysis uses 169 students and actual state assessments. Person-level overlap is unknown. The offline classification scores in Section 3.5 concern the research instrument, not the tutor.",
+    "appraisal": {
+      "classification_reason": "The study reports results from an external state mathematics assessment. Automated coding of conversational focus serves the research analysis.",
+      "setting": {
+        "value": "Math Nation algebra and geometry modules in southeastern US middle schools.",
+        "source_pdf_pages": "Sections 3.1–3.2"
+      },
+      "human_sample": {
+        "value": "169 students, including 114 in regular classes and 55 in accelerated classes. The 5,130 practice problems are repeated observations.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "intervention": {
+        "value": "Students watched lesson videos and taught an AI peer by identifying and correcting mistakes.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "comparator": {
+        "value": "Regression models compare observed patterns of video use and conversation within and across course tracks. No group was assigned a different agent configuration.",
+        "source_pdf_pages": "Sections 3.2, 3.6 and 4, Tables 2–4"
+      },
+      "knowledge_skill_measure": {
+        "value": "The Florida Assessment of Student Thinking (FAST) provided the change in mathematics scores between the second and third monitoring periods.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "ai_during_assessment": {
+        "value": "The authors describe standardized state testing without reporting access to AI during the tests.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "timing": {
+        "value": "PM2 preceded the three-month intervention. PM3 followed it directly. No later assessment after withdrawal is reported.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "principal_finding": {
+        "value": "Among 169 students, gains on state mathematics assessments were associated with conceptual video study and procedural explanations in regular classes. In accelerated classes, conceptual focus in each phase predicted larger gains.",
+        "source_pdf_pages": "Section 4 and Tables 2–4"
+      },
+      "comparator_suitability": {
+        "value": "The exposure measures address associations between knowledge focus and score changes. They cannot isolate the effect of hint selection.",
+        "source_pdf_pages": "Sections 3.2, 3.6 and 4, Tables 2–4"
+      },
+      "baseline_differences": {
+        "value": "The models adjusted for pretest, viewing time and effective AI conversations. Course placement was a proxy for readiness.",
+        "source_pdf_pages": "Section 3.6 and Tables 2–4"
+      },
+      "outcome_validity": {
+        "value": "FAST is a standardized, computer-adaptive state mathematics test aligned with the curriculum. The results combine multiple topics.",
+        "source_pdf_pages": "Sections 3.2 and 5.3"
+      },
+      "assessment_independence": {
+        "value": "State assessments were administered separately from Math Nation. The paper does not identify a scorer or specify restrictions on AI access.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "attrition": {
+        "value": "The authors report 169 participants with assessments. The size of the original eligible population and losses before analysis are unspecified.",
+        "source_pdf_pages": "Section 3.2 and Figures 2–3"
+      },
+      "reporting_completeness": {
+        "value": "Tables 2–4 report pooled and track-specific regression estimates. The accelerated track was smaller and its interaction terms were nonsignificant.",
+        "source_pdf_pages": "Section 4, Tables 2–4 and Section 5.3"
+      },
+      "causal_interpretation": {
+        "value": "Students chose how much to use the tutor. Associations between their activity and gains do not establish an effect of the agent or its prompting strategy.",
+        "source_pdf_pages": "Sections 3.2, 3.6 and 4, Tables 2–4"
+      }
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00830",
+    "selection": {
+      "eligibility_reason": "MAIC’s analytical agents use classroom activity and learning conditions to adjust lesson pace and choose which agent intervenes. This one-course analysis adds dialogue and pre/post evidence beyond S090’s platform study. Participants may overlap.",
+      "eligibility_pages": "Preprint, Sections 3.1–3.3, pp. 5–7 and Figure 1. Posting date from arXiv."
+    },
+    "source": {
+      "source_url": "https://arxiv.org/pdf/2506.02993",
+      "source_location": "Preprint, Sections 3.1–3.4, pp. 5–10, Sections 4.1–4.3, pp. 11–20 and Section 5.5, pp. 22–23"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "MAIC agents prepare slides and scripts from instructor materials. Other agents analyze classroom activity and learning conditions to adjust pace and select the next participant."
+    },
+    "educational_purpose": {
+      "notes": "Support classroom discussion in an online university course by combining an AI teacher, an assistant and simulated peers."
+    },
+    "interpretation": {
+      "design": "The authors analyzed 19,365 dialogue entries across six modules, then examined scores on parallel tests and changes in technology acceptance. A separate MOOC group provided an engagement comparison.",
+      "findings": "Mean scores increased from 6.45 to 6.77 in the paired analysis. The lowest pretest group gained most, and the highest group declined. Students also reported greater acceptance of AI.",
+      "limitations": "Only 131 of 305 MAIC entrants completed the course. The paired test implies 110 observations. Self-selection and grouping by pretest limit interpretation of differences in gains.",
+      "grounding": "The system uses course materials and classroom context. The paper does not specify a retrieval operation, graph or individual learner representation. Researchers grouped learners by pretest score for analysis."
+    },
+    "notes": "The journal article corresponds to the preprint posted 3 June 2025, which supplies the coding and checksum. S090 also covers MAIC and this course, alongside a second course. S090 used module tests and a repeated-item final examination. The present paper analyzes dialogue sequences, parallel tests and changes by prior knowledge. Samples may overlap. The external dialogue-coding reliability check does not evaluate the teaching agents.",
+    "appraisal": {
+      "classification_reason": "The preprint reports paired knowledge test results separately from motivation, technology acceptance and dialogue measures.",
+      "setting": {
+        "value": "A six-module university course on artificial general intelligence delivered through MAIC in China.",
+        "source_pdf_pages": "Preprint, Sections 3.1–3.3, pp. 5–8"
+      },
+      "human_sample": {
+        "value": "305 MAIC entrants and 47 MOOC entrants. Of these, 131 and 46, respectively, completed the course. The paired test has 109 degrees of freedom.",
+        "source_pdf_pages": "Preprint, pp. 7 and 18"
+      },
+      "intervention": {
+        "value": "Students followed AI lectures and chose when to interact with teaching agents and simulated classmates.",
+        "source_pdf_pages": "Preprint, Sections 3.1–3.3, pp. 5–8"
+      },
+      "comparator": {
+        "value": "Another platform supplied a comparison of interaction frequency. The knowledge analyses compared paired scores and groups defined by pretest performance.",
+        "source_pdf_pages": "Preprint, pp. 12–13, 16 and 18–19"
+      },
+      "knowledge_skill_measure": {
+        "value": "Parallel 60-item multiple-choice forms developed by the instructor and a teaching assistant.",
+        "source_pdf_pages": "Preprint, Section 3.3.2, p. 8"
+      },
+      "ai_during_assessment": {
+        "value": "The authors do not state whether AI assistance was available during the tests.",
+        "source_pdf_pages": "Preprint, p. 8"
+      },
+      "timing": {
+        "value": "Participants had two months to complete the course. The posttest followed completion immediately.",
+        "source_pdf_pages": "Preprint, pp. 7–8 and 22–23"
+      },
+      "principal_finding": {
+        "value": "Mean scores increased from 6.45 to 6.77 in the paired analysis. The lowest pretest group gained most, and the highest group declined. Students also reported greater acceptance of AI.",
+        "source_pdf_pages": "Preprint, Section 4.3, pp. 18–20"
+      },
+      "comparator_suitability": {
+        "value": "The paired comparison measures change among tested participants. It does not isolate a system feature or compare knowledge gains between platforms.",
+        "source_pdf_pages": "Preprint, pp. 12–13 and 18–19"
+      },
+      "baseline_differences": {
+        "value": "The authors formed groups from initial scores. Apparent differences in changes may reflect regression to the mean.",
+        "source_pdf_pages": "Preprint, pp. 16 and 18–19"
+      },
+      "outcome_validity": {
+        "value": "Parallel course tests measured immediate knowledge. The paper gives 60 items per form but does not explain the score scale in the paired analysis.",
+        "source_pdf_pages": "Preprint, pp. 8 and 18"
+      },
+      "assessment_independence": {
+        "value": "The instructor and teaching assistant designed the tests. Scoring and access conditions remain unspecified.",
+        "source_pdf_pages": "Preprint, p. 8"
+      },
+      "attrition": {
+        "value": "131 of 305 MAIC entrants completed the course. The reported paired test implies 110 observations. The paper does not fully reconcile the denominators.",
+        "source_pdf_pages": "Preprint, pp. 7 and 18–19"
+      },
+      "reporting_completeness": {
+        "value": "The preprint reports means, dispersion and paired statistics. The test, survey and group analyses have different degrees of freedom.",
+        "source_pdf_pages": "Preprint, Section 4.3, pp. 18–20"
+      },
+      "causal_interpretation": {
+        "value": "Users chose their interaction mode and exposure. The observed gains cannot establish that agent coordination narrowed performance gaps.",
+        "source_pdf_pages": "Preprint, pp. 6–7 and 18–19"
+      }
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00949",
+    "selection": {
+      "eligibility_reason": "The tutor agent assesses a simulated learner’s submitted code and explanation against task criteria, gives feedback on weaknesses and decides whether further revision is useful. The learner agent uses that feedback to revise the solution. The manuscript leaves some numerical settings unspecified.",
+      "eligibility_pages": "Accepted manuscript, §§3.2–3.3, pp. 7–9. Journal online date."
+    },
+    "source": {
+      "source_url": "https://opus.lib.uts.edu.au/bitstream/10453/191288/2/Enhancing_Collaborative_Learning_through_AI-Powered_Feedback_Systems_v7.pdf",
+      "source_location": "Accepted manuscript, pp. 5–10 and 12–17, sections 3.1–3.3 and 4.2–4.3, Figs. 1–3"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "A GPT-4 tutor reviews code and explanations from a GPT-3.5 or Llama 3 learner agent. The learner revises the solution in an automated exchange."
+    },
+    "educational_purpose": {
+      "notes": "The study examines how a simulated programming student responds to feedback on Python exercises."
+    },
+    "interpretation": {
+      "design": "The authors compared initial and revised model responses with a programming benchmark that includes expert feedback and revisions.",
+      "findings": "The authors found no statistically significant difference between revised model answers and benchmark revisions in the omnibus analysis (p = 0.475). The comparison concerns simulated responses.",
+      "limitations": "The manuscript leaves the sample size and iteration limit as placeholders. A nonsignificant difference does not establish equivalence or learning by people.",
+      "grounding": "The tutor prompt specifies correctness, efficiency, readability and explanation quality. The paper describes differences by learning style but leaves unclear how the tutor obtains or uses a separate learner profile."
+    },
+    "notes": "The cited issue is 2026, following online publication on 28 November 2025. Article number 20. The benchmark supplies evaluation cases. The paper does not describe the tutor retrieving materials on demand. No teacher workflow measure.",
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00987",
+    "selection": {
+      "eligibility_reason": "The storytelling bot uses features extracted from the child’s image and a chosen topic to tailor the narrative. It filters themes and language for age suitability and selects scenes from the story for illustration.",
+      "eligibility_pages": "Author manuscript, §§3.1–3.4 and 4.1–4.2, pp. 4–5. Springer chapter online date."
+    },
+    "source": {
+      "source_url": "https://www.researchgate.net/publication/392963486_Enhancing_Early_Childhood_Learning_Through_AI-Generated_Personalized_Stories_with_Image_Integration",
+      "source_location": "Author manuscript, pp. 4–8, sections 3.1–3.5, 4.1–4.4 and 5.1–5.5.2"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "A Telegram bot sends a photograph to a vision module. GPT-4 writes a story, and an image service illustrates selected scenes."
+    },
+    "educational_purpose": {
+      "notes": "The bot helps families create illustrated stories for children aged three."
+    },
+    "interpretation": {
+      "design": "Over three months parents created 80 stories. The paper compares children’s character recall for personalized and conventional stories and reports parent feedback and system performance.",
+      "findings": "The authors report that children recalled 28 of 30 characters from personalized stories and 10 of 30 from traditional stories. They report 92% success in generating images.",
+      "limitations": "The number of children, assignment procedure, recall protocol and timing are unspecified. The authors’ percentage improvement is inconsistent with their counts.",
+      "grounding": "The generator uses a topic and a profile derived from the image to personalize the narrative. Age suitability and developmental objectives inform the design. Adaptive sequencing with a knowledge graph appears under future work."
+    },
+    "notes": "The target age supports the preschool category. School enrollment is unspecified. The article distinguishes children’s recall in section 5.2 from machine character recognition in section 5.3. The comparison changes the whole storytelling format. The 30 characters cannot be used as a participant count. Coding uses the matching author manuscript. The published chapter has different pagination.",
+    "appraisal": {
+      "setting": {
+        "value": "The authors describe parent-led storytelling for children aged three. They do not specify an enrollment setting.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "human_sample": {
+        "value": "Parents produced 80 stories over three months. The number of children and families is unspecified.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "intervention": {
+        "value": "Each family supplies an image and topic for an illustrated personalized narrative.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "comparator": {
+        "value": "Traditional prepared stories.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "knowledge_skill_measure": {
+        "value": "Number of story characters children recalled, out of 30 in each condition.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "ai_during_assessment": {
+        "value": "Availability during recall is unspecified.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "timing": {
+        "value": "The three-month period describes system use. The interval between reading and recall is unknown.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "principal_finding": {
+        "value": "Children recalled 28 of 30 characters from personalized stories and 10 of 30 from traditional stories.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "comparator_suitability": {
+        "value": "The comparison changes the format and personalization together. Matching of stories and exposure is unclear.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "baseline_differences": {
+        "value": "The paper provides no baseline recall, allocation procedure or information on whether the same children experienced both conditions.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "outcome_validity": {
+        "value": "Recall concerns story characters. The authors omit the elicitation procedure and scoring rules, limiting interpretation as a measure of language development.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "assessment_independence": {
+        "value": "The authors do not identify the scorer or describe whether prompts, illustrations or the bot were available during recall.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "attrition": {
+        "value": "The manuscript reports parent participation but gives no enrollment and completion counts for children.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "reporting_completeness": {
+        "value": "The manuscript gives character counts without participant-level variation or statistical analysis. Its stated 95% improvement does not follow from the counts.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      },
+      "causal_interpretation": {
+        "value": "The descriptive comparison cannot isolate the effect of image personalization or establish longer-term retention.",
+        "source_pdf_pages": "Author manuscript, pp. 5–7, sections 4.1–5.4"
+      }
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true,
+      "confirmation": "Sections 3.2–3.3 and 5.2. Image-derived characteristics personalize the story. Recall is descriptive. The denominator is 30 characters. The number of children and assessment timing are unreported."
+    }
+  },
+  {
+    "study_id": "R01005",
+    "selection": {
+      "eligibility_reason": "The Pedagogue compares the submitted program with a verified repair to identify the misconception that the Mentor addresses in a hint. If repeated attempts fail verification, the council gives general algorithmic guidance instead of a line-specific hint.",
+      "eligibility_pages": "Preprint v1, §§3.1–3.3. Version history links the IEEE Access article."
+    },
+    "source": {
+      "source_url": "https://www.preprints.org/manuscript/202603.0350",
+      "source_location": "Preprint v1, sections 3.1–3.4, 4.1–4.2, 5.1 and 5.7–5.11, Tables 18–20"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "Five agents propose and check a repair, route critiques, plan instruction and write a hint. If five attempts fail, the agents give general guidance."
+    },
+    "educational_purpose": {
+      "notes": "The tutor gives a debugging hint while keeping the corrected program internal."
+    },
+    "interpretation": {
+      "design": "The offline benchmark covers 200 archived programming cases across 20 problems. The authors compared four single models and four councils, with two instructors rating hints on a 20-case subset.",
+      "findings": "For HybridStrong, the authors report solution leakage in 7.5% of hints without a reference, 38% with unfiltered guided feedback and 15% after revising the prompts and filtering messages.",
+      "limitations": "The revised guided condition changes prompts and routing together. The study measures repairs and hints without observing students using them.",
+      "grounding": "A suspected misconception guides the teaching plan. In guided mode an accepted solution supplies the verifier’s correctness standard. The revised routing strips detailed reference information before it reaches the teaching agents."
+    },
+    "notes": "The cited IEEE article is linked in the preprint history. Section 5.1 identifies archived student submissions. A reference paired with the case supplies an assessment criterion, without an agent search. The execution harness is described in the evaluation. The blind versus original guided contrast concerns reference access. The revision subsequently changes multiple features. The accuracy of the inferred misconception remains unverified.",
+    "decision": {
+      "actor": "Pedagogue and Mentor",
+      "action": "Choose the focus of a debugging hint",
+      "inputs": "L",
+      "rationale": "The Pedagogue infers a misconception from the submitted program and a proposed repair, then passes a teaching plan to the Mentor. The Skeptic uses the accepted reference as a correctness criterion earlier. The revised workflow withholds the reference from the teaching roles. The paper does not establish that the teaching plan preserves the original reference criterion.",
+      "locator": "Preprint v1, sections 3.1–3.4, 4.1–4.2, 5.1 and 5.7–5.11, Tables 18–20",
+      "source": "https://www.preprints.org/manuscript/202603.0350",
+      "source_check": "no",
+      "sensitivity": "The coding concerns revised routing. Section 5.10 reports solution details passed through the Skeptic to the Pedagogue in the original configuration. A separate trace would be needed to classify that variant."
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R01025",
+    "selection": {
+      "eligibility_reason": "TUMSphere sends a student’s transcribed question, dialogue history and game context to a virtual character. Its model uses character instructions and relevant knowledge entries to choose an answer about campus facilities or university services.",
+      "eligibility_pages": "§§3.2.2, 3.3.3–3.3.4 and 4.3–4.4."
+    },
+    "source": {
+      "source_url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1799323/full",
+      "source_location": "Sections 3.2.2, 4.4.2, 4.5.3, 5.1–5.2, 6.1–6.3 and Fig. 8"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "Virtual characters use speech recognition and Convai to respond in Unreal Engine. The campus guide plans routes around obstacles with NavMesh."
+    },
+    "educational_purpose": {
+      "notes": "TUMSphere helps international students find university services, navigate a campus and rehearse German conversations."
+    },
+    "interpretation": {
+      "design": "Twenty-four international first-year students completed three laboratory tasks. A separate benchmark measured system performance across 50 queries.",
+      "findings": "Among 24 students, task completion reached 96% for obtaining information, 100% for following a guide and 83% for a German role-play. The mean System Usability Scale score was 76.4.",
+      "limitations": "Speech recognition affected role-play success. The authors recorded whether students completed each interaction, without a separate assessment of German proficiency or knowledge gained.",
+      "grounding": "The system retrieves campus information or level-specific German vocabulary. Conversation history and game context accompany the query. A separate estimate of individual language proficiency is undocumented."
+    },
+    "notes": "Frontiers uses article number 1799323. Multiple virtual characters serve different functions, with no documented coordination among them. Section 5.1.4 defines the binary completion measure as a usability outcome. The A1–B2 lists describe task targets and do not establish an individual learner model.",
+    "decision": {
+      "actor": "German language tutor in TUMSphere",
+      "action": "Give a level-appropriate response during German speaking practice",
+      "inputs": "R|C",
+      "rationale": "The character uses retrieved vocabulary material organized by proficiency band for explanations and feedback. The coffee-ordering task uses the A1 set. The paper describes the response design without a trace showing how the platform selected the band for each query.",
+      "locator": "Sections 3.2.2, 4.4.2, 4.5.3, 5.1–5.2, 6.1–6.3 and Fig. 8",
+      "source": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1799323/full",
+      "source_check": "no",
+      "joint_use": "Input specified but its use in an individual example was unclear."
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
+    }
+  },
+  {
+    "study_id": "R00693",
+    "selection": {
+      "eligibility_reason": "GPT-eComplex maps portfolio evidence to rubric dimensions, proposes feedback and ratings and withholds judgment when evidence is insufficient. The final grade remains with a human assessor. The article explicitly uses AI.",
+      "eligibility_pages": "Sections 3.3.2 and 3.4, Tables 1 and 2"
+    },
+    "source": {
+      "source_url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1729156/pdf",
+      "source_location": "PDF pp. 5–12, sections 3.1–3.4 and 4.1–4.3.2, Tables 1–4, Figs. 1–2 and 4"
+    },
+    "verification_status": "Eligibility and suggested codes accepted after full-text review.",
+    "architecture": {
+      "notes": "GPT-eComplex follows a fixed prompt that requires textual support for tentative scores. Instructors retain authority over final grades."
+    },
+    "educational_purpose": {
+      "notes": "Help instructors assess complex thinking in graduate business portfolios and give formative feedback."
+    },
+    "interpretation": {
+      "design": "The authors analysed 120 portfolios from 17 cohorts at a Peruvian business school. Two instructors independently assessed a 12-portfolio calibration sample for comparison with the assistant.",
+      "findings": "Across 120 portfolios, the mean automated score was 2.40 on a three-point scale. On the 12 calibration portfolios the agent matched the rounded instructor mean for 188 of 324 ratings (58.0%). Three-rater Fleiss kappa was 0.28.",
+      "limitations": "The full-corpus scores describe existing student work. The study does not show how students performed after receiving feedback or whether instructors changed their grading practices.",
+      "grounding": "The assistant locates passages in an individual portfolio and relates them to 27 rubric items across four dimensions. It flags insufficient evidence before proposing a score."
+    },
+    "notes": "Automated student scores qualify as a descriptive assessment. Agreement alone is a technical test. No measured teacher decision after seeing AI advice is reported. The portfolio supplies evidence for the rating, without a prior learner model. Source wording about checking cited passages merits human review.",
+    "decision": {
+      "actor": "GPT-eComplex Assistant",
+      "action": "Propose an item-level portfolio rating with cited evidence",
+      "rationale": "The prompt pairs a selected passage with a rubric descriptor before the assistant gives a tentative rating. Instructor agreement tests the ratings. The checklist combines citation quality with other criteria and gives no separate test of passage selection.",
+      "uncertainty": "The report specifies rubric lookup and evidence extraction but gives no implementation details for an independent retrieval service.",
+      "sensitivity": "Remove R if selecting evidence from an individual portfolio is excluded. The rubric comparison remains.",
+      "inputs": "R|C",
+      "locator": "PDF pp. 5–12, sections 3.1–3.4 and 4.1–4.3.2, Tables 1–4, Figs. 1–2 and 4",
+      "source": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1729156/pdf",
+      "source_check": "no"
+    },
+    "appraisal": {
+      "comparator_suitability": {
+        "value": "The two instructors supply reference ratings for calibration. No instructional comparison group is reported.",
+        "source_pdf_pages": "PDF pp. 5–7, sections 3.1–3.4"
+      },
+      "baseline_differences": {
+        "value": "The portfolios come from 17 cohorts. No baseline measure of complex thinking is reported.",
+        "source_pdf_pages": "PDF p. 5, section 3.1"
+      },
+      "outcome_validity": {
+        "value": "The rubric assesses four dimensions in actual course work. Exact agreement between the assistant and the rounded human mean was 58.0% in calibration.",
+        "source_pdf_pages": "PDF pp. 6–10, Tables 1–4"
+      },
+      "assessment_independence": {
+        "value": "Instructors rated the 12 calibration portfolios blind to the assistant. The assistant scored all 120 portfolios with an adjusted prompt.",
+        "source_pdf_pages": "PDF pp. 7 and 10–11, sections 3.4 and 4.3"
+      },
+      "attrition": {
+        "value": "All 120 identified portfolios entered the analysis. The article gives no denominator for all eligible students.",
+        "source_pdf_pages": "PDF pp. 5–7 and 11"
+      },
+      "reporting_completeness": {
+        "value": "The study reports dimension means but no subsequent assessment after feedback.",
+        "source_pdf_pages": "PDF pp. 10–12, section 4.3.2 and Fig. 4"
+      },
+      "human_sample": {
+        "value": "120 course portfolios from 17 cohorts, including 12 scored by two instructors for calibration.",
+        "source_pdf_pages": "PDF pp. 5–7"
+      },
+      "principal_finding": {
+        "value": "Across 120 portfolios, the mean automated score was 2.40 on a three-point scale. On the 12 calibration portfolios the agent matched the rounded instructor mean for 188 of 324 ratings (58.0%). Three-rater Fleiss kappa was 0.28.",
+        "source_pdf_pages": "PDF pp. 8–11, sections 4.2–4.3.2"
+      }
+    },
+    "focused_review": {
+      "basis": "full_text",
+      "eligibility": "included",
+      "coding": "accept",
+      "suggestions_available": true
     }
   }
 ]

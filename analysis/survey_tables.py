@@ -53,7 +53,7 @@ def checked_tables(folder):
                               test_type=d.tests[i, m], common_decision=paper['common'],
                               tested_at_decision='yes' if c in paper['action_tests'] else 'no',
                               component_at_decision='yes' if c in paper['action_comparisons'] else 'no'))
-    if len(d.ids) != 233 or len(set(r['outcome_id'] for r in d.conditions)) != len(d.conditions):
+    if len(d.ids) != 242 or len(set(r['outcome_id'] for r in d.conditions)) != len(d.conditions):
         raise ValueError('Check survey and assessment IDs')
     if ({r['study_id'] for r in d.reported if r['timing_category'] == 'delayed'}
             != {s for s, r in records.items() if r['delayed'] == 'yes'}):

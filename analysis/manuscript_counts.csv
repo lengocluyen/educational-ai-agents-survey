@@ -4,16 +4,16 @@ selection:original,database_entries,1498,,,Figure 1. Counts by stage and source.
 selection:original,manual,5,,,Figure 1. Counts by stage and source.
 selection:original,duplicates,40,,,Figure 1. Counts by stage and source.
 selection:original,screened,1463,,,Figure 1. Counts by stage and source.
-selection:original,removed_or_merged,1103,,,Figure 1. Counts by stage and source.
-selection:original,screened_out,1099,,,Figure 1. Counts by stage and source.
-selection:original,merged,4,,,Figure 1. Counts by stage and source.
-selection:original,selected,360,,,Figure 1. Counts by stage and source.
-selection:original,no_usable_full_text,92,,,Figure 1. Counts by stage and source.
-selection:original,assessed,268,,,Figure 1. Counts by stage and source.
-selection:original,excluded,50,,,Figure 1. Counts by stage and source.
+selection:original,removed_or_merged,1070,,,Figure 1. Counts by stage and source.
+selection:original,screened_out,1065,,,Figure 1. Counts by stage and source.
+selection:original,merged,5,,,Figure 1. Counts by stage and source.
+selection:original,selected,393,,,Figure 1. Counts by stage and source.
+selection:original,no_usable_full_text,109,,,Figure 1. Counts by stage and source.
+selection:original,assessed,284,,,Figure 1. Counts by stage and source.
+selection:original,excluded,55,,,Figure 1. Counts by stage and source.
 selection:original,linked_versions,2,,,Figure 1. Counts by stage and source.
-selection:original,unresolved,3,,,Figure 1. Counts by stage and source.
-selection:original,included,213,,,Figure 1. Counts by stage and source.
+selection:original,unresolved,5,,,Figure 1. Counts by stage and source.
+selection:original,included,222,,,Figure 1. Counts by stage and source.
 selection:additional,openalex_records,78,,,Figure 1. Counts by stage and source.
 selection:additional,outside_scope,24,,,Figure 1. Counts by stage and source.
 selection:additional,related_versions,2,,,Figure 1. Counts by stage and source.
@@ -24,215 +24,216 @@ selection:additional,overlap,10,,,Figure 1. Counts by stage and source.
 selection:additional,new_openalex,19,,,Figure 1. Counts by stage and source.
 selection:additional,known_paper,1,,,Figure 1. Counts by stage and source.
 selection:additional,included,20,,,Figure 1. Counts by stage and source.
-selection:survey,included,233,,,Figure 1. Counts by stage and source.
-publication_year,2019,5,233,2.1,
-publication_year,2020,3,233,1.3,
-publication_year,2021,5,233,2.1,
-publication_year,2022,4,233,1.7,
-publication_year,2023,8,233,3.4,
-publication_year,2024,23,233,9.9,
-publication_year,2025,98,233,42.1,
-publication_year,2026,87,233,37.3,
-survey,technical,150,233,64.4,Denominator: papers
-survey,active,185,233,79.4,Denominator: papers
-survey,tested,82,233,35.2,Denominator: papers
-survey,scores,57,233,24.5,Denominator: papers
-survey,R,104,233,44.6,Denominator: papers
-survey,G,40,233,17.2,Denominator: papers
-survey,O,10,233,4.3,Denominator: papers
-survey,L,96,233,41.2,Denominator: papers
-survey,C,100,233,42.9,Denominator: papers
-survey,multi,74,150,49.3,Denominator: technical
-survey,decision,46,74,62.2,Denominator: multi
-survey,none_anywhere,25,74,33.8,Denominator: multi
-survey,partial_anywhere,43,74,58.1,Denominator: multi
-survey,complete_anywhere,6,74,8.1,Denominator: multi
-survey,anywhere,30,46,65.2,Denominator: decision
-survey,on_decision,14,46,30.4,Denominator: decision
-survey,complete_decision,2,46,4.3,Denominator: decision
-survey,varied,4,46,8.7,Denominator: decision
-survey,decision_and_scores,10,46,21.7,Denominator: decision
-survey,active_scores,45,57,78.9,Denominator: scores
-survey,component,3,57,5.3,Denominator: scores
-survey,policy,12,57,21.1,Denominator: scores
-survey,single,1,57,1.8,Denominator: scores
-survey,delayed,5,57,8.8,Denominator: scores
-primary_design,conceptual_or_demonstration,30,233,12.9,
-primary_design,nonrandomized_comparative_human,33,233,14.2,
-primary_design,observational_human,37,233,15.9,
-primary_design,randomized_human,34,233,14.6,
-primary_design,technical_benchmark,86,233,36.9,
-primary_design,unclear,1,233,0.4,
-primary_design,uncontrolled_prepost_human,12,233,5.2,
-coverage,primary_human_design,116,233,49.8,
-outcome,technical_output,150,233,64.4,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
-outcome,perceptions_usability,98,233,42.1,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
-outcome,assisted_task_performance,43,233,18.5,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
-outcome,human_learning,57,233,24.5,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
-outcome,teacher_workflow,15,233,6.4,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
-assessment_findings_status,no,173,233,74.2,
-assessment_findings_status,unclear,3,233,1.3,
-assessment_findings_status,yes,57,233,24.5,
-appraisal_status,no,3,63,4.8,
-appraisal_status,unclear,3,63,4.8,
-appraisal_status,yes,57,63,90.5,
-coverage,appraised,63,233,27.0,
-coverage,technical_outcome_without_operational_type,16,150,10.7,
-coverage,direct_test_and_assessment,15,233,6.4,
-criterion_type,objective,108,233,46.4,
-criterion_type,criteria,68,233,29.2,
-criterion_type,competency,43,233,18.5,
-criterion_type,undocumented,10,233,4.3,
-criterion_type,unclear,4,233,1.7,
-criterion_type_among_documented,objective,108,219,49.3,
-criterion_type:objective,operational,12,108,11.1,
-criterion_type:objective,direct,1,108,0.9,
-criterion_type_among_documented,criteria,68,219,31.1,
-criterion_type:criteria,operational,55,68,80.9,
-criterion_type:criteria,direct,22,68,32.4,
-criterion_type_among_documented,competency,43,219,19.6,
-criterion_type:competency,operational,33,43,76.7,
-criterion_type:competency,direct,6,43,14.0,
-grounding:document_retrieval,level_0,96,233,41.2,
-grounding:document_retrieval,level_1,0,233,0.0,
-grounding:document_retrieval,level_2,0,233,0.0,
-grounding:document_retrieval,level_3,11,233,4.7,
-grounding:document_retrieval,level_4,77,233,33.0,
-grounding:document_retrieval,level_5,27,233,11.6,
-grounding:document_retrieval,level_unclear,22,233,9.4,
-grounding:document_retrieval,documented,115,233,49.4,
-grounding:document_retrieval,represented_or_higher,115,233,49.4,
-grounding:document_retrieval,operational_or_directly_evaluated,104,233,44.6,
-grounding:document_retrieval,documented_or_unclear,137,233,58.8,
-grounding:knowledge_graph,level_0,164,233,70.4,
-grounding:knowledge_graph,level_1,3,233,1.3,
-grounding:knowledge_graph,level_2,0,233,0.0,
-grounding:knowledge_graph,level_3,12,233,5.2,
-grounding:knowledge_graph,level_4,27,233,11.6,
-grounding:knowledge_graph,level_5,13,233,5.6,
-grounding:knowledge_graph,level_unclear,14,233,6.0,
-grounding:knowledge_graph,documented,55,233,23.6,
-grounding:knowledge_graph,represented_or_higher,52,233,22.3,
-grounding:knowledge_graph,operational_or_directly_evaluated,40,233,17.2,
-grounding:knowledge_graph,documented_or_unclear,69,233,29.6,
-grounding:ontology_semantic_web,level_0,214,233,91.8,
-grounding:ontology_semantic_web,level_1,2,233,0.9,
-grounding:ontology_semantic_web,level_2,0,233,0.0,
-grounding:ontology_semantic_web,level_3,2,233,0.9,
-grounding:ontology_semantic_web,level_4,10,233,4.3,
-grounding:ontology_semantic_web,level_5,0,233,0.0,
-grounding:ontology_semantic_web,level_unclear,5,233,2.1,
-grounding:ontology_semantic_web,documented,14,233,6.0,
-grounding:ontology_semantic_web,represented_or_higher,12,233,5.2,
-grounding:ontology_semantic_web,operational_or_directly_evaluated,10,233,4.3,
-grounding:ontology_semantic_web,documented_or_unclear,19,233,8.2,
-grounding:learner_model,level_0,86,233,36.9,
-grounding:learner_model,level_1,1,233,0.4,
-grounding:learner_model,level_2,2,233,0.9,
-grounding:learner_model,level_3,18,233,7.7,
-grounding:learner_model,level_4,71,233,30.5,
-grounding:learner_model,level_5,25,233,10.7,
-grounding:learner_model,level_unclear,30,233,12.9,
-grounding:learner_model,documented,117,233,50.2,
-grounding:learner_model,represented_or_higher,114,233,48.9,
-grounding:learner_model,operational_or_directly_evaluated,96,233,41.2,
-grounding:learner_model,documented_or_unclear,147,233,63.1,
-grounding:competency_outcome,level_0,10,233,4.3,
-grounding:competency_outcome,level_1,5,233,2.1,
-grounding:competency_outcome,level_2,98,233,42.1,
-grounding:competency_outcome,level_3,16,233,6.9,
-grounding:competency_outcome,level_4,71,233,30.5,
-grounding:competency_outcome,level_5,29,233,12.4,
-grounding:competency_outcome,level_unclear,4,233,1.7,
-grounding:competency_outcome,documented,219,233,94.0,
-grounding:competency_outcome,represented_or_higher,116,233,49.8,
-grounding:competency_outcome,operational_or_directly_evaluated,100,233,42.9,
-grounding:competency_outcome,documented_or_unclear,223,233,95.7,
-context:implementation_status,implemented_as_reported,199,233,85.4,
-context:implementation_status,mixed_prototype_and_proposal,19,233,8.2,
-context:implementation_status,proposed,14,233,6.0,
-context:implementation_status,unclear,1,233,0.4,
-context:educational_level,higher,88,233,37.8,
-context:educational_level,multiple,11,233,4.7,
-context:educational_level,patient_public,8,233,3.4,
-context:educational_level,primary,14,233,6.0,
-context:educational_level,professional_adult,17,233,7.3,
-context:educational_level,secondary,30,233,12.9,
-context:educational_level,unspecified,65,233,27.9,
-context:facing,both,59,233,25.3,
-context:facing,learner,132,233,56.7,
-context:facing,research_simulation,13,233,5.6,
-context:facing,teacher,27,233,11.6,
-context:facing,unclear,2,233,0.9,
-context:assessment_setting,classroom_course,46,233,19.7,
-context:assessment_setting,conceptual_demonstration,33,233,14.2,
-context:assessment_setting,laboratory_human,17,233,7.3,
-context:assessment_setting,mixed,44,233,18.9,
-context:assessment_setting,online_human,12,233,5.2,
-context:assessment_setting,professional_clinical,5,233,2.1,
-context:assessment_setting,synthetic_simulation,25,233,10.7,
-context:assessment_setting,technical_benchmark,47,233,20.2,
-context:assessment_setting,unclear,4,233,1.7,
-architecture:dialogue,yes,159,233,68.2,
-architecture:dialogue,no,2,233,0.9,
-architecture:dialogue,not_documented,57,233,24.5,
-architecture:dialogue,unclear,15,233,6.4,
-architecture:dialogue,implemented_as_reported,136,233,58.4,Feature present and status applies.
-architecture:dialogue,mixed_prototype_and_proposal,15,233,6.4,Feature present and status applies.
-architecture:dialogue,proposed,7,233,3.0,Feature present and status applies.
-architecture:dialogue,unclear,1,233,0.4,Feature present and status applies.
-architecture:retrieval,yes,115,233,49.4,
-architecture:retrieval,no,2,233,0.9,
-architecture:retrieval,not_documented,95,233,40.8,
-architecture:retrieval,unclear,21,233,9.0,
-architecture:retrieval,implemented_as_reported,95,233,40.8,Feature present and status applies.
-architecture:retrieval,mixed_prototype_and_proposal,13,233,5.6,Feature present and status applies.
-architecture:retrieval,proposed,7,233,3.0,Feature present and status applies.
-architecture:retrieval,unclear,0,233,0.0,Feature present and status applies.
-architecture:structured_domain_knowledge,yes,72,233,30.9,
-architecture:structured_domain_knowledge,no,1,233,0.4,
-architecture:structured_domain_knowledge,not_documented,145,233,62.2,
-architecture:structured_domain_knowledge,unclear,15,233,6.4,
-architecture:structured_domain_knowledge,implemented_as_reported,62,233,26.6,Feature present and status applies.
-architecture:structured_domain_knowledge,mixed_prototype_and_proposal,7,233,3.0,Feature present and status applies.
-architecture:structured_domain_knowledge,proposed,3,233,1.3,Feature present and status applies.
-architecture:structured_domain_knowledge,unclear,0,233,0.0,Feature present and status applies.
-architecture:learner_state,yes,144,233,61.8,
-architecture:learner_state,no,1,233,0.4,
-architecture:learner_state,not_documented,75,233,32.2,
-architecture:learner_state,unclear,13,233,5.6,
-architecture:learner_state,implemented_as_reported,119,233,51.1,Feature present and status applies.
-architecture:learner_state,mixed_prototype_and_proposal,14,233,6.0,Feature present and status applies.
-architecture:learner_state,proposed,10,233,4.3,Feature present and status applies.
-architecture:learner_state,unclear,1,233,0.4,Feature present and status applies.
-architecture:planning,yes,84,233,36.1,
-architecture:planning,no,1,233,0.4,
-architecture:planning,not_documented,120,233,51.5,
-architecture:planning,unclear,28,233,12.0,
-architecture:planning,implemented_as_reported,70,233,30.0,Feature present and status applies.
-architecture:planning,mixed_prototype_and_proposal,9,233,3.9,Feature present and status applies.
-architecture:planning,proposed,5,233,2.1,Feature present and status applies.
-architecture:planning,unclear,0,233,0.0,Feature present and status applies.
-architecture:external_tool_use,yes,135,233,57.9,
-architecture:external_tool_use,no,1,233,0.4,
-architecture:external_tool_use,not_documented,77,233,33.0,
-architecture:external_tool_use,unclear,20,233,8.6,
-architecture:external_tool_use,implemented_as_reported,111,233,47.6,Feature present and status applies.
-architecture:external_tool_use,mixed_prototype_and_proposal,14,233,6.0,Feature present and status applies.
-architecture:external_tool_use,proposed,9,233,3.9,Feature present and status applies.
-architecture:external_tool_use,unclear,1,233,0.4,Feature present and status applies.
-architecture:multi_agent_coordination,yes,108,233,46.4,
-architecture:multi_agent_coordination,no,9,233,3.9,
-architecture:multi_agent_coordination,not_documented,101,233,43.3,
-architecture:multi_agent_coordination,unclear,15,233,6.4,
-architecture:multi_agent_coordination,implemented_as_reported,88,233,37.8,Feature present and status applies.
-architecture:multi_agent_coordination,mixed_prototype_and_proposal,13,233,5.6,Feature present and status applies.
-architecture:multi_agent_coordination,proposed,7,233,3.0,Feature present and status applies.
-architecture:multi_agent_coordination,unclear,0,233,0.0,Feature present and status applies.
-represented_learner_state_origin,both,7,144,4.9,
-represented_learner_state_origin,real_learner,79,144,54.9,
-represented_learner_state_origin,simulated_learner,33,144,22.9,
-represented_learner_state_origin,unclear,25,144,17.4,
+selection:survey,included,242,,,Figure 1. Counts by stage and source.
+publication_year,2019,5,242,2.1,
+publication_year,2020,3,242,1.2,
+publication_year,2021,6,242,2.5,
+publication_year,2022,4,242,1.7,
+publication_year,2023,8,242,3.3,
+publication_year,2024,23,242,9.5,
+publication_year,2025,98,242,40.5,
+publication_year,2026,95,242,39.3,
+survey,technical,156,242,64.5,Denominator: papers
+survey,active,193,242,79.8,Denominator: papers
+survey,tested,84,242,34.7,Denominator: papers
+survey,scores,61,242,25.2,Denominator: papers
+survey,R,108,242,44.6,Denominator: papers
+survey,G,41,242,16.9,Denominator: papers
+survey,O,10,242,4.1,Denominator: papers
+survey,L,100,242,41.3,Denominator: papers
+survey,C,106,242,43.8,Denominator: papers
+survey,multi,78,156,50.0,Denominator: technical
+survey,decision,49,78,62.8,Denominator: multi
+survey,none_anywhere,27,78,34.6,Denominator: multi
+survey,partial_anywhere,45,78,57.7,Denominator: multi
+survey,complete_anywhere,6,78,7.7,Denominator: multi
+survey,anywhere,31,49,63.3,Denominator: decision
+survey,on_decision,15,49,30.6,Denominator: decision
+survey,complete_decision,2,49,4.1,Denominator: decision
+survey,varied,4,49,8.2,Denominator: decision
+survey,decision_and_scores,11,49,22.4,Denominator: decision
+survey,active_scores,48,61,78.7,Denominator: scores
+survey,component,3,61,4.9,Denominator: scores
+survey,policy,12,61,19.7,Denominator: scores
+survey,single,1,61,1.6,Denominator: scores
+survey,delayed,5,61,8.2,Denominator: scores
+primary_design,conceptual_or_demonstration,31,242,12.8,
+primary_design,nonrandomized_comparative_human,34,242,14.0,
+primary_design,observational_human,41,242,16.9,
+primary_design,randomized_human,34,242,14.0,
+primary_design,technical_benchmark,89,242,36.8,
+primary_design,unclear,1,242,0.4,
+primary_design,uncontrolled_prepost_human,12,242,5.0,
+coverage,primary_human_design,121,242,50.0,
+outcome,technical_output,156,242,64.5,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
+outcome,perceptions_usability,101,242,41.7,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
+outcome,assisted_task_performance,44,242,18.2,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
+outcome,human_learning,61,242,25.2,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
+outcome,teacher_workflow,15,242,6.2,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
+assessment_findings_status,no,178,242,73.6,
+assessment_findings_status,unclear,3,242,1.2,
+assessment_findings_status,yes,61,242,25.2,
+appraisal_status,no,3,67,4.5,
+appraisal_status,unclear,3,67,4.5,
+appraisal_status,yes,61,67,91.0,
+coverage,appraised,67,242,27.7,
+coverage,technical_outcome_without_operational_type,16,156,10.3,
+coverage,direct_test_and_assessment,16,242,6.6,
+criterion_type,objective,111,242,45.9,
+criterion_type,criteria,71,242,29.3,
+criterion_type,competency,46,242,19.0,
+criterion_type,undocumented,10,242,4.1,
+criterion_type,unclear,4,242,1.7,
+criterion_type_among_documented,objective,111,228,48.7,
+criterion_type:objective,operational,13,111,11.7,
+criterion_type:objective,direct,1,111,0.9,
+criterion_type_among_documented,criteria,71,228,31.1,
+criterion_type:criteria,operational,58,71,81.7,
+criterion_type:criteria,direct,24,71,33.8,
+criterion_type_among_documented,competency,46,228,20.2,
+criterion_type:competency,operational,35,46,76.1,
+criterion_type:competency,direct,6,46,13.0,
+grounding:document_retrieval,level_0,101,242,41.7,
+grounding:document_retrieval,level_1,0,242,0.0,
+grounding:document_retrieval,level_2,0,242,0.0,
+grounding:document_retrieval,level_3,11,242,4.5,
+grounding:document_retrieval,level_4,81,242,33.5,
+grounding:document_retrieval,level_5,27,242,11.2,
+grounding:document_retrieval,level_unclear,22,242,9.1,
+grounding:document_retrieval,documented,119,242,49.2,
+grounding:document_retrieval,represented_or_higher,119,242,49.2,
+grounding:document_retrieval,operational_or_directly_evaluated,108,242,44.6,
+grounding:document_retrieval,documented_or_unclear,141,242,58.3,
+grounding:knowledge_graph,level_0,170,242,70.2,
+grounding:knowledge_graph,level_1,3,242,1.2,
+grounding:knowledge_graph,level_2,1,242,0.4,
+grounding:knowledge_graph,level_3,12,242,5.0,
+grounding:knowledge_graph,level_4,28,242,11.6,
+grounding:knowledge_graph,level_5,13,242,5.4,
+grounding:knowledge_graph,level_unclear,15,242,6.2,
+grounding:knowledge_graph,documented,57,242,23.6,
+grounding:knowledge_graph,represented_or_higher,53,242,21.9,
+grounding:knowledge_graph,operational_or_directly_evaluated,41,242,16.9,
+grounding:knowledge_graph,documented_or_unclear,72,242,29.8,
+grounding:ontology_semantic_web,level_0,223,242,92.1,
+grounding:ontology_semantic_web,level_1,2,242,0.8,
+grounding:ontology_semantic_web,level_2,0,242,0.0,
+grounding:ontology_semantic_web,level_3,2,242,0.8,
+grounding:ontology_semantic_web,level_4,10,242,4.1,
+grounding:ontology_semantic_web,level_5,0,242,0.0,
+grounding:ontology_semantic_web,level_unclear,5,242,2.1,
+grounding:ontology_semantic_web,documented,14,242,5.8,
+grounding:ontology_semantic_web,represented_or_higher,12,242,5.0,
+grounding:ontology_semantic_web,operational_or_directly_evaluated,10,242,4.1,
+grounding:ontology_semantic_web,documented_or_unclear,19,242,7.9,
+grounding:learner_model,level_0,89,242,36.8,
+grounding:learner_model,level_1,1,242,0.4,
+grounding:learner_model,level_2,2,242,0.8,
+grounding:learner_model,level_3,18,242,7.4,
+grounding:learner_model,level_4,75,242,31.0,
+grounding:learner_model,level_5,25,242,10.3,
+grounding:learner_model,level_unclear,32,242,13.2,
+grounding:learner_model,documented,121,242,50.0,
+grounding:learner_model,represented_or_higher,118,242,48.8,
+grounding:learner_model,operational_or_directly_evaluated,100,242,41.3,
+grounding:learner_model,documented_or_unclear,153,242,63.2,
+grounding:competency_outcome,level_0,10,242,4.1,
+grounding:competency_outcome,level_1,5,242,2.1,
+grounding:competency_outcome,level_2,100,242,41.3,
+grounding:competency_outcome,level_3,17,242,7.0,
+grounding:competency_outcome,level_4,75,242,31.0,
+grounding:competency_outcome,level_5,31,242,12.8,
+grounding:competency_outcome,level_unclear,4,242,1.7,
+grounding:competency_outcome,documented,228,242,94.2,
+grounding:competency_outcome,represented_or_higher,123,242,50.8,
+grounding:competency_outcome,operational_or_directly_evaluated,106,242,43.8,
+grounding:competency_outcome,documented_or_unclear,232,242,95.9,
+context:implementation_status,implemented_as_reported,207,242,85.5,
+context:implementation_status,mixed_prototype_and_proposal,20,242,8.3,
+context:implementation_status,proposed,14,242,5.8,
+context:implementation_status,unclear,1,242,0.4,
+context:educational_level,higher,92,242,38.0,
+context:educational_level,multiple,11,242,4.5,
+context:educational_level,patient_public,8,242,3.3,
+context:educational_level,preschool,1,242,0.4,
+context:educational_level,primary,14,242,5.8,
+context:educational_level,professional_adult,17,242,7.0,
+context:educational_level,secondary,31,242,12.8,
+context:educational_level,unspecified,68,242,28.1,
+context:facing,both,59,242,24.4,
+context:facing,learner,139,242,57.4,
+context:facing,research_simulation,14,242,5.8,
+context:facing,teacher,28,242,11.6,
+context:facing,unclear,2,242,0.8,
+context:assessment_setting,classroom_course,47,242,19.4,
+context:assessment_setting,conceptual_demonstration,34,242,14.0,
+context:assessment_setting,laboratory_human,17,242,7.0,
+context:assessment_setting,mixed,47,242,19.4,
+context:assessment_setting,online_human,13,242,5.4,
+context:assessment_setting,professional_clinical,5,242,2.1,
+context:assessment_setting,synthetic_simulation,27,242,11.2,
+context:assessment_setting,technical_benchmark,48,242,19.8,
+context:assessment_setting,unclear,4,242,1.7,
+architecture:dialogue,yes,165,242,68.2,
+architecture:dialogue,no,3,242,1.2,
+architecture:dialogue,not_documented,59,242,24.4,
+architecture:dialogue,unclear,15,242,6.2,
+architecture:dialogue,implemented_as_reported,141,242,58.3,Feature present and status applies.
+architecture:dialogue,mixed_prototype_and_proposal,16,242,6.6,Feature present and status applies.
+architecture:dialogue,proposed,7,242,2.9,Feature present and status applies.
+architecture:dialogue,unclear,1,242,0.4,Feature present and status applies.
+architecture:retrieval,yes,119,242,49.2,
+architecture:retrieval,no,2,242,0.8,
+architecture:retrieval,not_documented,100,242,41.3,
+architecture:retrieval,unclear,21,242,8.7,
+architecture:retrieval,implemented_as_reported,98,242,40.5,Feature present and status applies.
+architecture:retrieval,mixed_prototype_and_proposal,14,242,5.8,Feature present and status applies.
+architecture:retrieval,proposed,7,242,2.9,Feature present and status applies.
+architecture:retrieval,unclear,0,242,0.0,Feature present and status applies.
+architecture:structured_domain_knowledge,yes,74,242,30.6,
+architecture:structured_domain_knowledge,no,1,242,0.4,
+architecture:structured_domain_knowledge,not_documented,150,242,62.0,
+architecture:structured_domain_knowledge,unclear,17,242,7.0,
+architecture:structured_domain_knowledge,implemented_as_reported,63,242,26.0,Feature present and status applies.
+architecture:structured_domain_knowledge,mixed_prototype_and_proposal,8,242,3.3,Feature present and status applies.
+architecture:structured_domain_knowledge,proposed,3,242,1.2,Feature present and status applies.
+architecture:structured_domain_knowledge,unclear,0,242,0.0,Feature present and status applies.
+architecture:learner_state,yes,152,242,62.8,
+architecture:learner_state,no,1,242,0.4,
+architecture:learner_state,not_documented,75,242,31.0,
+architecture:learner_state,unclear,14,242,5.8,
+architecture:learner_state,implemented_as_reported,126,242,52.1,Feature present and status applies.
+architecture:learner_state,mixed_prototype_and_proposal,15,242,6.2,Feature present and status applies.
+architecture:learner_state,proposed,10,242,4.1,Feature present and status applies.
+architecture:learner_state,unclear,1,242,0.4,Feature present and status applies.
+architecture:planning,yes,89,242,36.8,
+architecture:planning,no,1,242,0.4,
+architecture:planning,not_documented,124,242,51.2,
+architecture:planning,unclear,28,242,11.6,
+architecture:planning,implemented_as_reported,74,242,30.6,Feature present and status applies.
+architecture:planning,mixed_prototype_and_proposal,10,242,4.1,Feature present and status applies.
+architecture:planning,proposed,5,242,2.1,Feature present and status applies.
+architecture:planning,unclear,0,242,0.0,Feature present and status applies.
+architecture:external_tool_use,yes,138,242,57.0,
+architecture:external_tool_use,no,1,242,0.4,
+architecture:external_tool_use,not_documented,81,242,33.5,
+architecture:external_tool_use,unclear,22,242,9.1,
+architecture:external_tool_use,implemented_as_reported,113,242,46.7,Feature present and status applies.
+architecture:external_tool_use,mixed_prototype_and_proposal,15,242,6.2,Feature present and status applies.
+architecture:external_tool_use,proposed,9,242,3.7,Feature present and status applies.
+architecture:external_tool_use,unclear,1,242,0.4,Feature present and status applies.
+architecture:multi_agent_coordination,yes,111,242,45.9,
+architecture:multi_agent_coordination,no,9,242,3.7,
+architecture:multi_agent_coordination,not_documented,107,242,44.2,
+architecture:multi_agent_coordination,unclear,15,242,6.2,
+architecture:multi_agent_coordination,implemented_as_reported,91,242,37.6,Feature present and status applies.
+architecture:multi_agent_coordination,mixed_prototype_and_proposal,13,242,5.4,Feature present and status applies.
+architecture:multi_agent_coordination,proposed,7,242,2.9,Feature present and status applies.
+architecture:multi_agent_coordination,unclear,0,242,0.0,Feature present and status applies.
+represented_learner_state_origin,both,7,152,4.6,
+represented_learner_state_origin,real_learner,84,152,55.3,
+represented_learner_state_origin,simulated_learner,35,152,23.0,
+represented_learner_state_origin,unclear,26,152,17.1,
 teacher_workflow_evidence_form,measurement_insufficiently_described,1,15,6.7,
 teacher_workflow_evidence_form,qualitative_account,5,15,33.3,
 teacher_workflow_evidence_form,quantitative,9,15,60.0,
@@ -246,294 +247,294 @@ teacher_workflow_strand:teacher_judgment,quantitative,1,1,100.0,
 teacher_workflow_strand,time_effort,9,15,60.0,Overlapping strands.
 teacher_workflow_strand:time_effort,measurement_insufficiently_described,1,9,11.1,
 teacher_workflow_strand:time_effort,quantitative,8,9,88.9,
-assessment_record_status,no,2,99,2.0,
-assessment_record_status,unclear,1,99,1.0,
-assessment_record_status,yes,96,99,97.0,
-assessment:ai_availability,assisted,13,57,22.8,Papers counted once per category. Categories overlap.
-assessment:ai_availability,explicit_unaided,1,57,1.8,Papers counted once per category. Categories overlap.
-assessment:ai_availability,not_reported,39,57,68.4,Papers counted once per category. Categories overlap.
-assessment:ai_availability,unclear,14,57,24.6,Papers counted once per category. Categories overlap.
-reported_assessment_records:ai_availability,assisted,20,96,20.8,
-reported_assessment_records:ai_availability,explicit_unaided,1,96,1.0,
-reported_assessment_records:ai_availability,not_reported,58,96,60.4,
-reported_assessment_records:ai_availability,unclear,17,96,17.7,
-assessment:scoring_agent,automated,8,57,14.0,Papers counted once per category. Categories overlap.
-assessment:scoring_agent,human,16,57,28.1,Papers counted once per category. Categories overlap.
-assessment:scoring_agent,unspecified,40,57,70.2,Papers counted once per category. Categories overlap.
-reported_assessment_records:scoring_agent,automated,11,96,11.5,
-reported_assessment_records:scoring_agent,human,28,96,29.2,
-reported_assessment_records:scoring_agent,unspecified,57,96,59.4,
-assessment:timing_category,delayed,5,57,8.8,Papers counted once per category. Categories overlap.
-assessment:timing_category,during_intervention,11,57,19.3,Papers counted once per category. Categories overlap.
-assessment:timing_category,immediate_or_end_course,48,57,84.2,Papers counted once per category. Categories overlap.
-assessment:timing_category,unclear,3,57,5.3,Papers counted once per category. Categories overlap.
-reported_assessment_records:timing_category,delayed,6,96,6.2,
-reported_assessment_records:timing_category,during_intervention,21,96,21.9,
-reported_assessment_records:timing_category,immediate_or_end_course,66,96,68.8,
-reported_assessment_records:timing_category,unclear,3,96,3.1,
-assessment:transfer_administration,not_identified,25,57,43.9,Papers counted once per category. Categories overlap.
-assessment:transfer_administration,unclear,32,57,56.1,Papers counted once per category. Categories overlap.
-reported_assessment_records:transfer_administration,not_identified,38,96,39.6,
-reported_assessment_records:transfer_administration,unclear,58,96,60.4,
-assessment:transfer_result_reported,not_identified,27,57,47.4,Papers counted once per category. Categories overlap.
-assessment:transfer_result_reported,unclear,30,57,52.6,Papers counted once per category. Categories overlap.
-reported_assessment_records:transfer_result_reported,not_identified,43,96,44.8,
-reported_assessment_records:transfer_result_reported,unclear,53,96,55.2,
-assessment:transfer,reported_separate_result,0,57,0.0,See transfer_result_reported for unclear records.
-assessment:ai_availability,no_explicit_access_information,44,57,77.2,
-coverage,human_design_with_technical_results,58,116,50.0,
-purpose_overlap,multiple,186,233,79.8,Two or more recorded purposes.
-purpose_overlap,instruction+assessment,122,233,52.4,Includes papers with additional purposes.
-purpose_overlap,instruction+assessment+teaching,35,233,15.0,Includes papers with additional purposes.
-purpose_overlap,teaching+assessment,54,233,23.2,Includes papers with additional purposes.
-purpose_overlap,sequencing+instruction,63,233,27.0,Includes papers with additional purposes.
-purpose:instruction,all,190,233,81.5,
-purpose:instruction,operational_grounding,151,190,79.5,
-purpose:instruction,any_test,60,190,31.6,
-purpose:instruction,technical_output,111,190,58.4,
-purpose:instruction,technical_output:operational_grounding,102,111,91.9,
-purpose:instruction,perceptions_usability,91,190,47.9,
-purpose:instruction,perceptions_usability:operational_grounding,73,91,80.2,
-purpose:instruction,assisted_task_performance,43,190,22.6,
-purpose:instruction,assisted_task_performance:operational_grounding,30,43,69.8,
-purpose:instruction,human_learning,55,190,28.9,
-purpose:instruction,human_learning:operational_grounding,43,55,78.2,
-purpose:instruction,teacher_workflow,9,190,4.7,
+assessment_record_status,no,2,104,1.9,
+assessment_record_status,unclear,1,104,1.0,
+assessment_record_status,yes,101,104,97.1,
+assessment:ai_availability,assisted,13,61,21.3,Papers counted once per category. Categories overlap.
+assessment:ai_availability,explicit_unaided,1,61,1.6,Papers counted once per category. Categories overlap.
+assessment:ai_availability,not_reported,43,61,70.5,Papers counted once per category. Categories overlap.
+assessment:ai_availability,unclear,14,61,23.0,Papers counted once per category. Categories overlap.
+reported_assessment_records:ai_availability,assisted,20,101,19.8,
+reported_assessment_records:ai_availability,explicit_unaided,1,101,1.0,
+reported_assessment_records:ai_availability,not_reported,63,101,62.4,
+reported_assessment_records:ai_availability,unclear,17,101,16.8,
+assessment:scoring_agent,automated,9,61,14.8,Papers counted once per category. Categories overlap.
+assessment:scoring_agent,human,16,61,26.2,Papers counted once per category. Categories overlap.
+assessment:scoring_agent,unspecified,43,61,70.5,Papers counted once per category. Categories overlap.
+reported_assessment_records:scoring_agent,automated,12,101,11.9,
+reported_assessment_records:scoring_agent,human,28,101,27.7,
+reported_assessment_records:scoring_agent,unspecified,61,101,60.4,
+assessment:timing_category,delayed,5,61,8.2,Papers counted once per category. Categories overlap.
+assessment:timing_category,during_intervention,11,61,18.0,Papers counted once per category. Categories overlap.
+assessment:timing_category,immediate_or_end_course,50,61,82.0,Papers counted once per category. Categories overlap.
+assessment:timing_category,unclear,5,61,8.2,Papers counted once per category. Categories overlap.
+reported_assessment_records:timing_category,delayed,6,101,5.9,
+reported_assessment_records:timing_category,during_intervention,21,101,20.8,
+reported_assessment_records:timing_category,immediate_or_end_course,68,101,67.3,
+reported_assessment_records:timing_category,unclear,6,101,5.9,
+assessment:transfer_administration,not_identified,27,61,44.3,Papers counted once per category. Categories overlap.
+assessment:transfer_administration,unclear,34,61,55.7,Papers counted once per category. Categories overlap.
+reported_assessment_records:transfer_administration,not_identified,40,101,39.6,
+reported_assessment_records:transfer_administration,unclear,61,101,60.4,
+assessment:transfer_result_reported,not_identified,29,61,47.5,Papers counted once per category. Categories overlap.
+assessment:transfer_result_reported,unclear,32,61,52.5,Papers counted once per category. Categories overlap.
+reported_assessment_records:transfer_result_reported,not_identified,45,101,44.6,
+reported_assessment_records:transfer_result_reported,unclear,56,101,55.4,
+assessment:transfer,reported_separate_result,0,61,0.0,See transfer_result_reported for unclear records.
+assessment:ai_availability,no_explicit_access_information,48,61,78.7,
+coverage,human_design_with_technical_results,61,121,50.4,
+purpose_overlap,multiple,195,242,80.6,Two or more recorded purposes.
+purpose_overlap,instruction+assessment,126,242,52.1,Includes papers with additional purposes.
+purpose_overlap,instruction+assessment+teaching,35,242,14.5,Includes papers with additional purposes.
+purpose_overlap,teaching+assessment,55,242,22.7,Includes papers with additional purposes.
+purpose_overlap,sequencing+instruction,65,242,26.9,Includes papers with additional purposes.
+purpose:instruction,all,197,242,81.4,
+purpose:instruction,operational_grounding,157,197,79.7,
+purpose:instruction,any_test,61,197,31.0,
+purpose:instruction,technical_output,115,197,58.4,
+purpose:instruction,technical_output:operational_grounding,106,115,92.2,
+purpose:instruction,perceptions_usability,94,197,47.7,
+purpose:instruction,perceptions_usability:operational_grounding,75,94,79.8,
+purpose:instruction,assisted_task_performance,44,197,22.3,
+purpose:instruction,assisted_task_performance:operational_grounding,31,44,70.5,
+purpose:instruction,human_learning,58,197,29.4,
+purpose:instruction,human_learning:operational_grounding,45,58,77.6,
+purpose:instruction,teacher_workflow,9,197,4.6,
 purpose:instruction,teacher_workflow:operational_grounding,8,9,88.9,
-purpose:instruction,document_retrieval,92,190,48.4,
-purpose:instruction,document_retrieval:technical,70,111,63.1,
-purpose:instruction,document_retrieval:technical_test,24,70,34.3,
-purpose:instruction,knowledge_graph,34,190,17.9,
-purpose:instruction,knowledge_graph:technical,26,111,23.4,
+purpose:instruction,document_retrieval,95,197,48.2,
+purpose:instruction,document_retrieval:technical,72,115,62.6,
+purpose:instruction,document_retrieval:technical_test,24,72,33.3,
+purpose:instruction,knowledge_graph,35,197,17.8,
+purpose:instruction,knowledge_graph:technical,26,115,22.6,
 purpose:instruction,knowledge_graph:technical_test,11,26,42.3,
-purpose:instruction,ontology_semantic_web,9,190,4.7,
-purpose:instruction,ontology_semantic_web:technical,7,111,6.3,
+purpose:instruction,ontology_semantic_web,9,197,4.6,
+purpose:instruction,ontology_semantic_web:technical,7,115,6.1,
 purpose:instruction,ontology_semantic_web:technical_test,0,7,0.0,
-purpose:instruction,learner_model,82,190,43.2,
-purpose:instruction,learner_model:technical,55,111,49.5,
-purpose:instruction,learner_model:technical_test,19,55,34.5,
-purpose:instruction,competency_outcome,80,190,42.1,
-purpose:instruction,competency_outcome:technical,55,111,49.5,
-purpose:instruction,competency_outcome:technical_test,17,55,30.9,
-purpose:assessment,all,146,233,62.7,
-purpose:assessment,operational_grounding,123,146,84.2,
-purpose:assessment,any_test,53,146,36.3,
-purpose:assessment,technical_output,90,146,61.6,
-purpose:assessment,technical_output:operational_grounding,84,90,93.3,
-purpose:assessment,perceptions_usability,59,146,40.4,
-purpose:assessment,perceptions_usability:operational_grounding,52,59,88.1,
-purpose:assessment,assisted_task_performance,32,146,21.9,
-purpose:assessment,assisted_task_performance:operational_grounding,26,32,81.2,
-purpose:assessment,human_learning,40,146,27.4,
-purpose:assessment,human_learning:operational_grounding,35,40,87.5,
-purpose:assessment,teacher_workflow,12,146,8.2,
+purpose:instruction,learner_model,86,197,43.7,
+purpose:instruction,learner_model:technical,58,115,50.4,
+purpose:instruction,learner_model:technical_test,19,58,32.8,
+purpose:instruction,competency_outcome,84,197,42.6,
+purpose:instruction,competency_outcome:technical,58,115,50.4,
+purpose:instruction,competency_outcome:technical_test,18,58,31.0,
+purpose:assessment,all,152,242,62.8,
+purpose:assessment,operational_grounding,129,152,84.9,
+purpose:assessment,any_test,55,152,36.2,
+purpose:assessment,technical_output,94,152,61.8,
+purpose:assessment,technical_output:operational_grounding,88,94,93.6,
+purpose:assessment,perceptions_usability,60,152,39.5,
+purpose:assessment,perceptions_usability:operational_grounding,53,60,88.3,
+purpose:assessment,assisted_task_performance,33,152,21.7,
+purpose:assessment,assisted_task_performance:operational_grounding,27,33,81.8,
+purpose:assessment,human_learning,42,152,27.6,
+purpose:assessment,human_learning:operational_grounding,37,42,88.1,
+purpose:assessment,teacher_workflow,12,152,7.9,
 purpose:assessment,teacher_workflow:operational_grounding,12,12,100.0,
-purpose:assessment,document_retrieval,60,146,41.1,
-purpose:assessment,document_retrieval:technical,45,90,50.0,
-purpose:assessment,document_retrieval:technical_test,13,45,28.9,
-purpose:assessment,knowledge_graph,27,146,18.5,
-purpose:assessment,knowledge_graph:technical,20,90,22.2,
+purpose:assessment,document_retrieval,63,152,41.4,
+purpose:assessment,document_retrieval:technical,47,94,50.0,
+purpose:assessment,document_retrieval:technical_test,13,47,27.7,
+purpose:assessment,knowledge_graph,28,152,18.4,
+purpose:assessment,knowledge_graph:technical,20,94,21.3,
 purpose:assessment,knowledge_graph:technical_test,6,20,30.0,
-purpose:assessment,ontology_semantic_web,5,146,3.4,
-purpose:assessment,ontology_semantic_web:technical,3,90,3.3,
+purpose:assessment,ontology_semantic_web,5,152,3.3,
+purpose:assessment,ontology_semantic_web:technical,3,94,3.2,
 purpose:assessment,ontology_semantic_web:technical_test,0,3,0.0,
-purpose:assessment,learner_model,75,146,51.4,
-purpose:assessment,learner_model:technical,50,90,55.6,
-purpose:assessment,learner_model:technical_test,18,50,36.0,
-purpose:assessment,competency_outcome,87,146,59.6,
-purpose:assessment,competency_outcome:technical,64,90,71.1,
-purpose:assessment,competency_outcome:technical_test,26,64,40.6,
-purpose:sequencing,all,66,233,28.3,
-purpose:sequencing,operational_grounding,58,66,87.9,
-purpose:sequencing,any_test,26,66,39.4,
-purpose:sequencing,technical_output,42,66,63.6,
-purpose:sequencing,technical_output:operational_grounding,41,42,97.6,
-purpose:sequencing,perceptions_usability,26,66,39.4,
+purpose:assessment,learner_model,77,152,50.7,
+purpose:assessment,learner_model:technical,51,94,54.3,
+purpose:assessment,learner_model:technical_test,18,51,35.3,
+purpose:assessment,competency_outcome,92,152,60.5,
+purpose:assessment,competency_outcome:technical,68,94,72.3,
+purpose:assessment,competency_outcome:technical_test,28,68,41.2,
+purpose:sequencing,all,68,242,28.1,
+purpose:sequencing,operational_grounding,60,68,88.2,
+purpose:sequencing,any_test,26,68,38.2,
+purpose:sequencing,technical_output,43,68,63.2,
+purpose:sequencing,technical_output:operational_grounding,42,43,97.7,
+purpose:sequencing,perceptions_usability,26,68,38.2,
 purpose:sequencing,perceptions_usability:operational_grounding,24,26,92.3,
-purpose:sequencing,assisted_task_performance,14,66,21.2,
+purpose:sequencing,assisted_task_performance,14,68,20.6,
 purpose:sequencing,assisted_task_performance:operational_grounding,13,14,92.9,
-purpose:sequencing,human_learning,17,66,25.8,
+purpose:sequencing,human_learning,17,68,25.0,
 purpose:sequencing,human_learning:operational_grounding,15,17,88.2,
-purpose:sequencing,teacher_workflow,3,66,4.5,
+purpose:sequencing,teacher_workflow,3,68,4.4,
 purpose:sequencing,teacher_workflow:operational_grounding,3,3,100.0,
-purpose:sequencing,document_retrieval,41,66,62.1,
-purpose:sequencing,document_retrieval:technical,30,42,71.4,
-purpose:sequencing,document_retrieval:technical_test,7,30,23.3,
-purpose:sequencing,knowledge_graph,25,66,37.9,
-purpose:sequencing,knowledge_graph:technical,20,42,47.6,
+purpose:sequencing,document_retrieval,43,68,63.2,
+purpose:sequencing,document_retrieval:technical,31,43,72.1,
+purpose:sequencing,document_retrieval:technical_test,7,31,22.6,
+purpose:sequencing,knowledge_graph,26,68,38.2,
+purpose:sequencing,knowledge_graph:technical,20,43,46.5,
 purpose:sequencing,knowledge_graph:technical_test,6,20,30.0,
-purpose:sequencing,ontology_semantic_web,7,66,10.6,
-purpose:sequencing,ontology_semantic_web:technical,5,42,11.9,
+purpose:sequencing,ontology_semantic_web,7,68,10.3,
+purpose:sequencing,ontology_semantic_web:technical,5,43,11.6,
 purpose:sequencing,ontology_semantic_web:technical_test,0,5,0.0,
-purpose:sequencing,learner_model,48,66,72.7,
-purpose:sequencing,learner_model:technical,37,42,88.1,
-purpose:sequencing,learner_model:technical_test,13,37,35.1,
-purpose:sequencing,competency_outcome,34,66,51.5,
-purpose:sequencing,competency_outcome:technical,26,42,61.9,
-purpose:sequencing,competency_outcome:technical_test,6,26,23.1,
-purpose:teaching,all,75,233,32.2,
-purpose:teaching,operational_grounding,62,75,82.7,
-purpose:teaching,any_test,30,75,40.0,
-purpose:teaching,technical_output,48,75,64.0,
-purpose:teaching,technical_output:operational_grounding,45,48,93.8,
-purpose:teaching,perceptions_usability,33,75,44.0,
-purpose:teaching,perceptions_usability:operational_grounding,31,33,93.9,
-purpose:teaching,assisted_task_performance,10,75,13.3,
+purpose:sequencing,learner_model,50,68,73.5,
+purpose:sequencing,learner_model:technical,38,43,88.4,
+purpose:sequencing,learner_model:technical_test,13,38,34.2,
+purpose:sequencing,competency_outcome,35,68,51.5,
+purpose:sequencing,competency_outcome:technical,27,43,62.8,
+purpose:sequencing,competency_outcome:technical_test,6,27,22.2,
+purpose:teaching,all,77,242,31.8,
+purpose:teaching,operational_grounding,63,77,81.8,
+purpose:teaching,any_test,31,77,40.3,
+purpose:teaching,technical_output,49,77,63.6,
+purpose:teaching,technical_output:operational_grounding,46,49,93.9,
+purpose:teaching,perceptions_usability,34,77,44.2,
+purpose:teaching,perceptions_usability:operational_grounding,31,34,91.2,
+purpose:teaching,assisted_task_performance,10,77,13.0,
 purpose:teaching,assisted_task_performance:operational_grounding,9,10,90.0,
-purpose:teaching,human_learning,11,75,14.7,
-purpose:teaching,human_learning:operational_grounding,10,11,90.9,
-purpose:teaching,teacher_workflow,13,75,17.3,
+purpose:teaching,human_learning,13,77,16.9,
+purpose:teaching,human_learning:operational_grounding,11,13,84.6,
+purpose:teaching,teacher_workflow,13,77,16.9,
 purpose:teaching,teacher_workflow:operational_grounding,12,13,92.3,
-purpose:teaching,document_retrieval,34,75,45.3,
-purpose:teaching,document_retrieval:technical,26,48,54.2,
-purpose:teaching,document_retrieval:technical_test,7,26,26.9,
-purpose:teaching,knowledge_graph,8,75,10.7,
-purpose:teaching,knowledge_graph:technical,7,48,14.6,
+purpose:teaching,document_retrieval,35,77,45.5,
+purpose:teaching,document_retrieval:technical,27,49,55.1,
+purpose:teaching,document_retrieval:technical_test,7,27,25.9,
+purpose:teaching,knowledge_graph,8,77,10.4,
+purpose:teaching,knowledge_graph:technical,7,49,14.3,
 purpose:teaching,knowledge_graph:technical_test,2,7,28.6,
-purpose:teaching,ontology_semantic_web,3,75,4.0,
-purpose:teaching,ontology_semantic_web:technical,3,48,6.2,
+purpose:teaching,ontology_semantic_web,3,77,3.9,
+purpose:teaching,ontology_semantic_web:technical,3,49,6.1,
 purpose:teaching,ontology_semantic_web:technical_test,0,3,0.0,
-purpose:teaching,learner_model,27,75,36.0,
-purpose:teaching,learner_model:technical,18,48,37.5,
+purpose:teaching,learner_model,27,77,35.1,
+purpose:teaching,learner_model:technical,18,49,36.7,
 purpose:teaching,learner_model:technical_test,7,18,38.9,
-purpose:teaching,competency_outcome,33,75,44.0,
-purpose:teaching,competency_outcome:technical,29,48,60.4,
-purpose:teaching,competency_outcome:technical_test,15,29,51.7,
-purpose:reflection,all,47,233,20.2,
-purpose:reflection,operational_grounding,29,47,61.7,
-purpose:reflection,any_test,6,47,12.8,
-purpose:reflection,technical_output,16,47,34.0,
-purpose:reflection,technical_output:operational_grounding,11,16,68.8,
-purpose:reflection,perceptions_usability,27,47,57.4,
-purpose:reflection,perceptions_usability:operational_grounding,19,27,70.4,
-purpose:reflection,assisted_task_performance,18,47,38.3,
+purpose:teaching,competency_outcome,34,77,44.2,
+purpose:teaching,competency_outcome:technical,30,49,61.2,
+purpose:teaching,competency_outcome:technical_test,16,30,53.3,
+purpose:reflection,all,50,242,20.7,
+purpose:reflection,operational_grounding,31,50,62.0,
+purpose:reflection,any_test,6,50,12.0,
+purpose:reflection,technical_output,17,50,34.0,
+purpose:reflection,technical_output:operational_grounding,12,17,70.6,
+purpose:reflection,perceptions_usability,29,50,58.0,
+purpose:reflection,perceptions_usability:operational_grounding,20,29,69.0,
+purpose:reflection,assisted_task_performance,18,50,36.0,
 purpose:reflection,assisted_task_performance:operational_grounding,10,18,55.6,
-purpose:reflection,human_learning,22,47,46.8,
-purpose:reflection,human_learning:operational_grounding,13,22,59.1,
-purpose:reflection,teacher_workflow,2,47,4.3,
+purpose:reflection,human_learning,25,50,50.0,
+purpose:reflection,human_learning:operational_grounding,15,25,60.0,
+purpose:reflection,teacher_workflow,2,50,4.0,
 purpose:reflection,teacher_workflow:operational_grounding,2,2,100.0,
-purpose:reflection,document_retrieval,11,47,23.4,
-purpose:reflection,document_retrieval:technical,6,16,37.5,
+purpose:reflection,document_retrieval,11,50,22.0,
+purpose:reflection,document_retrieval:technical,6,17,35.3,
 purpose:reflection,document_retrieval:technical_test,0,6,0.0,
-purpose:reflection,knowledge_graph,1,47,2.1,
-purpose:reflection,knowledge_graph:technical,1,16,6.2,
+purpose:reflection,knowledge_graph,1,50,2.0,
+purpose:reflection,knowledge_graph:technical,1,17,5.9,
 purpose:reflection,knowledge_graph:technical_test,0,1,0.0,
-purpose:reflection,ontology_semantic_web,0,47,0.0,
-purpose:reflection,ontology_semantic_web:technical,0,16,0.0,
+purpose:reflection,ontology_semantic_web,0,50,0.0,
+purpose:reflection,ontology_semantic_web:technical,0,17,0.0,
 purpose:reflection,ontology_semantic_web:technical_test,0,0,,
-purpose:reflection,learner_model,21,47,44.7,
-purpose:reflection,learner_model:technical,9,16,56.2,
-purpose:reflection,learner_model:technical_test,2,9,22.2,
-purpose:reflection,competency_outcome,20,47,42.6,
-purpose:reflection,competency_outcome:technical,9,16,56.2,
+purpose:reflection,learner_model,22,50,44.0,
+purpose:reflection,learner_model:technical,10,17,58.8,
+purpose:reflection,learner_model:technical_test,2,10,20.0,
+purpose:reflection,competency_outcome,21,50,42.0,
+purpose:reflection,competency_outcome:technical,9,17,52.9,
 purpose:reflection,competency_outcome:technical_test,5,9,55.6,
-purpose:simulation,all,36,233,15.5,
-purpose:simulation,operational_grounding,27,36,75.0,
-purpose:simulation,any_test,9,36,25.0,
-purpose:simulation,technical_output,22,36,61.1,
-purpose:simulation,technical_output:operational_grounding,17,22,77.3,
-purpose:simulation,perceptions_usability,16,36,44.4,
-purpose:simulation,perceptions_usability:operational_grounding,12,16,75.0,
-purpose:simulation,assisted_task_performance,6,36,16.7,
-purpose:simulation,assisted_task_performance:operational_grounding,3,6,50.0,
-purpose:simulation,human_learning,10,36,27.8,
-purpose:simulation,human_learning:operational_grounding,6,10,60.0,
-purpose:simulation,teacher_workflow,2,36,5.6,
+purpose:simulation,all,39,242,16.1,
+purpose:simulation,operational_grounding,29,39,74.4,
+purpose:simulation,any_test,9,39,23.1,
+purpose:simulation,technical_output,24,39,61.5,
+purpose:simulation,technical_output:operational_grounding,19,24,79.2,
+purpose:simulation,perceptions_usability,18,39,46.2,
+purpose:simulation,perceptions_usability:operational_grounding,13,18,72.2,
+purpose:simulation,assisted_task_performance,7,39,17.9,
+purpose:simulation,assisted_task_performance:operational_grounding,4,7,57.1,
+purpose:simulation,human_learning,11,39,28.2,
+purpose:simulation,human_learning:operational_grounding,6,11,54.5,
+purpose:simulation,teacher_workflow,2,39,5.1,
 purpose:simulation,teacher_workflow:operational_grounding,2,2,100.0,
-purpose:simulation,document_retrieval,10,36,27.8,
-purpose:simulation,document_retrieval:technical,5,22,22.7,
-purpose:simulation,document_retrieval:technical_test,2,5,40.0,
-purpose:simulation,knowledge_graph,2,36,5.6,
-purpose:simulation,knowledge_graph:technical,2,22,9.1,
+purpose:simulation,document_retrieval,11,39,28.2,
+purpose:simulation,document_retrieval:technical,6,24,25.0,
+purpose:simulation,document_retrieval:technical_test,2,6,33.3,
+purpose:simulation,knowledge_graph,2,39,5.1,
+purpose:simulation,knowledge_graph:technical,2,24,8.3,
 purpose:simulation,knowledge_graph:technical_test,1,2,50.0,
-purpose:simulation,ontology_semantic_web,0,36,0.0,
-purpose:simulation,ontology_semantic_web:technical,0,22,0.0,
+purpose:simulation,ontology_semantic_web,0,39,0.0,
+purpose:simulation,ontology_semantic_web:technical,0,24,0.0,
 purpose:simulation,ontology_semantic_web:technical_test,0,0,,
-purpose:simulation,learner_model,14,36,38.9,
-purpose:simulation,learner_model:technical,12,22,54.5,
+purpose:simulation,learner_model,14,39,35.9,
+purpose:simulation,learner_model:technical,12,24,50.0,
 purpose:simulation,learner_model:technical_test,5,12,41.7,
-purpose:simulation,competency_outcome,12,36,33.3,
-purpose:simulation,competency_outcome:technical,7,22,31.8,
-purpose:simulation,competency_outcome:technical_test,2,7,28.6,
-purpose:infrastructure,all,23,233,9.9,
-purpose:infrastructure,operational_grounding,12,23,52.2,
-purpose:infrastructure,any_test,7,23,30.4,
-purpose:infrastructure,technical_output,15,23,65.2,
-purpose:infrastructure,technical_output:operational_grounding,12,15,80.0,
-purpose:infrastructure,perceptions_usability,6,23,26.1,
-purpose:infrastructure,perceptions_usability:operational_grounding,3,6,50.0,
-purpose:infrastructure,assisted_task_performance,1,23,4.3,
-purpose:infrastructure,assisted_task_performance:operational_grounding,1,1,100.0,
-purpose:infrastructure,human_learning,0,23,0.0,
+purpose:simulation,competency_outcome,14,39,35.9,
+purpose:simulation,competency_outcome:technical,9,24,37.5,
+purpose:simulation,competency_outcome:technical_test,2,9,22.2,
+purpose:infrastructure,all,25,242,10.3,
+purpose:infrastructure,operational_grounding,14,25,56.0,
+purpose:infrastructure,any_test,7,25,28.0,
+purpose:infrastructure,technical_output,16,25,64.0,
+purpose:infrastructure,technical_output:operational_grounding,13,16,81.2,
+purpose:infrastructure,perceptions_usability,7,25,28.0,
+purpose:infrastructure,perceptions_usability:operational_grounding,4,7,57.1,
+purpose:infrastructure,assisted_task_performance,2,25,8.0,
+purpose:infrastructure,assisted_task_performance:operational_grounding,2,2,100.0,
+purpose:infrastructure,human_learning,0,25,0.0,
 purpose:infrastructure,human_learning:operational_grounding,0,0,,
-purpose:infrastructure,teacher_workflow,2,23,8.7,
+purpose:infrastructure,teacher_workflow,2,25,8.0,
 purpose:infrastructure,teacher_workflow:operational_grounding,2,2,100.0,
-purpose:infrastructure,document_retrieval,7,23,30.4,
-purpose:infrastructure,document_retrieval:technical,7,15,46.7,
-purpose:infrastructure,document_retrieval:technical_test,2,7,28.6,
-purpose:infrastructure,knowledge_graph,4,23,17.4,
-purpose:infrastructure,knowledge_graph:technical,4,15,26.7,
+purpose:infrastructure,document_retrieval,9,25,36.0,
+purpose:infrastructure,document_retrieval:technical,8,16,50.0,
+purpose:infrastructure,document_retrieval:technical_test,2,8,25.0,
+purpose:infrastructure,knowledge_graph,5,25,20.0,
+purpose:infrastructure,knowledge_graph:technical,4,16,25.0,
 purpose:infrastructure,knowledge_graph:technical_test,3,4,75.0,
-purpose:infrastructure,ontology_semantic_web,2,23,8.7,
-purpose:infrastructure,ontology_semantic_web:technical,2,15,13.3,
+purpose:infrastructure,ontology_semantic_web,2,25,8.0,
+purpose:infrastructure,ontology_semantic_web:technical,2,16,12.5,
 purpose:infrastructure,ontology_semantic_web:technical_test,0,2,0.0,
-purpose:infrastructure,learner_model,6,23,26.1,
-purpose:infrastructure,learner_model:technical,6,15,40.0,
+purpose:infrastructure,learner_model,7,25,28.0,
+purpose:infrastructure,learner_model:technical,6,16,37.5,
 purpose:infrastructure,learner_model:technical_test,0,6,0.0,
-purpose:infrastructure,competency_outcome,8,23,34.8,
-purpose:infrastructure,competency_outcome:technical,8,15,53.3,
-purpose:infrastructure,competency_outcome:technical_test,2,8,25.0,
-technical,papers,233,233,100.0,
-technical,technical,150,233,64.4,
-technical,operational,134,150,89.3,
-technical,direct,82,134,61.2,
-technical,component_comparison,28,134,20.9,
-technical,multiple,74,150,49.3,
-technical,multiple:all,6,74,8.1,
-technical,multiple:partial,43,74,58.1,
-technical,multiple:none,25,74,33.8,
-technical,multiple:component_comparison,18,74,24.3,
-technical,retrieval_and_graph:paper_ids,28,150,18.7,
+purpose:infrastructure,competency_outcome,9,25,36.0,
+purpose:infrastructure,competency_outcome:technical,9,16,56.2,
+purpose:infrastructure,competency_outcome:technical_test,2,9,22.2,
+technical,papers,242,242,100.0,
+technical,technical,156,242,64.5,
+technical,operational,140,156,89.7,
+technical,direct,84,140,60.0,
+technical,component_comparison,29,140,20.7,
+technical,multiple,78,156,50.0,
+technical,multiple:all,6,78,7.7,
+technical,multiple:partial,45,78,57.7,
+technical,multiple:none,27,78,34.6,
+technical,multiple:component_comparison,19,78,24.4,
+technical,retrieval_and_graph:paper_ids,28,156,17.9,
 technical,retrieval_and_graph:retrieval_test,7,28,25.0,
 technical,retrieval_and_graph:graph_test,10,28,35.7,
 technical,retrieval_and_graph:both_tested,4,28,14.3,
 technical,retrieval_and_graph:neither_tested,15,28,53.6,
-technical,document_retrieval:operational,81,150,54.0,
-technical,document_retrieval:this_type,27,81,33.3,
-technical,document_retrieval:only_other_types,21,81,25.9,
-technical,document_retrieval:no_type,33,81,40.7,
-technical,knowledge_graph:operational,32,150,21.3,
+technical,document_retrieval:operational,84,156,53.8,
+technical,document_retrieval:this_type,27,84,32.1,
+technical,document_retrieval:only_other_types,22,84,26.2,
+technical,document_retrieval:no_type,35,84,41.7,
+technical,knowledge_graph:operational,32,156,20.5,
 technical,knowledge_graph:this_type,13,32,40.6,
 technical,knowledge_graph:only_other_types,8,32,25.0,
 technical,knowledge_graph:no_type,11,32,34.4,
-technical,ontology_semantic_web:operational,8,150,5.3,
+technical,ontology_semantic_web:operational,8,156,5.1,
 technical,ontology_semantic_web:this_type,0,8,0.0,
 technical,ontology_semantic_web:only_other_types,6,8,75.0,
 technical,ontology_semantic_web:no_type,2,8,25.0,
-technical,learner_model:operational,68,150,45.3,
-technical,learner_model:this_type,25,68,36.8,
-technical,learner_model:only_other_types,20,68,29.4,
-technical,learner_model:no_type,23,68,33.8,
-technical,competency_outcome:operational,75,150,50.0,
-technical,competency_outcome:this_type,29,75,38.7,
-technical,competency_outcome:only_other_types,17,75,22.7,
-technical,competency_outcome:no_type,29,75,38.7,
-technical,pairs:none,170,264,64.4,Technical paper-mechanism pairs.
-technical,papers:none,95,134,70.9,Papers with at least one such pair. Test types overlap.
-technical,pairs:representation,22,264,8.3,Technical paper-mechanism pairs.
-technical,papers:representation,21,134,15.7,Papers with at least one such pair. Test types overlap.
-technical,pairs:output,35,264,13.3,Technical paper-mechanism pairs.
-technical,papers:output,33,134,24.6,Papers with at least one such pair. Test types overlap.
-technical,pairs:fidelity,4,264,1.5,Technical paper-mechanism pairs.
-technical,papers:fidelity,4,134,3.0,Papers with at least one such pair. Test types overlap.
-technical,pairs:comparison,33,264,12.5,Technical paper-mechanism pairs.
-technical,papers:comparison,28,134,20.9,Papers with at least one such pair. Test types overlap.
-technical,pairs:all_direct,94,264,35.6,Technical paper-mechanism pairs.
-technical_tests:document_retrieval,none,54,81,66.7,
-technical_tests:document_retrieval,representation,1,81,1.2,
-technical_tests:document_retrieval,output,10,81,12.3,
-technical_tests:document_retrieval,fidelity,4,81,4.9,
-technical_tests:document_retrieval,comparison,12,81,14.8,
+technical,learner_model:operational,71,156,45.5,
+technical,learner_model:this_type,25,71,35.2,
+technical,learner_model:only_other_types,21,71,29.6,
+technical,learner_model:no_type,25,71,35.2,
+technical,competency_outcome:operational,80,156,51.3,
+technical,competency_outcome:this_type,31,80,38.8,
+technical,competency_outcome:only_other_types,17,80,21.2,
+technical,competency_outcome:no_type,32,80,40.0,
+technical,pairs:none,179,275,65.1,Technical paper-mechanism pairs.
+technical,papers:none,101,140,72.1,Papers with at least one such pair. Test types overlap.
+technical,pairs:representation,22,275,8.0,Technical paper-mechanism pairs.
+technical,papers:representation,21,140,15.0,Papers with at least one such pair. Test types overlap.
+technical,pairs:output,36,275,13.1,Technical paper-mechanism pairs.
+technical,papers:output,34,140,24.3,Papers with at least one such pair. Test types overlap.
+technical,pairs:fidelity,4,275,1.5,Technical paper-mechanism pairs.
+technical,papers:fidelity,4,140,2.9,Papers with at least one such pair. Test types overlap.
+technical,pairs:comparison,34,275,12.4,Technical paper-mechanism pairs.
+technical,papers:comparison,29,140,20.7,Papers with at least one such pair. Test types overlap.
+technical,pairs:all_direct,96,275,34.9,Technical paper-mechanism pairs.
+technical_tests:document_retrieval,none,57,84,67.9,
+technical_tests:document_retrieval,representation,1,84,1.2,
+technical_tests:document_retrieval,output,10,84,11.9,
+technical_tests:document_retrieval,fidelity,4,84,4.8,
+technical_tests:document_retrieval,comparison,12,84,14.3,
 technical_tests:knowledge_graph,none,19,32,59.4,
 technical_tests:knowledge_graph,representation,5,32,15.6,
 technical_tests:knowledge_graph,output,0,32,0.0,
@@ -544,523 +545,615 @@ technical_tests:ontology_semantic_web,representation,0,8,0.0,
 technical_tests:ontology_semantic_web,output,0,8,0.0,
 technical_tests:ontology_semantic_web,fidelity,0,8,0.0,
 technical_tests:ontology_semantic_web,comparison,0,8,0.0,
-technical_tests:learner_model,none,43,68,63.2,
-technical_tests:learner_model,representation,14,68,20.6,
-technical_tests:learner_model,output,1,68,1.5,
-technical_tests:learner_model,fidelity,0,68,0.0,
-technical_tests:learner_model,comparison,10,68,14.7,
-technical_tests:competency_outcome,none,46,75,61.3,
-technical_tests:competency_outcome,representation,2,75,2.7,
-technical_tests:competency_outcome,output,24,75,32.0,
-technical_tests:competency_outcome,fidelity,0,75,0.0,
-technical_tests:competency_outcome,comparison,3,75,4.0,
-sensitivity:without_uncertain_mechanisms,papers,173,233,74.2,
-sensitivity:without_uncertain_mechanisms,technical,118,173,68.2,
-sensitivity:without_uncertain_mechanisms,operational,109,118,92.4,
-sensitivity:without_uncertain_mechanisms,direct,70,109,64.2,
-sensitivity:without_uncertain_mechanisms,component_comparison,26,109,23.9,
-sensitivity:without_uncertain_mechanisms,multiple,60,118,50.8,
-sensitivity:without_uncertain_mechanisms,multiple:all,4,60,6.7,
-sensitivity:without_uncertain_mechanisms,multiple:partial,38,60,63.3,
-sensitivity:without_uncertain_mechanisms,multiple:none,18,60,30.0,
-sensitivity:without_uncertain_mechanisms,multiple:component_comparison,17,60,28.3,
-sensitivity:without_uncertain_mechanisms,retrieval_and_graph:paper_ids,24,118,20.3,
+technical_tests:learner_model,none,46,71,64.8,
+technical_tests:learner_model,representation,14,71,19.7,
+technical_tests:learner_model,output,1,71,1.4,
+technical_tests:learner_model,fidelity,0,71,0.0,
+technical_tests:learner_model,comparison,10,71,14.1,
+technical_tests:competency_outcome,none,49,80,61.2,
+technical_tests:competency_outcome,representation,2,80,2.5,
+technical_tests:competency_outcome,output,25,80,31.2,
+technical_tests:competency_outcome,fidelity,0,80,0.0,
+technical_tests:competency_outcome,comparison,4,80,5.0,
+sensitivity:excluding_separate_code_check,papers,239,242,98.8,
+sensitivity:excluding_separate_code_check,technical,154,239,64.4,
+sensitivity:excluding_separate_code_check,operational,138,154,89.6,
+sensitivity:excluding_separate_code_check,direct,84,138,60.9,
+sensitivity:excluding_separate_code_check,component_comparison,29,138,21.0,
+sensitivity:excluding_separate_code_check,multiple,77,154,50.0,
+sensitivity:excluding_separate_code_check,multiple:all,6,77,7.8,
+sensitivity:excluding_separate_code_check,multiple:partial,45,77,58.4,
+sensitivity:excluding_separate_code_check,multiple:none,26,77,33.8,
+sensitivity:excluding_separate_code_check,multiple:component_comparison,19,77,24.7,
+sensitivity:excluding_separate_code_check,retrieval_and_graph:paper_ids,28,154,18.2,
+sensitivity:excluding_separate_code_check,retrieval_and_graph:retrieval_test,7,28,25.0,
+sensitivity:excluding_separate_code_check,retrieval_and_graph:graph_test,10,28,35.7,
+sensitivity:excluding_separate_code_check,retrieval_and_graph:both_tested,4,28,14.3,
+sensitivity:excluding_separate_code_check,retrieval_and_graph:neither_tested,15,28,53.6,
+sensitivity:excluding_separate_code_check,document_retrieval:operational,83,154,53.9,
+sensitivity:excluding_separate_code_check,document_retrieval:this_type,27,83,32.5,
+sensitivity:excluding_separate_code_check,document_retrieval:only_other_types,22,83,26.5,
+sensitivity:excluding_separate_code_check,document_retrieval:no_type,34,83,41.0,
+sensitivity:excluding_separate_code_check,knowledge_graph:operational,32,154,20.8,
+sensitivity:excluding_separate_code_check,knowledge_graph:this_type,13,32,40.6,
+sensitivity:excluding_separate_code_check,knowledge_graph:only_other_types,8,32,25.0,
+sensitivity:excluding_separate_code_check,knowledge_graph:no_type,11,32,34.4,
+sensitivity:excluding_separate_code_check,ontology_semantic_web:operational,8,154,5.2,
+sensitivity:excluding_separate_code_check,ontology_semantic_web:this_type,0,8,0.0,
+sensitivity:excluding_separate_code_check,ontology_semantic_web:only_other_types,6,8,75.0,
+sensitivity:excluding_separate_code_check,ontology_semantic_web:no_type,2,8,25.0,
+sensitivity:excluding_separate_code_check,learner_model:operational,69,154,44.8,
+sensitivity:excluding_separate_code_check,learner_model:this_type,25,69,36.2,
+sensitivity:excluding_separate_code_check,learner_model:only_other_types,21,69,30.4,
+sensitivity:excluding_separate_code_check,learner_model:no_type,23,69,33.3,
+sensitivity:excluding_separate_code_check,competency_outcome:operational,79,154,51.3,
+sensitivity:excluding_separate_code_check,competency_outcome:this_type,31,79,39.2,
+sensitivity:excluding_separate_code_check,competency_outcome:only_other_types,17,79,21.5,
+sensitivity:excluding_separate_code_check,competency_outcome:no_type,31,79,39.2,
+sensitivity:excluding_separate_code_check,pairs:none,175,271,64.6,Technical paper-mechanism pairs.
+sensitivity:excluding_separate_code_check,papers:none,99,138,71.7,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_separate_code_check,pairs:representation,22,271,8.1,Technical paper-mechanism pairs.
+sensitivity:excluding_separate_code_check,papers:representation,21,138,15.2,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_separate_code_check,pairs:output,36,271,13.3,Technical paper-mechanism pairs.
+sensitivity:excluding_separate_code_check,papers:output,34,138,24.6,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_separate_code_check,pairs:fidelity,4,271,1.5,Technical paper-mechanism pairs.
+sensitivity:excluding_separate_code_check,papers:fidelity,4,138,2.9,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_separate_code_check,pairs:comparison,34,271,12.5,Technical paper-mechanism pairs.
+sensitivity:excluding_separate_code_check,papers:comparison,29,138,21.0,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_separate_code_check,pairs:all_direct,96,271,35.4,Technical paper-mechanism pairs.
+sensitivity:excluding_focused_screen,papers,233,242,96.3,
+sensitivity:excluding_focused_screen,technical,150,233,64.4,
+sensitivity:excluding_focused_screen,operational,134,150,89.3,
+sensitivity:excluding_focused_screen,direct,82,134,61.2,
+sensitivity:excluding_focused_screen,component_comparison,28,134,20.9,
+sensitivity:excluding_focused_screen,multiple,74,150,49.3,
+sensitivity:excluding_focused_screen,multiple:all,6,74,8.1,
+sensitivity:excluding_focused_screen,multiple:partial,43,74,58.1,
+sensitivity:excluding_focused_screen,multiple:none,25,74,33.8,
+sensitivity:excluding_focused_screen,multiple:component_comparison,18,74,24.3,
+sensitivity:excluding_focused_screen,retrieval_and_graph:paper_ids,28,150,18.7,
+sensitivity:excluding_focused_screen,retrieval_and_graph:retrieval_test,7,28,25.0,
+sensitivity:excluding_focused_screen,retrieval_and_graph:graph_test,10,28,35.7,
+sensitivity:excluding_focused_screen,retrieval_and_graph:both_tested,4,28,14.3,
+sensitivity:excluding_focused_screen,retrieval_and_graph:neither_tested,15,28,53.6,
+sensitivity:excluding_focused_screen,document_retrieval:operational,81,150,54.0,
+sensitivity:excluding_focused_screen,document_retrieval:this_type,27,81,33.3,
+sensitivity:excluding_focused_screen,document_retrieval:only_other_types,21,81,25.9,
+sensitivity:excluding_focused_screen,document_retrieval:no_type,33,81,40.7,
+sensitivity:excluding_focused_screen,knowledge_graph:operational,32,150,21.3,
+sensitivity:excluding_focused_screen,knowledge_graph:this_type,13,32,40.6,
+sensitivity:excluding_focused_screen,knowledge_graph:only_other_types,8,32,25.0,
+sensitivity:excluding_focused_screen,knowledge_graph:no_type,11,32,34.4,
+sensitivity:excluding_focused_screen,ontology_semantic_web:operational,8,150,5.3,
+sensitivity:excluding_focused_screen,ontology_semantic_web:this_type,0,8,0.0,
+sensitivity:excluding_focused_screen,ontology_semantic_web:only_other_types,6,8,75.0,
+sensitivity:excluding_focused_screen,ontology_semantic_web:no_type,2,8,25.0,
+sensitivity:excluding_focused_screen,learner_model:operational,68,150,45.3,
+sensitivity:excluding_focused_screen,learner_model:this_type,25,68,36.8,
+sensitivity:excluding_focused_screen,learner_model:only_other_types,20,68,29.4,
+sensitivity:excluding_focused_screen,learner_model:no_type,23,68,33.8,
+sensitivity:excluding_focused_screen,competency_outcome:operational,75,150,50.0,
+sensitivity:excluding_focused_screen,competency_outcome:this_type,29,75,38.7,
+sensitivity:excluding_focused_screen,competency_outcome:only_other_types,17,75,22.7,
+sensitivity:excluding_focused_screen,competency_outcome:no_type,29,75,38.7,
+sensitivity:excluding_focused_screen,pairs:none,170,264,64.4,Technical paper-mechanism pairs.
+sensitivity:excluding_focused_screen,papers:none,95,134,70.9,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_focused_screen,pairs:representation,22,264,8.3,Technical paper-mechanism pairs.
+sensitivity:excluding_focused_screen,papers:representation,21,134,15.7,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_focused_screen,pairs:output,35,264,13.3,Technical paper-mechanism pairs.
+sensitivity:excluding_focused_screen,papers:output,33,134,24.6,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_focused_screen,pairs:fidelity,4,264,1.5,Technical paper-mechanism pairs.
+sensitivity:excluding_focused_screen,papers:fidelity,4,134,3.0,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_focused_screen,pairs:comparison,33,264,12.5,Technical paper-mechanism pairs.
+sensitivity:excluding_focused_screen,papers:comparison,28,134,20.9,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_focused_screen,pairs:all_direct,94,264,35.6,Technical paper-mechanism pairs.
+sensitivity:without_uncertain_mechanisms,papers,180,242,74.4,
+sensitivity:without_uncertain_mechanisms,technical,123,180,68.3,
+sensitivity:without_uncertain_mechanisms,operational,114,123,92.7,
+sensitivity:without_uncertain_mechanisms,direct,72,114,63.2,
+sensitivity:without_uncertain_mechanisms,component_comparison,27,114,23.7,
+sensitivity:without_uncertain_mechanisms,multiple,64,123,52.0,
+sensitivity:without_uncertain_mechanisms,multiple:all,4,64,6.2,
+sensitivity:without_uncertain_mechanisms,multiple:partial,40,64,62.5,
+sensitivity:without_uncertain_mechanisms,multiple:none,20,64,31.2,
+sensitivity:without_uncertain_mechanisms,multiple:component_comparison,18,64,28.1,
+sensitivity:without_uncertain_mechanisms,retrieval_and_graph:paper_ids,24,123,19.5,
 sensitivity:without_uncertain_mechanisms,retrieval_and_graph:retrieval_test,6,24,25.0,
 sensitivity:without_uncertain_mechanisms,retrieval_and_graph:graph_test,8,24,33.3,
 sensitivity:without_uncertain_mechanisms,retrieval_and_graph:both_tested,3,24,12.5,
 sensitivity:without_uncertain_mechanisms,retrieval_and_graph:neither_tested,13,24,54.2,
-sensitivity:without_uncertain_mechanisms,document_retrieval:operational,69,118,58.5,
-sensitivity:without_uncertain_mechanisms,document_retrieval:this_type,24,69,34.8,
-sensitivity:without_uncertain_mechanisms,document_retrieval:only_other_types,19,69,27.5,
-sensitivity:without_uncertain_mechanisms,document_retrieval:no_type,26,69,37.7,
-sensitivity:without_uncertain_mechanisms,knowledge_graph:operational,26,118,22.0,
+sensitivity:without_uncertain_mechanisms,document_retrieval:operational,72,123,58.5,
+sensitivity:without_uncertain_mechanisms,document_retrieval:this_type,24,72,33.3,
+sensitivity:without_uncertain_mechanisms,document_retrieval:only_other_types,20,72,27.8,
+sensitivity:without_uncertain_mechanisms,document_retrieval:no_type,28,72,38.9,
+sensitivity:without_uncertain_mechanisms,knowledge_graph:operational,26,123,21.1,
 sensitivity:without_uncertain_mechanisms,knowledge_graph:this_type,10,26,38.5,
 sensitivity:without_uncertain_mechanisms,knowledge_graph:only_other_types,8,26,30.8,
 sensitivity:without_uncertain_mechanisms,knowledge_graph:no_type,8,26,30.8,
-sensitivity:without_uncertain_mechanisms,ontology_semantic_web:operational,6,118,5.1,
+sensitivity:without_uncertain_mechanisms,ontology_semantic_web:operational,6,123,4.9,
 sensitivity:without_uncertain_mechanisms,ontology_semantic_web:this_type,0,6,0.0,
 sensitivity:without_uncertain_mechanisms,ontology_semantic_web:only_other_types,5,6,83.3,
 sensitivity:without_uncertain_mechanisms,ontology_semantic_web:no_type,1,6,16.7,
-sensitivity:without_uncertain_mechanisms,learner_model:operational,58,118,49.2,
-sensitivity:without_uncertain_mechanisms,learner_model:this_type,22,58,37.9,
-sensitivity:without_uncertain_mechanisms,learner_model:only_other_types,17,58,29.3,
-sensitivity:without_uncertain_mechanisms,learner_model:no_type,19,58,32.8,
-sensitivity:without_uncertain_mechanisms,competency_outcome:operational,62,118,52.5,
-sensitivity:without_uncertain_mechanisms,competency_outcome:this_type,24,62,38.7,
-sensitivity:without_uncertain_mechanisms,competency_outcome:only_other_types,16,62,25.8,
-sensitivity:without_uncertain_mechanisms,competency_outcome:no_type,22,62,35.5,
-sensitivity:without_uncertain_mechanisms,pairs:none,141,221,63.8,Technical paper-mechanism pairs.
-sensitivity:without_uncertain_mechanisms,papers:none,77,109,70.6,Papers with at least one such pair. Test types overlap.
-sensitivity:without_uncertain_mechanisms,pairs:representation,16,221,7.2,Technical paper-mechanism pairs.
-sensitivity:without_uncertain_mechanisms,papers:representation,16,109,14.7,Papers with at least one such pair. Test types overlap.
-sensitivity:without_uncertain_mechanisms,pairs:output,30,221,13.6,Technical paper-mechanism pairs.
-sensitivity:without_uncertain_mechanisms,papers:output,28,109,25.7,Papers with at least one such pair. Test types overlap.
-sensitivity:without_uncertain_mechanisms,pairs:fidelity,4,221,1.8,Technical paper-mechanism pairs.
-sensitivity:without_uncertain_mechanisms,papers:fidelity,4,109,3.7,Papers with at least one such pair. Test types overlap.
-sensitivity:without_uncertain_mechanisms,pairs:comparison,30,221,13.6,Technical paper-mechanism pairs.
-sensitivity:without_uncertain_mechanisms,papers:comparison,26,109,23.9,Papers with at least one such pair. Test types overlap.
-sensitivity:without_uncertain_mechanisms,pairs:all_direct,80,221,36.2,Technical paper-mechanism pairs.
-sensitivity:excluding_targeted_routes,papers,209,233,89.7,
-sensitivity:excluding_targeted_routes,technical,129,209,61.7,
-sensitivity:excluding_targeted_routes,operational,113,129,87.6,
-sensitivity:excluding_targeted_routes,direct,68,113,60.2,
-sensitivity:excluding_targeted_routes,component_comparison,21,113,18.6,
-sensitivity:excluding_targeted_routes,multiple,62,129,48.1,
-sensitivity:excluding_targeted_routes,multiple:all,6,62,9.7,
-sensitivity:excluding_targeted_routes,multiple:partial,34,62,54.8,
-sensitivity:excluding_targeted_routes,multiple:none,22,62,35.5,
-sensitivity:excluding_targeted_routes,multiple:component_comparison,13,62,21.0,
-sensitivity:excluding_targeted_routes,retrieval_and_graph:paper_ids,23,129,17.8,
+sensitivity:without_uncertain_mechanisms,learner_model:operational,61,123,49.6,
+sensitivity:without_uncertain_mechanisms,learner_model:this_type,22,61,36.1,
+sensitivity:without_uncertain_mechanisms,learner_model:only_other_types,18,61,29.5,
+sensitivity:without_uncertain_mechanisms,learner_model:no_type,21,61,34.4,
+sensitivity:without_uncertain_mechanisms,competency_outcome:operational,66,123,53.7,
+sensitivity:without_uncertain_mechanisms,competency_outcome:this_type,26,66,39.4,
+sensitivity:without_uncertain_mechanisms,competency_outcome:only_other_types,16,66,24.2,
+sensitivity:without_uncertain_mechanisms,competency_outcome:no_type,24,66,36.4,
+sensitivity:without_uncertain_mechanisms,pairs:none,149,231,64.5,Technical paper-mechanism pairs.
+sensitivity:without_uncertain_mechanisms,papers:none,82,114,71.9,Papers with at least one such pair. Test types overlap.
+sensitivity:without_uncertain_mechanisms,pairs:representation,16,231,6.9,Technical paper-mechanism pairs.
+sensitivity:without_uncertain_mechanisms,papers:representation,16,114,14.0,Papers with at least one such pair. Test types overlap.
+sensitivity:without_uncertain_mechanisms,pairs:output,31,231,13.4,Technical paper-mechanism pairs.
+sensitivity:without_uncertain_mechanisms,papers:output,29,114,25.4,Papers with at least one such pair. Test types overlap.
+sensitivity:without_uncertain_mechanisms,pairs:fidelity,4,231,1.7,Technical paper-mechanism pairs.
+sensitivity:without_uncertain_mechanisms,papers:fidelity,4,114,3.5,Papers with at least one such pair. Test types overlap.
+sensitivity:without_uncertain_mechanisms,pairs:comparison,31,231,13.4,Technical paper-mechanism pairs.
+sensitivity:without_uncertain_mechanisms,papers:comparison,27,114,23.7,Papers with at least one such pair. Test types overlap.
+sensitivity:without_uncertain_mechanisms,pairs:all_direct,82,231,35.5,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers,218,242,90.1,
+sensitivity:excluding_targeted_routes,technical,135,218,61.9,
+sensitivity:excluding_targeted_routes,operational,119,135,88.1,
+sensitivity:excluding_targeted_routes,direct,70,119,58.8,
+sensitivity:excluding_targeted_routes,component_comparison,22,119,18.5,
+sensitivity:excluding_targeted_routes,multiple,66,135,48.9,
+sensitivity:excluding_targeted_routes,multiple:all,6,66,9.1,
+sensitivity:excluding_targeted_routes,multiple:partial,36,66,54.5,
+sensitivity:excluding_targeted_routes,multiple:none,24,66,36.4,
+sensitivity:excluding_targeted_routes,multiple:component_comparison,14,66,21.2,
+sensitivity:excluding_targeted_routes,retrieval_and_graph:paper_ids,23,135,17.0,
 sensitivity:excluding_targeted_routes,retrieval_and_graph:retrieval_test,6,23,26.1,
 sensitivity:excluding_targeted_routes,retrieval_and_graph:graph_test,6,23,26.1,
 sensitivity:excluding_targeted_routes,retrieval_and_graph:both_tested,3,23,13.0,
 sensitivity:excluding_targeted_routes,retrieval_and_graph:neither_tested,14,23,60.9,
-sensitivity:excluding_targeted_routes,document_retrieval:operational,60,129,46.5,
-sensitivity:excluding_targeted_routes,document_retrieval:this_type,19,60,31.7,
-sensitivity:excluding_targeted_routes,document_retrieval:only_other_types,15,60,25.0,
-sensitivity:excluding_targeted_routes,document_retrieval:no_type,26,60,43.3,
-sensitivity:excluding_targeted_routes,knowledge_graph:operational,27,129,20.9,
+sensitivity:excluding_targeted_routes,document_retrieval:operational,63,135,46.7,
+sensitivity:excluding_targeted_routes,document_retrieval:this_type,19,63,30.2,
+sensitivity:excluding_targeted_routes,document_retrieval:only_other_types,16,63,25.4,
+sensitivity:excluding_targeted_routes,document_retrieval:no_type,28,63,44.4,
+sensitivity:excluding_targeted_routes,knowledge_graph:operational,27,135,20.0,
 sensitivity:excluding_targeted_routes,knowledge_graph:this_type,9,27,33.3,
 sensitivity:excluding_targeted_routes,knowledge_graph:only_other_types,8,27,29.6,
 sensitivity:excluding_targeted_routes,knowledge_graph:no_type,10,27,37.0,
-sensitivity:excluding_targeted_routes,ontology_semantic_web:operational,5,129,3.9,
+sensitivity:excluding_targeted_routes,ontology_semantic_web:operational,5,135,3.7,
 sensitivity:excluding_targeted_routes,ontology_semantic_web:this_type,0,5,0.0,
 sensitivity:excluding_targeted_routes,ontology_semantic_web:only_other_types,3,5,60.0,
 sensitivity:excluding_targeted_routes,ontology_semantic_web:no_type,2,5,40.0,
-sensitivity:excluding_targeted_routes,learner_model:operational,64,129,49.6,
-sensitivity:excluding_targeted_routes,learner_model:this_type,24,64,37.5,
-sensitivity:excluding_targeted_routes,learner_model:only_other_types,18,64,28.1,
-sensitivity:excluding_targeted_routes,learner_model:no_type,22,64,34.4,
-sensitivity:excluding_targeted_routes,competency_outcome:operational,68,129,52.7,
-sensitivity:excluding_targeted_routes,competency_outcome:this_type,27,68,39.7,
-sensitivity:excluding_targeted_routes,competency_outcome:only_other_types,15,68,22.1,
-sensitivity:excluding_targeted_routes,competency_outcome:no_type,26,68,38.2,
-sensitivity:excluding_targeted_routes,pairs:none,145,224,64.7,Technical paper-mechanism pairs.
-sensitivity:excluding_targeted_routes,papers:none,79,113,69.9,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_targeted_routes,pairs:representation,19,224,8.5,Technical paper-mechanism pairs.
-sensitivity:excluding_targeted_routes,papers:representation,18,113,15.9,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_targeted_routes,pairs:output,32,224,14.3,Technical paper-mechanism pairs.
-sensitivity:excluding_targeted_routes,papers:output,30,113,26.5,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_targeted_routes,pairs:fidelity,2,224,0.9,Technical paper-mechanism pairs.
-sensitivity:excluding_targeted_routes,papers:fidelity,2,113,1.8,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_targeted_routes,pairs:comparison,26,224,11.6,Technical paper-mechanism pairs.
-sensitivity:excluding_targeted_routes,papers:comparison,21,113,18.6,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_targeted_routes,pairs:all_direct,79,224,35.3,Technical paper-mechanism pairs.
-sensitivity:excluding_two_screening_groups,papers,204,233,87.6,
-sensitivity:excluding_two_screening_groups,technical,132,204,64.7,
-sensitivity:excluding_two_screening_groups,operational,118,132,89.4,
-sensitivity:excluding_two_screening_groups,direct,69,118,58.5,
-sensitivity:excluding_two_screening_groups,component_comparison,23,118,19.5,
-sensitivity:excluding_two_screening_groups,multiple,64,132,48.5,
-sensitivity:excluding_two_screening_groups,multiple:all,3,64,4.7,
-sensitivity:excluding_two_screening_groups,multiple:partial,38,64,59.4,
-sensitivity:excluding_two_screening_groups,multiple:none,23,64,35.9,
-sensitivity:excluding_two_screening_groups,multiple:component_comparison,15,64,23.4,
-sensitivity:excluding_two_screening_groups,retrieval_and_graph:paper_ids,24,132,18.2,
+sensitivity:excluding_targeted_routes,learner_model:operational,67,135,49.6,
+sensitivity:excluding_targeted_routes,learner_model:this_type,24,67,35.8,
+sensitivity:excluding_targeted_routes,learner_model:only_other_types,19,67,28.4,
+sensitivity:excluding_targeted_routes,learner_model:no_type,24,67,35.8,
+sensitivity:excluding_targeted_routes,competency_outcome:operational,73,135,54.1,
+sensitivity:excluding_targeted_routes,competency_outcome:this_type,29,73,39.7,
+sensitivity:excluding_targeted_routes,competency_outcome:only_other_types,15,73,20.5,
+sensitivity:excluding_targeted_routes,competency_outcome:no_type,29,73,39.7,
+sensitivity:excluding_targeted_routes,pairs:none,154,235,65.5,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:none,85,119,71.4,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:representation,19,235,8.1,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:representation,18,119,15.1,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:output,33,235,14.0,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:output,31,119,26.1,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:fidelity,2,235,0.9,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:fidelity,2,119,1.7,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:comparison,27,235,11.5,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:comparison,22,119,18.5,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:all_direct,81,235,34.5,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers,213,242,88.0,
+sensitivity:excluding_two_screening_groups,technical,138,213,64.8,
+sensitivity:excluding_two_screening_groups,operational,124,138,89.9,
+sensitivity:excluding_two_screening_groups,direct,71,124,57.3,
+sensitivity:excluding_two_screening_groups,component_comparison,24,124,19.4,
+sensitivity:excluding_two_screening_groups,multiple,68,138,49.3,
+sensitivity:excluding_two_screening_groups,multiple:all,3,68,4.4,
+sensitivity:excluding_two_screening_groups,multiple:partial,40,68,58.8,
+sensitivity:excluding_two_screening_groups,multiple:none,25,68,36.8,
+sensitivity:excluding_two_screening_groups,multiple:component_comparison,16,68,23.5,
+sensitivity:excluding_two_screening_groups,retrieval_and_graph:paper_ids,24,138,17.4,
 sensitivity:excluding_two_screening_groups,retrieval_and_graph:retrieval_test,5,24,20.8,
 sensitivity:excluding_two_screening_groups,retrieval_and_graph:graph_test,8,24,33.3,
 sensitivity:excluding_two_screening_groups,retrieval_and_graph:both_tested,2,24,8.3,
 sensitivity:excluding_two_screening_groups,retrieval_and_graph:neither_tested,13,24,54.2,
-sensitivity:excluding_two_screening_groups,document_retrieval:operational,73,132,55.3,
-sensitivity:excluding_two_screening_groups,document_retrieval:this_type,23,73,31.5,
-sensitivity:excluding_two_screening_groups,document_retrieval:only_other_types,19,73,26.0,
-sensitivity:excluding_two_screening_groups,document_retrieval:no_type,31,73,42.5,
-sensitivity:excluding_two_screening_groups,knowledge_graph:operational,28,132,21.2,
+sensitivity:excluding_two_screening_groups,document_retrieval:operational,76,138,55.1,
+sensitivity:excluding_two_screening_groups,document_retrieval:this_type,23,76,30.3,
+sensitivity:excluding_two_screening_groups,document_retrieval:only_other_types,20,76,26.3,
+sensitivity:excluding_two_screening_groups,document_retrieval:no_type,33,76,43.4,
+sensitivity:excluding_two_screening_groups,knowledge_graph:operational,28,138,20.3,
 sensitivity:excluding_two_screening_groups,knowledge_graph:this_type,11,28,39.3,
 sensitivity:excluding_two_screening_groups,knowledge_graph:only_other_types,7,28,25.0,
 sensitivity:excluding_two_screening_groups,knowledge_graph:no_type,10,28,35.7,
-sensitivity:excluding_two_screening_groups,ontology_semantic_web:operational,8,132,6.1,
+sensitivity:excluding_two_screening_groups,ontology_semantic_web:operational,8,138,5.8,
 sensitivity:excluding_two_screening_groups,ontology_semantic_web:this_type,0,8,0.0,
 sensitivity:excluding_two_screening_groups,ontology_semantic_web:only_other_types,6,8,75.0,
 sensitivity:excluding_two_screening_groups,ontology_semantic_web:no_type,2,8,25.0,
-sensitivity:excluding_two_screening_groups,learner_model:operational,56,132,42.4,
-sensitivity:excluding_two_screening_groups,learner_model:this_type,19,56,33.9,
-sensitivity:excluding_two_screening_groups,learner_model:only_other_types,17,56,30.4,
-sensitivity:excluding_two_screening_groups,learner_model:no_type,20,56,35.7,
-sensitivity:excluding_two_screening_groups,competency_outcome:operational,66,132,50.0,
-sensitivity:excluding_two_screening_groups,competency_outcome:this_type,23,66,34.8,
-sensitivity:excluding_two_screening_groups,competency_outcome:only_other_types,16,66,24.2,
-sensitivity:excluding_two_screening_groups,competency_outcome:no_type,27,66,40.9,
-sensitivity:excluding_two_screening_groups,pairs:none,155,231,67.1,Technical paper-mechanism pairs.
-sensitivity:excluding_two_screening_groups,papers:none,87,118,73.7,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_two_screening_groups,pairs:representation,18,231,7.8,Technical paper-mechanism pairs.
-sensitivity:excluding_two_screening_groups,papers:representation,17,118,14.4,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_two_screening_groups,pairs:output,30,231,13.0,Technical paper-mechanism pairs.
-sensitivity:excluding_two_screening_groups,papers:output,29,118,24.6,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_two_screening_groups,pairs:fidelity,4,231,1.7,Technical paper-mechanism pairs.
-sensitivity:excluding_two_screening_groups,papers:fidelity,4,118,3.4,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_two_screening_groups,pairs:comparison,24,231,10.4,Technical paper-mechanism pairs.
-sensitivity:excluding_two_screening_groups,papers:comparison,23,118,19.5,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_two_screening_groups,pairs:all_direct,76,231,32.9,Technical paper-mechanism pairs.
-technical_by_purpose:instruction,papers,190,233,81.5,
-technical_by_purpose:instruction,technical,111,190,58.4,
-technical_by_purpose:instruction,operational,102,111,91.9,
-technical_by_purpose:instruction,direct,60,102,58.8,
-technical_by_purpose:instruction,component_comparison,21,102,20.6,
-technical_by_purpose:instruction,multiple,59,111,53.2,
-technical_by_purpose:instruction,multiple:all,5,59,8.5,
-technical_by_purpose:instruction,multiple:partial,33,59,55.9,
-technical_by_purpose:instruction,multiple:none,21,59,35.6,
-technical_by_purpose:instruction,multiple:component_comparison,12,59,20.3,
-technical_by_purpose:instruction,retrieval_and_graph:paper_ids,25,111,22.5,
+sensitivity:excluding_two_screening_groups,learner_model:operational,59,138,42.8,
+sensitivity:excluding_two_screening_groups,learner_model:this_type,19,59,32.2,
+sensitivity:excluding_two_screening_groups,learner_model:only_other_types,18,59,30.5,
+sensitivity:excluding_two_screening_groups,learner_model:no_type,22,59,37.3,
+sensitivity:excluding_two_screening_groups,competency_outcome:operational,71,138,51.4,
+sensitivity:excluding_two_screening_groups,competency_outcome:this_type,25,71,35.2,
+sensitivity:excluding_two_screening_groups,competency_outcome:only_other_types,16,71,22.5,
+sensitivity:excluding_two_screening_groups,competency_outcome:no_type,30,71,42.3,
+sensitivity:excluding_two_screening_groups,pairs:none,164,242,67.8,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:none,93,124,75.0,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:representation,18,242,7.4,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:representation,17,124,13.7,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:output,31,242,12.8,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:output,30,124,24.2,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:fidelity,4,242,1.7,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:fidelity,4,124,3.2,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:comparison,25,242,10.3,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:comparison,24,124,19.4,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:all_direct,78,242,32.2,Technical paper-mechanism pairs.
+technical_by_purpose:instruction,papers,197,242,81.4,
+technical_by_purpose:instruction,technical,115,197,58.4,
+technical_by_purpose:instruction,operational,106,115,92.2,
+technical_by_purpose:instruction,direct,61,106,57.5,
+technical_by_purpose:instruction,component_comparison,22,106,20.8,
+technical_by_purpose:instruction,multiple,62,115,53.9,
+technical_by_purpose:instruction,multiple:all,5,62,8.1,
+technical_by_purpose:instruction,multiple:partial,34,62,54.8,
+technical_by_purpose:instruction,multiple:none,23,62,37.1,
+technical_by_purpose:instruction,multiple:component_comparison,13,62,21.0,
+technical_by_purpose:instruction,retrieval_and_graph:paper_ids,25,115,21.7,
 technical_by_purpose:instruction,retrieval_and_graph:retrieval_test,6,25,24.0,
 technical_by_purpose:instruction,retrieval_and_graph:graph_test,10,25,40.0,
 technical_by_purpose:instruction,retrieval_and_graph:both_tested,4,25,16.0,
 technical_by_purpose:instruction,retrieval_and_graph:neither_tested,13,25,52.0,
-technical_by_purpose:instruction,document_retrieval:operational,70,111,63.1,
-technical_by_purpose:instruction,document_retrieval:this_type,24,70,34.3,
-technical_by_purpose:instruction,document_retrieval:only_other_types,17,70,24.3,
-technical_by_purpose:instruction,document_retrieval:no_type,29,70,41.4,
-technical_by_purpose:instruction,knowledge_graph:operational,26,111,23.4,
+technical_by_purpose:instruction,document_retrieval:operational,72,115,62.6,
+technical_by_purpose:instruction,document_retrieval:this_type,24,72,33.3,
+technical_by_purpose:instruction,document_retrieval:only_other_types,17,72,23.6,
+technical_by_purpose:instruction,document_retrieval:no_type,31,72,43.1,
+technical_by_purpose:instruction,knowledge_graph:operational,26,115,22.6,
 technical_by_purpose:instruction,knowledge_graph:this_type,11,26,42.3,
 technical_by_purpose:instruction,knowledge_graph:only_other_types,7,26,26.9,
 technical_by_purpose:instruction,knowledge_graph:no_type,8,26,30.8,
-technical_by_purpose:instruction,ontology_semantic_web:operational,7,111,6.3,
+technical_by_purpose:instruction,ontology_semantic_web:operational,7,115,6.1,
 technical_by_purpose:instruction,ontology_semantic_web:this_type,0,7,0.0,
 technical_by_purpose:instruction,ontology_semantic_web:only_other_types,5,7,71.4,
 technical_by_purpose:instruction,ontology_semantic_web:no_type,2,7,28.6,
-technical_by_purpose:instruction,learner_model:operational,55,111,49.5,
-technical_by_purpose:instruction,learner_model:this_type,19,55,34.5,
-technical_by_purpose:instruction,learner_model:only_other_types,18,55,32.7,
-technical_by_purpose:instruction,learner_model:no_type,18,55,32.7,
-technical_by_purpose:instruction,competency_outcome:operational,55,111,49.5,
-technical_by_purpose:instruction,competency_outcome:this_type,17,55,30.9,
-technical_by_purpose:instruction,competency_outcome:only_other_types,13,55,23.6,
-technical_by_purpose:instruction,competency_outcome:no_type,25,55,45.5,
-technical_by_purpose:instruction,pairs:none,142,213,66.7,Technical paper-mechanism pairs.
-technical_by_purpose:instruction,papers:none,75,102,73.5,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:instruction,pairs:representation,18,213,8.5,Technical paper-mechanism pairs.
-technical_by_purpose:instruction,papers:representation,17,102,16.7,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:instruction,pairs:output,23,213,10.8,Technical paper-mechanism pairs.
-technical_by_purpose:instruction,papers:output,21,102,20.6,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:instruction,pairs:fidelity,4,213,1.9,Technical paper-mechanism pairs.
-technical_by_purpose:instruction,papers:fidelity,4,102,3.9,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:instruction,pairs:comparison,26,213,12.2,Technical paper-mechanism pairs.
-technical_by_purpose:instruction,papers:comparison,21,102,20.6,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:instruction,pairs:all_direct,71,213,33.3,Technical paper-mechanism pairs.
-technical_by_purpose:assessment,papers,146,233,62.7,
-technical_by_purpose:assessment,technical,90,146,61.6,
-technical_by_purpose:assessment,operational,84,90,93.3,
-technical_by_purpose:assessment,direct,53,84,63.1,
-technical_by_purpose:assessment,component_comparison,13,84,15.5,
-technical_by_purpose:assessment,multiple,54,90,60.0,
-technical_by_purpose:assessment,multiple:all,5,54,9.3,
-technical_by_purpose:assessment,multiple:partial,31,54,57.4,
-technical_by_purpose:assessment,multiple:none,18,54,33.3,
-technical_by_purpose:assessment,multiple:component_comparison,11,54,20.4,
-technical_by_purpose:assessment,retrieval_and_graph:paper_ids,19,90,21.1,
+technical_by_purpose:instruction,learner_model:operational,58,115,50.4,
+technical_by_purpose:instruction,learner_model:this_type,19,58,32.8,
+technical_by_purpose:instruction,learner_model:only_other_types,19,58,32.8,
+technical_by_purpose:instruction,learner_model:no_type,20,58,34.5,
+technical_by_purpose:instruction,competency_outcome:operational,58,115,50.4,
+technical_by_purpose:instruction,competency_outcome:this_type,18,58,31.0,
+technical_by_purpose:instruction,competency_outcome:only_other_types,13,58,22.4,
+technical_by_purpose:instruction,competency_outcome:no_type,27,58,46.6,
+technical_by_purpose:instruction,pairs:none,149,221,67.4,Technical paper-mechanism pairs.
+technical_by_purpose:instruction,papers:none,79,106,74.5,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:instruction,pairs:representation,18,221,8.1,Technical paper-mechanism pairs.
+technical_by_purpose:instruction,papers:representation,17,106,16.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:instruction,pairs:output,23,221,10.4,Technical paper-mechanism pairs.
+technical_by_purpose:instruction,papers:output,21,106,19.8,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:instruction,pairs:fidelity,4,221,1.8,Technical paper-mechanism pairs.
+technical_by_purpose:instruction,papers:fidelity,4,106,3.8,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:instruction,pairs:comparison,27,221,12.2,Technical paper-mechanism pairs.
+technical_by_purpose:instruction,papers:comparison,22,106,20.8,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:instruction,pairs:all_direct,72,221,32.6,Technical paper-mechanism pairs.
+technical_by_purpose:assessment,papers,152,242,62.8,
+technical_by_purpose:assessment,technical,94,152,61.8,
+technical_by_purpose:assessment,operational,88,94,93.6,
+technical_by_purpose:assessment,direct,55,88,62.5,
+technical_by_purpose:assessment,component_comparison,14,88,15.9,
+technical_by_purpose:assessment,multiple,57,94,60.6,
+technical_by_purpose:assessment,multiple:all,5,57,8.8,
+technical_by_purpose:assessment,multiple:partial,33,57,57.9,
+technical_by_purpose:assessment,multiple:none,19,57,33.3,
+technical_by_purpose:assessment,multiple:component_comparison,12,57,21.1,
+technical_by_purpose:assessment,retrieval_and_graph:paper_ids,19,94,20.2,
 technical_by_purpose:assessment,retrieval_and_graph:retrieval_test,4,19,21.1,
 technical_by_purpose:assessment,retrieval_and_graph:graph_test,5,19,26.3,
 technical_by_purpose:assessment,retrieval_and_graph:both_tested,2,19,10.5,
 technical_by_purpose:assessment,retrieval_and_graph:neither_tested,12,19,63.2,
-technical_by_purpose:assessment,document_retrieval:operational,45,90,50.0,
-technical_by_purpose:assessment,document_retrieval:this_type,13,45,28.9,
-technical_by_purpose:assessment,document_retrieval:only_other_types,17,45,37.8,
-technical_by_purpose:assessment,document_retrieval:no_type,15,45,33.3,
-technical_by_purpose:assessment,knowledge_graph:operational,20,90,22.2,
+technical_by_purpose:assessment,document_retrieval:operational,47,94,50.0,
+technical_by_purpose:assessment,document_retrieval:this_type,13,47,27.7,
+technical_by_purpose:assessment,document_retrieval:only_other_types,18,47,38.3,
+technical_by_purpose:assessment,document_retrieval:no_type,16,47,34.0,
+technical_by_purpose:assessment,knowledge_graph:operational,20,94,21.3,
 technical_by_purpose:assessment,knowledge_graph:this_type,6,20,30.0,
 technical_by_purpose:assessment,knowledge_graph:only_other_types,7,20,35.0,
 technical_by_purpose:assessment,knowledge_graph:no_type,7,20,35.0,
-technical_by_purpose:assessment,ontology_semantic_web:operational,3,90,3.3,
+technical_by_purpose:assessment,ontology_semantic_web:operational,3,94,3.2,
 technical_by_purpose:assessment,ontology_semantic_web:this_type,0,3,0.0,
 technical_by_purpose:assessment,ontology_semantic_web:only_other_types,2,3,66.7,
 technical_by_purpose:assessment,ontology_semantic_web:no_type,1,3,33.3,
-technical_by_purpose:assessment,learner_model:operational,50,90,55.6,
-technical_by_purpose:assessment,learner_model:this_type,18,50,36.0,
-technical_by_purpose:assessment,learner_model:only_other_types,15,50,30.0,
-technical_by_purpose:assessment,learner_model:no_type,17,50,34.0,
-technical_by_purpose:assessment,competency_outcome:operational,64,90,71.1,
-technical_by_purpose:assessment,competency_outcome:this_type,26,64,40.6,
-technical_by_purpose:assessment,competency_outcome:only_other_types,13,64,20.3,
-technical_by_purpose:assessment,competency_outcome:no_type,25,64,39.1,
-technical_by_purpose:assessment,pairs:none,119,182,65.4,Technical paper-mechanism pairs.
-technical_by_purpose:assessment,papers:none,62,84,73.8,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:assessment,pairs:representation,15,182,8.2,Technical paper-mechanism pairs.
-technical_by_purpose:assessment,papers:representation,14,84,16.7,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:assessment,pairs:output,29,182,15.9,Technical paper-mechanism pairs.
-technical_by_purpose:assessment,papers:output,27,84,32.1,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:assessment,pairs:fidelity,2,182,1.1,Technical paper-mechanism pairs.
-technical_by_purpose:assessment,papers:fidelity,2,84,2.4,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:assessment,pairs:comparison,17,182,9.3,Technical paper-mechanism pairs.
-technical_by_purpose:assessment,papers:comparison,13,84,15.5,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:assessment,pairs:all_direct,63,182,34.6,Technical paper-mechanism pairs.
-technical_by_purpose:sequencing,papers,66,233,28.3,
-technical_by_purpose:sequencing,technical,42,66,63.6,
-technical_by_purpose:sequencing,operational,41,42,97.6,
-technical_by_purpose:sequencing,direct,26,41,63.4,
-technical_by_purpose:sequencing,component_comparison,8,41,19.5,
-technical_by_purpose:sequencing,multiple,37,42,88.1,
-technical_by_purpose:sequencing,multiple:all,3,37,8.1,
-technical_by_purpose:sequencing,multiple:partial,21,37,56.8,
-technical_by_purpose:sequencing,multiple:none,13,37,35.1,
-technical_by_purpose:sequencing,multiple:component_comparison,7,37,18.9,
-technical_by_purpose:sequencing,retrieval_and_graph:paper_ids,19,42,45.2,
+technical_by_purpose:assessment,learner_model:operational,51,94,54.3,
+technical_by_purpose:assessment,learner_model:this_type,18,51,35.3,
+technical_by_purpose:assessment,learner_model:only_other_types,16,51,31.4,
+technical_by_purpose:assessment,learner_model:no_type,17,51,33.3,
+technical_by_purpose:assessment,competency_outcome:operational,68,94,72.3,
+technical_by_purpose:assessment,competency_outcome:this_type,28,68,41.2,
+technical_by_purpose:assessment,competency_outcome:only_other_types,13,68,19.1,
+technical_by_purpose:assessment,competency_outcome:no_type,27,68,39.7,
+technical_by_purpose:assessment,pairs:none,124,189,65.6,Technical paper-mechanism pairs.
+technical_by_purpose:assessment,papers:none,66,88,75.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:assessment,pairs:representation,15,189,7.9,Technical paper-mechanism pairs.
+technical_by_purpose:assessment,papers:representation,14,88,15.9,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:assessment,pairs:output,30,189,15.9,Technical paper-mechanism pairs.
+technical_by_purpose:assessment,papers:output,28,88,31.8,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:assessment,pairs:fidelity,2,189,1.1,Technical paper-mechanism pairs.
+technical_by_purpose:assessment,papers:fidelity,2,88,2.3,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:assessment,pairs:comparison,18,189,9.5,Technical paper-mechanism pairs.
+technical_by_purpose:assessment,papers:comparison,14,88,15.9,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:assessment,pairs:all_direct,65,189,34.4,Technical paper-mechanism pairs.
+technical_by_purpose:sequencing,papers,68,242,28.1,
+technical_by_purpose:sequencing,technical,43,68,63.2,
+technical_by_purpose:sequencing,operational,42,43,97.7,
+technical_by_purpose:sequencing,direct,26,42,61.9,
+technical_by_purpose:sequencing,component_comparison,8,42,19.0,
+technical_by_purpose:sequencing,multiple,38,43,88.4,
+technical_by_purpose:sequencing,multiple:all,3,38,7.9,
+technical_by_purpose:sequencing,multiple:partial,21,38,55.3,
+technical_by_purpose:sequencing,multiple:none,14,38,36.8,
+technical_by_purpose:sequencing,multiple:component_comparison,7,38,18.4,
+technical_by_purpose:sequencing,retrieval_and_graph:paper_ids,19,43,44.2,
 technical_by_purpose:sequencing,retrieval_and_graph:retrieval_test,4,19,21.1,
 technical_by_purpose:sequencing,retrieval_and_graph:graph_test,5,19,26.3,
 technical_by_purpose:sequencing,retrieval_and_graph:both_tested,1,19,5.3,
 technical_by_purpose:sequencing,retrieval_and_graph:neither_tested,11,19,57.9,
-technical_by_purpose:sequencing,document_retrieval:operational,30,42,71.4,
-technical_by_purpose:sequencing,document_retrieval:this_type,7,30,23.3,
-technical_by_purpose:sequencing,document_retrieval:only_other_types,14,30,46.7,
-technical_by_purpose:sequencing,document_retrieval:no_type,9,30,30.0,
-technical_by_purpose:sequencing,knowledge_graph:operational,20,42,47.6,
+technical_by_purpose:sequencing,document_retrieval:operational,31,43,72.1,
+technical_by_purpose:sequencing,document_retrieval:this_type,7,31,22.6,
+technical_by_purpose:sequencing,document_retrieval:only_other_types,14,31,45.2,
+technical_by_purpose:sequencing,document_retrieval:no_type,10,31,32.3,
+technical_by_purpose:sequencing,knowledge_graph:operational,20,43,46.5,
 technical_by_purpose:sequencing,knowledge_graph:this_type,6,20,30.0,
 technical_by_purpose:sequencing,knowledge_graph:only_other_types,7,20,35.0,
 technical_by_purpose:sequencing,knowledge_graph:no_type,7,20,35.0,
-technical_by_purpose:sequencing,ontology_semantic_web:operational,5,42,11.9,
+technical_by_purpose:sequencing,ontology_semantic_web:operational,5,43,11.6,
 technical_by_purpose:sequencing,ontology_semantic_web:this_type,0,5,0.0,
 technical_by_purpose:sequencing,ontology_semantic_web:only_other_types,4,5,80.0,
 technical_by_purpose:sequencing,ontology_semantic_web:no_type,1,5,20.0,
-technical_by_purpose:sequencing,learner_model:operational,37,42,88.1,
-technical_by_purpose:sequencing,learner_model:this_type,13,37,35.1,
-technical_by_purpose:sequencing,learner_model:only_other_types,10,37,27.0,
-technical_by_purpose:sequencing,learner_model:no_type,14,37,37.8,
-technical_by_purpose:sequencing,competency_outcome:operational,26,42,61.9,
-technical_by_purpose:sequencing,competency_outcome:this_type,6,26,23.1,
-technical_by_purpose:sequencing,competency_outcome:only_other_types,8,26,30.8,
-technical_by_purpose:sequencing,competency_outcome:no_type,12,26,46.2,
-technical_by_purpose:sequencing,pairs:none,86,118,72.9,Technical paper-mechanism pairs.
-technical_by_purpose:sequencing,papers:none,36,41,87.8,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:sequencing,pairs:representation,12,118,10.2,Technical paper-mechanism pairs.
-technical_by_purpose:sequencing,papers:representation,11,41,26.8,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:sequencing,pairs:output,8,118,6.8,Technical paper-mechanism pairs.
-technical_by_purpose:sequencing,papers:output,8,41,19.5,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:sequencing,pairs:fidelity,1,118,0.8,Technical paper-mechanism pairs.
-technical_by_purpose:sequencing,papers:fidelity,1,41,2.4,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:sequencing,pairs:comparison,11,118,9.3,Technical paper-mechanism pairs.
-technical_by_purpose:sequencing,papers:comparison,8,41,19.5,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:sequencing,pairs:all_direct,32,118,27.1,Technical paper-mechanism pairs.
-technical_by_purpose:teaching,papers,75,233,32.2,
-technical_by_purpose:teaching,technical,48,75,64.0,
-technical_by_purpose:teaching,operational,45,48,93.8,
-technical_by_purpose:teaching,direct,30,45,66.7,
-technical_by_purpose:teaching,component_comparison,6,45,13.3,
-technical_by_purpose:teaching,multiple,24,48,50.0,
-technical_by_purpose:teaching,multiple:all,1,24,4.2,
-technical_by_purpose:teaching,multiple:partial,15,24,62.5,
-technical_by_purpose:teaching,multiple:none,8,24,33.3,
-technical_by_purpose:teaching,multiple:component_comparison,5,24,20.8,
-technical_by_purpose:teaching,retrieval_and_graph:paper_ids,7,48,14.6,
+technical_by_purpose:sequencing,learner_model:operational,38,43,88.4,
+technical_by_purpose:sequencing,learner_model:this_type,13,38,34.2,
+technical_by_purpose:sequencing,learner_model:only_other_types,10,38,26.3,
+technical_by_purpose:sequencing,learner_model:no_type,15,38,39.5,
+technical_by_purpose:sequencing,competency_outcome:operational,27,43,62.8,
+technical_by_purpose:sequencing,competency_outcome:this_type,6,27,22.2,
+technical_by_purpose:sequencing,competency_outcome:only_other_types,8,27,29.6,
+technical_by_purpose:sequencing,competency_outcome:no_type,13,27,48.1,
+technical_by_purpose:sequencing,pairs:none,89,121,73.6,Technical paper-mechanism pairs.
+technical_by_purpose:sequencing,papers:none,37,42,88.1,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:sequencing,pairs:representation,12,121,9.9,Technical paper-mechanism pairs.
+technical_by_purpose:sequencing,papers:representation,11,42,26.2,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:sequencing,pairs:output,8,121,6.6,Technical paper-mechanism pairs.
+technical_by_purpose:sequencing,papers:output,8,42,19.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:sequencing,pairs:fidelity,1,121,0.8,Technical paper-mechanism pairs.
+technical_by_purpose:sequencing,papers:fidelity,1,42,2.4,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:sequencing,pairs:comparison,11,121,9.1,Technical paper-mechanism pairs.
+technical_by_purpose:sequencing,papers:comparison,8,42,19.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:sequencing,pairs:all_direct,32,121,26.4,Technical paper-mechanism pairs.
+technical_by_purpose:teaching,papers,77,242,31.8,
+technical_by_purpose:teaching,technical,49,77,63.6,
+technical_by_purpose:teaching,operational,46,49,93.9,
+technical_by_purpose:teaching,direct,31,46,67.4,
+technical_by_purpose:teaching,component_comparison,6,46,13.0,
+technical_by_purpose:teaching,multiple,25,49,51.0,
+technical_by_purpose:teaching,multiple:all,1,25,4.0,
+technical_by_purpose:teaching,multiple:partial,16,25,64.0,
+technical_by_purpose:teaching,multiple:none,8,25,32.0,
+technical_by_purpose:teaching,multiple:component_comparison,5,25,20.0,
+technical_by_purpose:teaching,retrieval_and_graph:paper_ids,7,49,14.3,
 technical_by_purpose:teaching,retrieval_and_graph:retrieval_test,1,7,14.3,
 technical_by_purpose:teaching,retrieval_and_graph:graph_test,2,7,28.6,
 technical_by_purpose:teaching,retrieval_and_graph:both_tested,0,7,0.0,
 technical_by_purpose:teaching,retrieval_and_graph:neither_tested,4,7,57.1,
-technical_by_purpose:teaching,document_retrieval:operational,26,48,54.2,
-technical_by_purpose:teaching,document_retrieval:this_type,7,26,26.9,
-technical_by_purpose:teaching,document_retrieval:only_other_types,9,26,34.6,
-technical_by_purpose:teaching,document_retrieval:no_type,10,26,38.5,
-technical_by_purpose:teaching,knowledge_graph:operational,7,48,14.6,
+technical_by_purpose:teaching,document_retrieval:operational,27,49,55.1,
+technical_by_purpose:teaching,document_retrieval:this_type,7,27,25.9,
+technical_by_purpose:teaching,document_retrieval:only_other_types,10,27,37.0,
+technical_by_purpose:teaching,document_retrieval:no_type,10,27,37.0,
+technical_by_purpose:teaching,knowledge_graph:operational,7,49,14.3,
 technical_by_purpose:teaching,knowledge_graph:this_type,2,7,28.6,
 technical_by_purpose:teaching,knowledge_graph:only_other_types,2,7,28.6,
 technical_by_purpose:teaching,knowledge_graph:no_type,3,7,42.9,
-technical_by_purpose:teaching,ontology_semantic_web:operational,3,48,6.2,
+technical_by_purpose:teaching,ontology_semantic_web:operational,3,49,6.1,
 technical_by_purpose:teaching,ontology_semantic_web:this_type,0,3,0.0,
 technical_by_purpose:teaching,ontology_semantic_web:only_other_types,2,3,66.7,
 technical_by_purpose:teaching,ontology_semantic_web:no_type,1,3,33.3,
-technical_by_purpose:teaching,learner_model:operational,18,48,37.5,
+technical_by_purpose:teaching,learner_model:operational,18,49,36.7,
 technical_by_purpose:teaching,learner_model:this_type,7,18,38.9,
 technical_by_purpose:teaching,learner_model:only_other_types,5,18,27.8,
 technical_by_purpose:teaching,learner_model:no_type,6,18,33.3,
-technical_by_purpose:teaching,competency_outcome:operational,29,48,60.4,
-technical_by_purpose:teaching,competency_outcome:this_type,15,29,51.7,
-technical_by_purpose:teaching,competency_outcome:only_other_types,5,29,17.2,
-technical_by_purpose:teaching,competency_outcome:no_type,9,29,31.0,
-technical_by_purpose:teaching,pairs:none,52,83,62.7,Technical paper-mechanism pairs.
-technical_by_purpose:teaching,papers:none,30,45,66.7,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:teaching,pairs:representation,7,83,8.4,Technical paper-mechanism pairs.
-technical_by_purpose:teaching,papers:representation,7,45,15.6,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:teaching,pairs:output,17,83,20.5,Technical paper-mechanism pairs.
-technical_by_purpose:teaching,papers:output,17,45,37.8,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:teaching,pairs:fidelity,1,83,1.2,Technical paper-mechanism pairs.
-technical_by_purpose:teaching,papers:fidelity,1,45,2.2,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:teaching,pairs:comparison,6,83,7.2,Technical paper-mechanism pairs.
-technical_by_purpose:teaching,papers:comparison,6,45,13.3,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:teaching,pairs:all_direct,31,83,37.3,Technical paper-mechanism pairs.
-technical_by_purpose:reflection,papers,47,233,20.2,
-technical_by_purpose:reflection,technical,16,47,34.0,
-technical_by_purpose:reflection,operational,11,16,68.8,
-technical_by_purpose:reflection,direct,6,11,54.5,
-technical_by_purpose:reflection,component_comparison,1,11,9.1,
-technical_by_purpose:reflection,multiple,8,16,50.0,
+technical_by_purpose:teaching,competency_outcome:operational,30,49,61.2,
+technical_by_purpose:teaching,competency_outcome:this_type,16,30,53.3,
+technical_by_purpose:teaching,competency_outcome:only_other_types,5,30,16.7,
+technical_by_purpose:teaching,competency_outcome:no_type,9,30,30.0,
+technical_by_purpose:teaching,pairs:none,53,85,62.4,Technical paper-mechanism pairs.
+technical_by_purpose:teaching,papers:none,31,46,67.4,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:teaching,pairs:representation,7,85,8.2,Technical paper-mechanism pairs.
+technical_by_purpose:teaching,papers:representation,7,46,15.2,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:teaching,pairs:output,18,85,21.2,Technical paper-mechanism pairs.
+technical_by_purpose:teaching,papers:output,18,46,39.1,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:teaching,pairs:fidelity,1,85,1.2,Technical paper-mechanism pairs.
+technical_by_purpose:teaching,papers:fidelity,1,46,2.2,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:teaching,pairs:comparison,6,85,7.1,Technical paper-mechanism pairs.
+technical_by_purpose:teaching,papers:comparison,6,46,13.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:teaching,pairs:all_direct,32,85,37.6,Technical paper-mechanism pairs.
+technical_by_purpose:reflection,papers,50,242,20.7,
+technical_by_purpose:reflection,technical,17,50,34.0,
+technical_by_purpose:reflection,operational,12,17,70.6,
+technical_by_purpose:reflection,direct,6,12,50.0,
+technical_by_purpose:reflection,component_comparison,1,12,8.3,
+technical_by_purpose:reflection,multiple,8,17,47.1,
 technical_by_purpose:reflection,multiple:all,1,8,12.5,
 technical_by_purpose:reflection,multiple:partial,5,8,62.5,
 technical_by_purpose:reflection,multiple:none,2,8,25.0,
 technical_by_purpose:reflection,multiple:component_comparison,1,8,12.5,
-technical_by_purpose:reflection,retrieval_and_graph:paper_ids,1,16,6.2,
+technical_by_purpose:reflection,retrieval_and_graph:paper_ids,1,17,5.9,
 technical_by_purpose:reflection,retrieval_and_graph:retrieval_test,0,1,0.0,
 technical_by_purpose:reflection,retrieval_and_graph:graph_test,0,1,0.0,
 technical_by_purpose:reflection,retrieval_and_graph:both_tested,0,1,0.0,
 technical_by_purpose:reflection,retrieval_and_graph:neither_tested,1,1,100.0,
-technical_by_purpose:reflection,document_retrieval:operational,6,16,37.5,
+technical_by_purpose:reflection,document_retrieval:operational,6,17,35.3,
 technical_by_purpose:reflection,document_retrieval:this_type,0,6,0.0,
 technical_by_purpose:reflection,document_retrieval:only_other_types,3,6,50.0,
 technical_by_purpose:reflection,document_retrieval:no_type,3,6,50.0,
-technical_by_purpose:reflection,knowledge_graph:operational,1,16,6.2,
+technical_by_purpose:reflection,knowledge_graph:operational,1,17,5.9,
 technical_by_purpose:reflection,knowledge_graph:this_type,0,1,0.0,
 technical_by_purpose:reflection,knowledge_graph:only_other_types,1,1,100.0,
 technical_by_purpose:reflection,knowledge_graph:no_type,0,1,0.0,
-technical_by_purpose:reflection,ontology_semantic_web:operational,0,16,0.0,
+technical_by_purpose:reflection,ontology_semantic_web:operational,0,17,0.0,
 technical_by_purpose:reflection,ontology_semantic_web:this_type,0,0,,
 technical_by_purpose:reflection,ontology_semantic_web:only_other_types,0,0,,
 technical_by_purpose:reflection,ontology_semantic_web:no_type,0,0,,
-technical_by_purpose:reflection,learner_model:operational,9,16,56.2,
-technical_by_purpose:reflection,learner_model:this_type,2,9,22.2,
-technical_by_purpose:reflection,learner_model:only_other_types,4,9,44.4,
-technical_by_purpose:reflection,learner_model:no_type,3,9,33.3,
-technical_by_purpose:reflection,competency_outcome:operational,9,16,56.2,
+technical_by_purpose:reflection,learner_model:operational,10,17,58.8,
+technical_by_purpose:reflection,learner_model:this_type,2,10,20.0,
+technical_by_purpose:reflection,learner_model:only_other_types,4,10,40.0,
+technical_by_purpose:reflection,learner_model:no_type,4,10,40.0,
+technical_by_purpose:reflection,competency_outcome:operational,9,17,52.9,
 technical_by_purpose:reflection,competency_outcome:this_type,5,9,55.6,
 technical_by_purpose:reflection,competency_outcome:only_other_types,1,9,11.1,
 technical_by_purpose:reflection,competency_outcome:no_type,3,9,33.3,
-technical_by_purpose:reflection,pairs:none,18,25,72.0,Technical paper-mechanism pairs.
-technical_by_purpose:reflection,papers:none,10,11,90.9,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:reflection,pairs:representation,1,25,4.0,Technical paper-mechanism pairs.
-technical_by_purpose:reflection,papers:representation,1,11,9.1,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:reflection,pairs:output,5,25,20.0,Technical paper-mechanism pairs.
-technical_by_purpose:reflection,papers:output,4,11,36.4,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:reflection,pairs:fidelity,0,25,0.0,Technical paper-mechanism pairs.
-technical_by_purpose:reflection,papers:fidelity,0,11,0.0,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:reflection,pairs:comparison,1,25,4.0,Technical paper-mechanism pairs.
-technical_by_purpose:reflection,papers:comparison,1,11,9.1,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:reflection,pairs:all_direct,7,25,28.0,Technical paper-mechanism pairs.
-technical_by_purpose:simulation,papers,36,233,15.5,
-technical_by_purpose:simulation,technical,22,36,61.1,
-technical_by_purpose:simulation,operational,17,22,77.3,
-technical_by_purpose:simulation,direct,9,17,52.9,
-technical_by_purpose:simulation,component_comparison,5,17,29.4,
-technical_by_purpose:simulation,multiple,8,22,36.4,
-technical_by_purpose:simulation,multiple:all,1,8,12.5,
-technical_by_purpose:simulation,multiple:partial,4,8,50.0,
-technical_by_purpose:simulation,multiple:none,3,8,37.5,
-technical_by_purpose:simulation,multiple:component_comparison,3,8,37.5,
-technical_by_purpose:simulation,retrieval_and_graph:paper_ids,1,22,4.5,
+technical_by_purpose:reflection,pairs:none,19,26,73.1,Technical paper-mechanism pairs.
+technical_by_purpose:reflection,papers:none,11,12,91.7,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:reflection,pairs:representation,1,26,3.8,Technical paper-mechanism pairs.
+technical_by_purpose:reflection,papers:representation,1,12,8.3,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:reflection,pairs:output,5,26,19.2,Technical paper-mechanism pairs.
+technical_by_purpose:reflection,papers:output,4,12,33.3,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:reflection,pairs:fidelity,0,26,0.0,Technical paper-mechanism pairs.
+technical_by_purpose:reflection,papers:fidelity,0,12,0.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:reflection,pairs:comparison,1,26,3.8,Technical paper-mechanism pairs.
+technical_by_purpose:reflection,papers:comparison,1,12,8.3,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:reflection,pairs:all_direct,7,26,26.9,Technical paper-mechanism pairs.
+technical_by_purpose:simulation,papers,39,242,16.1,
+technical_by_purpose:simulation,technical,24,39,61.5,
+technical_by_purpose:simulation,operational,19,24,79.2,
+technical_by_purpose:simulation,direct,9,19,47.4,
+technical_by_purpose:simulation,component_comparison,5,19,26.3,
+technical_by_purpose:simulation,multiple,9,24,37.5,
+technical_by_purpose:simulation,multiple:all,1,9,11.1,
+technical_by_purpose:simulation,multiple:partial,4,9,44.4,
+technical_by_purpose:simulation,multiple:none,4,9,44.4,
+technical_by_purpose:simulation,multiple:component_comparison,3,9,33.3,
+technical_by_purpose:simulation,retrieval_and_graph:paper_ids,1,24,4.2,
 technical_by_purpose:simulation,retrieval_and_graph:retrieval_test,1,1,100.0,
 technical_by_purpose:simulation,retrieval_and_graph:graph_test,1,1,100.0,
 technical_by_purpose:simulation,retrieval_and_graph:both_tested,1,1,100.0,
 technical_by_purpose:simulation,retrieval_and_graph:neither_tested,0,1,0.0,
-technical_by_purpose:simulation,document_retrieval:operational,5,22,22.7,
-technical_by_purpose:simulation,document_retrieval:this_type,2,5,40.0,
-technical_by_purpose:simulation,document_retrieval:only_other_types,1,5,20.0,
-technical_by_purpose:simulation,document_retrieval:no_type,2,5,40.0,
-technical_by_purpose:simulation,knowledge_graph:operational,2,22,9.1,
+technical_by_purpose:simulation,document_retrieval:operational,6,24,25.0,
+technical_by_purpose:simulation,document_retrieval:this_type,2,6,33.3,
+technical_by_purpose:simulation,document_retrieval:only_other_types,1,6,16.7,
+technical_by_purpose:simulation,document_retrieval:no_type,3,6,50.0,
+technical_by_purpose:simulation,knowledge_graph:operational,2,24,8.3,
 technical_by_purpose:simulation,knowledge_graph:this_type,1,2,50.0,
 technical_by_purpose:simulation,knowledge_graph:only_other_types,0,2,0.0,
 technical_by_purpose:simulation,knowledge_graph:no_type,1,2,50.0,
-technical_by_purpose:simulation,ontology_semantic_web:operational,0,22,0.0,
+technical_by_purpose:simulation,ontology_semantic_web:operational,0,24,0.0,
 technical_by_purpose:simulation,ontology_semantic_web:this_type,0,0,,
 technical_by_purpose:simulation,ontology_semantic_web:only_other_types,0,0,,
 technical_by_purpose:simulation,ontology_semantic_web:no_type,0,0,,
-technical_by_purpose:simulation,learner_model:operational,12,22,54.5,
+technical_by_purpose:simulation,learner_model:operational,12,24,50.0,
 technical_by_purpose:simulation,learner_model:this_type,5,12,41.7,
 technical_by_purpose:simulation,learner_model:only_other_types,1,12,8.3,
 technical_by_purpose:simulation,learner_model:no_type,6,12,50.0,
-technical_by_purpose:simulation,competency_outcome:operational,7,22,31.8,
-technical_by_purpose:simulation,competency_outcome:this_type,2,7,28.6,
-technical_by_purpose:simulation,competency_outcome:only_other_types,2,7,28.6,
-technical_by_purpose:simulation,competency_outcome:no_type,3,7,42.9,
-technical_by_purpose:simulation,pairs:none,16,26,61.5,Technical paper-mechanism pairs.
-technical_by_purpose:simulation,papers:none,12,17,70.6,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:simulation,pairs:representation,2,26,7.7,Technical paper-mechanism pairs.
-technical_by_purpose:simulation,papers:representation,2,17,11.8,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:simulation,pairs:output,2,26,7.7,Technical paper-mechanism pairs.
-technical_by_purpose:simulation,papers:output,2,17,11.8,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:simulation,pairs:fidelity,0,26,0.0,Technical paper-mechanism pairs.
-technical_by_purpose:simulation,papers:fidelity,0,17,0.0,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:simulation,pairs:comparison,6,26,23.1,Technical paper-mechanism pairs.
-technical_by_purpose:simulation,papers:comparison,5,17,29.4,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:simulation,pairs:all_direct,10,26,38.5,Technical paper-mechanism pairs.
-technical_by_purpose:infrastructure,papers,23,233,9.9,
-technical_by_purpose:infrastructure,technical,15,23,65.2,
-technical_by_purpose:infrastructure,operational,12,15,80.0,
-technical_by_purpose:infrastructure,direct,7,12,58.3,
-technical_by_purpose:infrastructure,component_comparison,3,12,25.0,
-technical_by_purpose:infrastructure,multiple,8,15,53.3,
-technical_by_purpose:infrastructure,multiple:all,0,8,0.0,
-technical_by_purpose:infrastructure,multiple:partial,5,8,62.5,
-technical_by_purpose:infrastructure,multiple:none,3,8,37.5,
-technical_by_purpose:infrastructure,multiple:component_comparison,3,8,37.5,
-technical_by_purpose:infrastructure,retrieval_and_graph:paper_ids,2,15,13.3,
+technical_by_purpose:simulation,competency_outcome:operational,9,24,37.5,
+technical_by_purpose:simulation,competency_outcome:this_type,2,9,22.2,
+technical_by_purpose:simulation,competency_outcome:only_other_types,2,9,22.2,
+technical_by_purpose:simulation,competency_outcome:no_type,5,9,55.6,
+technical_by_purpose:simulation,pairs:none,19,29,65.5,Technical paper-mechanism pairs.
+technical_by_purpose:simulation,papers:none,14,19,73.7,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:simulation,pairs:representation,2,29,6.9,Technical paper-mechanism pairs.
+technical_by_purpose:simulation,papers:representation,2,19,10.5,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:simulation,pairs:output,2,29,6.9,Technical paper-mechanism pairs.
+technical_by_purpose:simulation,papers:output,2,19,10.5,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:simulation,pairs:fidelity,0,29,0.0,Technical paper-mechanism pairs.
+technical_by_purpose:simulation,papers:fidelity,0,19,0.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:simulation,pairs:comparison,6,29,20.7,Technical paper-mechanism pairs.
+technical_by_purpose:simulation,papers:comparison,5,19,26.3,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:simulation,pairs:all_direct,10,29,34.5,Technical paper-mechanism pairs.
+technical_by_purpose:infrastructure,papers,25,242,10.3,
+technical_by_purpose:infrastructure,technical,16,25,64.0,
+technical_by_purpose:infrastructure,operational,13,16,81.2,
+technical_by_purpose:infrastructure,direct,7,13,53.8,
+technical_by_purpose:infrastructure,component_comparison,3,13,23.1,
+technical_by_purpose:infrastructure,multiple,9,16,56.2,
+technical_by_purpose:infrastructure,multiple:all,0,9,0.0,
+technical_by_purpose:infrastructure,multiple:partial,5,9,55.6,
+technical_by_purpose:infrastructure,multiple:none,4,9,44.4,
+technical_by_purpose:infrastructure,multiple:component_comparison,3,9,33.3,
+technical_by_purpose:infrastructure,retrieval_and_graph:paper_ids,2,16,12.5,
 technical_by_purpose:infrastructure,retrieval_and_graph:retrieval_test,0,2,0.0,
 technical_by_purpose:infrastructure,retrieval_and_graph:graph_test,1,2,50.0,
 technical_by_purpose:infrastructure,retrieval_and_graph:both_tested,0,2,0.0,
 technical_by_purpose:infrastructure,retrieval_and_graph:neither_tested,1,2,50.0,
-technical_by_purpose:infrastructure,document_retrieval:operational,7,15,46.7,
-technical_by_purpose:infrastructure,document_retrieval:this_type,2,7,28.6,
-technical_by_purpose:infrastructure,document_retrieval:only_other_types,2,7,28.6,
-technical_by_purpose:infrastructure,document_retrieval:no_type,3,7,42.9,
-technical_by_purpose:infrastructure,knowledge_graph:operational,4,15,26.7,
+technical_by_purpose:infrastructure,document_retrieval:operational,8,16,50.0,
+technical_by_purpose:infrastructure,document_retrieval:this_type,2,8,25.0,
+technical_by_purpose:infrastructure,document_retrieval:only_other_types,2,8,25.0,
+technical_by_purpose:infrastructure,document_retrieval:no_type,4,8,50.0,
+technical_by_purpose:infrastructure,knowledge_graph:operational,4,16,25.0,
 technical_by_purpose:infrastructure,knowledge_graph:this_type,3,4,75.0,
 technical_by_purpose:infrastructure,knowledge_graph:only_other_types,0,4,0.0,
 technical_by_purpose:infrastructure,knowledge_graph:no_type,1,4,25.0,
-technical_by_purpose:infrastructure,ontology_semantic_web:operational,2,15,13.3,
+technical_by_purpose:infrastructure,ontology_semantic_web:operational,2,16,12.5,
 technical_by_purpose:infrastructure,ontology_semantic_web:this_type,0,2,0.0,
 technical_by_purpose:infrastructure,ontology_semantic_web:only_other_types,1,2,50.0,
 technical_by_purpose:infrastructure,ontology_semantic_web:no_type,1,2,50.0,
-technical_by_purpose:infrastructure,learner_model:operational,6,15,40.0,
+technical_by_purpose:infrastructure,learner_model:operational,6,16,37.5,
 technical_by_purpose:infrastructure,learner_model:this_type,0,6,0.0,
 technical_by_purpose:infrastructure,learner_model:only_other_types,3,6,50.0,
 technical_by_purpose:infrastructure,learner_model:no_type,3,6,50.0,
-technical_by_purpose:infrastructure,competency_outcome:operational,8,15,53.3,
-technical_by_purpose:infrastructure,competency_outcome:this_type,2,8,25.0,
-technical_by_purpose:infrastructure,competency_outcome:only_other_types,2,8,25.0,
-technical_by_purpose:infrastructure,competency_outcome:no_type,4,8,50.0,
-technical_by_purpose:infrastructure,pairs:none,20,27,74.1,Technical paper-mechanism pairs.
-technical_by_purpose:infrastructure,papers:none,10,12,83.3,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:infrastructure,pairs:representation,1,27,3.7,Technical paper-mechanism pairs.
-technical_by_purpose:infrastructure,papers:representation,1,12,8.3,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:infrastructure,pairs:output,3,27,11.1,Technical paper-mechanism pairs.
-technical_by_purpose:infrastructure,papers:output,3,12,25.0,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:infrastructure,pairs:fidelity,0,27,0.0,Technical paper-mechanism pairs.
-technical_by_purpose:infrastructure,papers:fidelity,0,12,0.0,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:infrastructure,pairs:comparison,3,27,11.1,Technical paper-mechanism pairs.
-technical_by_purpose:infrastructure,papers:comparison,3,12,25.0,Papers with at least one such pair. Test types overlap.
-technical_by_purpose:infrastructure,pairs:all_direct,7,27,25.9,Technical paper-mechanism pairs.
-technical_by_coordination:yes,papers,108,233,46.4,
-technical_by_coordination:yes,technical,76,108,70.4,
-technical_by_coordination:yes,operational,67,76,88.2,
-technical_by_coordination:yes,direct,41,67,61.2,
-technical_by_coordination:yes,component_comparison,11,67,16.4,
-technical_by_coordination:yes,multiple,36,76,47.4,
-technical_by_coordination:yes,multiple:all,4,36,11.1,
-technical_by_coordination:yes,multiple:partial,18,36,50.0,
-technical_by_coordination:yes,multiple:none,14,36,38.9,
-technical_by_coordination:yes,multiple:component_comparison,9,36,25.0,
-technical_by_coordination:yes,retrieval_and_graph:paper_ids,10,76,13.2,
+technical_by_purpose:infrastructure,competency_outcome:operational,9,16,56.2,
+technical_by_purpose:infrastructure,competency_outcome:this_type,2,9,22.2,
+technical_by_purpose:infrastructure,competency_outcome:only_other_types,2,9,22.2,
+technical_by_purpose:infrastructure,competency_outcome:no_type,5,9,55.6,
+technical_by_purpose:infrastructure,pairs:none,22,29,75.9,Technical paper-mechanism pairs.
+technical_by_purpose:infrastructure,papers:none,11,13,84.6,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:infrastructure,pairs:representation,1,29,3.4,Technical paper-mechanism pairs.
+technical_by_purpose:infrastructure,papers:representation,1,13,7.7,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:infrastructure,pairs:output,3,29,10.3,Technical paper-mechanism pairs.
+technical_by_purpose:infrastructure,papers:output,3,13,23.1,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:infrastructure,pairs:fidelity,0,29,0.0,Technical paper-mechanism pairs.
+technical_by_purpose:infrastructure,papers:fidelity,0,13,0.0,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:infrastructure,pairs:comparison,3,29,10.3,Technical paper-mechanism pairs.
+technical_by_purpose:infrastructure,papers:comparison,3,13,23.1,Papers with at least one such pair. Test types overlap.
+technical_by_purpose:infrastructure,pairs:all_direct,7,29,24.1,Technical paper-mechanism pairs.
+technical_by_coordination:yes,papers,111,242,45.9,
+technical_by_coordination:yes,technical,78,111,70.3,
+technical_by_coordination:yes,operational,69,78,88.5,
+technical_by_coordination:yes,direct,42,69,60.9,
+technical_by_coordination:yes,component_comparison,12,69,17.4,
+technical_by_coordination:yes,multiple,37,78,47.4,
+technical_by_coordination:yes,multiple:all,4,37,10.8,
+technical_by_coordination:yes,multiple:partial,19,37,51.4,
+technical_by_coordination:yes,multiple:none,14,37,37.8,
+technical_by_coordination:yes,multiple:component_comparison,10,37,27.0,
+technical_by_coordination:yes,retrieval_and_graph:paper_ids,10,78,12.8,
 technical_by_coordination:yes,retrieval_and_graph:retrieval_test,2,10,20.0,
 technical_by_coordination:yes,retrieval_and_graph:graph_test,3,10,30.0,
 technical_by_coordination:yes,retrieval_and_graph:both_tested,1,10,10.0,
 technical_by_coordination:yes,retrieval_and_graph:neither_tested,6,10,60.0,
-technical_by_coordination:yes,document_retrieval:operational,37,76,48.7,
+technical_by_coordination:yes,document_retrieval:operational,37,78,47.4,
 technical_by_coordination:yes,document_retrieval:this_type,14,37,37.8,
 technical_by_coordination:yes,document_retrieval:only_other_types,9,37,24.3,
 technical_by_coordination:yes,document_retrieval:no_type,14,37,37.8,
-technical_by_coordination:yes,knowledge_graph:operational,13,76,17.1,
+technical_by_coordination:yes,knowledge_graph:operational,13,78,16.7,
 technical_by_coordination:yes,knowledge_graph:this_type,5,13,38.5,
 technical_by_coordination:yes,knowledge_graph:only_other_types,2,13,15.4,
 technical_by_coordination:yes,knowledge_graph:no_type,6,13,46.2,
-technical_by_coordination:yes,ontology_semantic_web:operational,2,76,2.6,
+technical_by_coordination:yes,ontology_semantic_web:operational,2,78,2.6,
 technical_by_coordination:yes,ontology_semantic_web:this_type,0,2,0.0,
 technical_by_coordination:yes,ontology_semantic_web:only_other_types,1,2,50.0,
 technical_by_coordination:yes,ontology_semantic_web:no_type,1,2,50.0,
-technical_by_coordination:yes,learner_model:operational,36,76,47.4,
-technical_by_coordination:yes,learner_model:this_type,11,36,30.6,
-technical_by_coordination:yes,learner_model:only_other_types,10,36,27.8,
-technical_by_coordination:yes,learner_model:no_type,15,36,41.7,
-technical_by_coordination:yes,competency_outcome:operational,41,76,53.9,
-technical_by_coordination:yes,competency_outcome:this_type,17,41,41.5,
-technical_by_coordination:yes,competency_outcome:only_other_types,9,41,22.0,
-technical_by_coordination:yes,competency_outcome:no_type,15,41,36.6,
-technical_by_coordination:yes,pairs:none,82,129,63.6,Technical paper-mechanism pairs.
-technical_by_coordination:yes,papers:none,44,67,65.7,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:yes,pairs:representation,11,129,8.5,Technical paper-mechanism pairs.
-technical_by_coordination:yes,papers:representation,10,67,14.9,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:yes,pairs:output,21,129,16.3,Technical paper-mechanism pairs.
-technical_by_coordination:yes,papers:output,19,67,28.4,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:yes,pairs:fidelity,3,129,2.3,Technical paper-mechanism pairs.
-technical_by_coordination:yes,papers:fidelity,3,67,4.5,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:yes,pairs:comparison,12,129,9.3,Technical paper-mechanism pairs.
-technical_by_coordination:yes,papers:comparison,11,67,16.4,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:yes,pairs:all_direct,47,129,36.4,Technical paper-mechanism pairs.
-technical_by_coordination:no,papers,9,233,3.9,
+technical_by_coordination:yes,learner_model:operational,37,78,47.4,
+technical_by_coordination:yes,learner_model:this_type,11,37,29.7,
+technical_by_coordination:yes,learner_model:only_other_types,11,37,29.7,
+technical_by_coordination:yes,learner_model:no_type,15,37,40.5,
+technical_by_coordination:yes,competency_outcome:operational,43,78,55.1,
+technical_by_coordination:yes,competency_outcome:this_type,18,43,41.9,
+technical_by_coordination:yes,competency_outcome:only_other_types,9,43,20.9,
+technical_by_coordination:yes,competency_outcome:no_type,16,43,37.2,
+technical_by_coordination:yes,pairs:none,84,132,63.6,Technical paper-mechanism pairs.
+technical_by_coordination:yes,papers:none,46,69,66.7,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:yes,pairs:representation,11,132,8.3,Technical paper-mechanism pairs.
+technical_by_coordination:yes,papers:representation,10,69,14.5,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:yes,pairs:output,21,132,15.9,Technical paper-mechanism pairs.
+technical_by_coordination:yes,papers:output,19,69,27.5,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:yes,pairs:fidelity,3,132,2.3,Technical paper-mechanism pairs.
+technical_by_coordination:yes,papers:fidelity,3,69,4.3,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:yes,pairs:comparison,13,132,9.8,Technical paper-mechanism pairs.
+technical_by_coordination:yes,papers:comparison,12,69,17.4,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:yes,pairs:all_direct,48,132,36.4,Technical paper-mechanism pairs.
+technical_by_coordination:no,papers,9,242,3.7,
 technical_by_coordination:no,technical,4,9,44.4,
 technical_by_coordination:no,operational,4,4,100.0,
 technical_by_coordination:no,direct,0,4,0.0,
@@ -1106,53 +1199,53 @@ technical_by_coordination:no,papers:fidelity,0,4,0.0,Papers with at least one su
 technical_by_coordination:no,pairs:comparison,0,4,0.0,Technical paper-mechanism pairs.
 technical_by_coordination:no,papers:comparison,0,4,0.0,Papers with at least one such pair. Test types overlap.
 technical_by_coordination:no,pairs:all_direct,0,4,0.0,Technical paper-mechanism pairs.
-technical_by_coordination:not_documented,papers,101,233,43.3,
-technical_by_coordination:not_documented,technical,59,101,58.4,
-technical_by_coordination:not_documented,operational,53,59,89.8,
-technical_by_coordination:not_documented,direct,37,53,69.8,
-technical_by_coordination:not_documented,component_comparison,16,53,30.2,
-technical_by_coordination:not_documented,multiple,31,59,52.5,
-technical_by_coordination:not_documented,multiple:all,1,31,3.2,
-technical_by_coordination:not_documented,multiple:partial,23,31,74.2,
-technical_by_coordination:not_documented,multiple:none,7,31,22.6,
-technical_by_coordination:not_documented,multiple:component_comparison,8,31,25.8,
-technical_by_coordination:not_documented,retrieval_and_graph:paper_ids,15,59,25.4,
+technical_by_coordination:not_documented,papers,107,242,44.2,
+technical_by_coordination:not_documented,technical,63,107,58.9,
+technical_by_coordination:not_documented,operational,57,63,90.5,
+technical_by_coordination:not_documented,direct,38,57,66.7,
+technical_by_coordination:not_documented,component_comparison,16,57,28.1,
+technical_by_coordination:not_documented,multiple,34,63,54.0,
+technical_by_coordination:not_documented,multiple:all,1,34,2.9,
+technical_by_coordination:not_documented,multiple:partial,24,34,70.6,
+technical_by_coordination:not_documented,multiple:none,9,34,26.5,
+technical_by_coordination:not_documented,multiple:component_comparison,8,34,23.5,
+technical_by_coordination:not_documented,retrieval_and_graph:paper_ids,15,63,23.8,
 technical_by_coordination:not_documented,retrieval_and_graph:retrieval_test,4,15,26.7,
 technical_by_coordination:not_documented,retrieval_and_graph:graph_test,6,15,40.0,
 technical_by_coordination:not_documented,retrieval_and_graph:both_tested,2,15,13.3,
 technical_by_coordination:not_documented,retrieval_and_graph:neither_tested,7,15,46.7,
-technical_by_coordination:not_documented,document_retrieval:operational,35,59,59.3,
-technical_by_coordination:not_documented,document_retrieval:this_type,12,35,34.3,
-technical_by_coordination:not_documented,document_retrieval:only_other_types,11,35,31.4,
-technical_by_coordination:not_documented,document_retrieval:no_type,12,35,34.3,
-technical_by_coordination:not_documented,knowledge_graph:operational,16,59,27.1,
+technical_by_coordination:not_documented,document_retrieval:operational,38,63,60.3,
+technical_by_coordination:not_documented,document_retrieval:this_type,12,38,31.6,
+technical_by_coordination:not_documented,document_retrieval:only_other_types,12,38,31.6,
+technical_by_coordination:not_documented,document_retrieval:no_type,14,38,36.8,
+technical_by_coordination:not_documented,knowledge_graph:operational,16,63,25.4,
 technical_by_coordination:not_documented,knowledge_graph:this_type,7,16,43.8,
 technical_by_coordination:not_documented,knowledge_graph:only_other_types,5,16,31.2,
 technical_by_coordination:not_documented,knowledge_graph:no_type,4,16,25.0,
-technical_by_coordination:not_documented,ontology_semantic_web:operational,5,59,8.5,
+technical_by_coordination:not_documented,ontology_semantic_web:operational,5,63,7.9,
 technical_by_coordination:not_documented,ontology_semantic_web:this_type,0,5,0.0,
 technical_by_coordination:not_documented,ontology_semantic_web:only_other_types,5,5,100.0,
 technical_by_coordination:not_documented,ontology_semantic_web:no_type,0,5,0.0,
-technical_by_coordination:not_documented,learner_model:operational,27,59,45.8,
-technical_by_coordination:not_documented,learner_model:this_type,13,27,48.1,
-technical_by_coordination:not_documented,learner_model:only_other_types,8,27,29.6,
-technical_by_coordination:not_documented,learner_model:no_type,6,27,22.2,
-technical_by_coordination:not_documented,competency_outcome:operational,24,59,40.7,
-technical_by_coordination:not_documented,competency_outcome:this_type,8,24,33.3,
-technical_by_coordination:not_documented,competency_outcome:only_other_types,8,24,33.3,
-technical_by_coordination:not_documented,competency_outcome:no_type,8,24,33.3,
-technical_by_coordination:not_documented,pairs:none,67,107,62.6,Technical paper-mechanism pairs.
-technical_by_coordination:not_documented,papers:none,39,53,73.6,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:not_documented,pairs:representation,11,107,10.3,Technical paper-mechanism pairs.
-technical_by_coordination:not_documented,papers:representation,11,53,20.8,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:not_documented,pairs:output,11,107,10.3,Technical paper-mechanism pairs.
-technical_by_coordination:not_documented,papers:output,11,53,20.8,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:not_documented,pairs:fidelity,1,107,0.9,Technical paper-mechanism pairs.
-technical_by_coordination:not_documented,papers:fidelity,1,53,1.9,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:not_documented,pairs:comparison,17,107,15.9,Technical paper-mechanism pairs.
-technical_by_coordination:not_documented,papers:comparison,16,53,30.2,Papers with at least one such pair. Test types overlap.
-technical_by_coordination:not_documented,pairs:all_direct,40,107,37.4,Technical paper-mechanism pairs.
-technical_by_coordination:unclear,papers,15,233,6.4,
+technical_by_coordination:not_documented,learner_model:operational,29,63,46.0,
+technical_by_coordination:not_documented,learner_model:this_type,13,29,44.8,
+technical_by_coordination:not_documented,learner_model:only_other_types,8,29,27.6,
+technical_by_coordination:not_documented,learner_model:no_type,8,29,27.6,
+technical_by_coordination:not_documented,competency_outcome:operational,27,63,42.9,
+technical_by_coordination:not_documented,competency_outcome:this_type,9,27,33.3,
+technical_by_coordination:not_documented,competency_outcome:only_other_types,8,27,29.6,
+technical_by_coordination:not_documented,competency_outcome:no_type,10,27,37.0,
+technical_by_coordination:not_documented,pairs:none,74,115,64.3,Technical paper-mechanism pairs.
+technical_by_coordination:not_documented,papers:none,43,57,75.4,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:not_documented,pairs:representation,11,115,9.6,Technical paper-mechanism pairs.
+technical_by_coordination:not_documented,papers:representation,11,57,19.3,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:not_documented,pairs:output,12,115,10.4,Technical paper-mechanism pairs.
+technical_by_coordination:not_documented,papers:output,12,57,21.1,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:not_documented,pairs:fidelity,1,115,0.9,Technical paper-mechanism pairs.
+technical_by_coordination:not_documented,papers:fidelity,1,57,1.8,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:not_documented,pairs:comparison,17,115,14.8,Technical paper-mechanism pairs.
+technical_by_coordination:not_documented,papers:comparison,16,57,28.1,Papers with at least one such pair. Test types overlap.
+technical_by_coordination:not_documented,pairs:all_direct,41,115,35.7,Technical paper-mechanism pairs.
+technical_by_coordination:unclear,papers,15,242,6.2,
 technical_by_coordination:unclear,technical,11,15,73.3,
 technical_by_coordination:unclear,operational,10,11,90.9,
 technical_by_coordination:unclear,direct,4,10,40.0,
@@ -1198,106 +1291,106 @@ technical_by_coordination:unclear,papers:fidelity,0,10,0.0,Papers with at least 
 technical_by_coordination:unclear,pairs:comparison,4,24,16.7,Technical paper-mechanism pairs.
 technical_by_coordination:unclear,papers:comparison,1,10,10.0,Papers with at least one such pair. Test types overlap.
 technical_by_coordination:unclear,pairs:all_direct,7,24,29.2,Technical paper-mechanism pairs.
-technical_by_number:two,papers,34,233,14.6,
-technical_by_number:two,technical,34,34,100.0,
-technical_by_number:two,operational,34,34,100.0,
-technical_by_number:two,direct,23,34,67.6,
-technical_by_number:two,component_comparison,7,34,20.6,
-technical_by_number:two,multiple,34,34,100.0,
-technical_by_number:two,multiple:all,5,34,14.7,
-technical_by_number:two,multiple:partial,18,34,52.9,
-technical_by_number:two,multiple:none,11,34,32.4,
-technical_by_number:two,multiple:component_comparison,7,34,20.6,
-technical_by_number:two,retrieval_and_graph:paper_ids,2,34,5.9,
+technical_by_number:two,papers,37,242,15.3,
+technical_by_number:two,technical,37,37,100.0,
+technical_by_number:two,operational,37,37,100.0,
+technical_by_number:two,direct,25,37,67.6,
+technical_by_number:two,component_comparison,8,37,21.6,
+technical_by_number:two,multiple,37,37,100.0,
+technical_by_number:two,multiple:all,5,37,13.5,
+technical_by_number:two,multiple:partial,20,37,54.1,
+technical_by_number:two,multiple:none,12,37,32.4,
+technical_by_number:two,multiple:component_comparison,8,37,21.6,
+technical_by_number:two,retrieval_and_graph:paper_ids,2,37,5.4,
 technical_by_number:two,retrieval_and_graph:retrieval_test,1,2,50.0,
 technical_by_number:two,retrieval_and_graph:graph_test,2,2,100.0,
 technical_by_number:two,retrieval_and_graph:both_tested,1,2,50.0,
 technical_by_number:two,retrieval_and_graph:neither_tested,0,2,0.0,
-technical_by_number:two,document_retrieval:operational,15,34,44.1,
-technical_by_number:two,document_retrieval:this_type,6,15,40.0,
-technical_by_number:two,document_retrieval:only_other_types,6,15,40.0,
-technical_by_number:two,document_retrieval:no_type,3,15,20.0,
-technical_by_number:two,knowledge_graph:operational,4,34,11.8,
+technical_by_number:two,document_retrieval:operational,17,37,45.9,
+technical_by_number:two,document_retrieval:this_type,6,17,35.3,
+technical_by_number:two,document_retrieval:only_other_types,7,17,41.2,
+technical_by_number:two,document_retrieval:no_type,4,17,23.5,
+technical_by_number:two,knowledge_graph:operational,4,37,10.8,
 technical_by_number:two,knowledge_graph:this_type,3,4,75.0,
 technical_by_number:two,knowledge_graph:only_other_types,0,4,0.0,
 technical_by_number:two,knowledge_graph:no_type,1,4,25.0,
-technical_by_number:two,ontology_semantic_web:operational,1,34,2.9,
+technical_by_number:two,ontology_semantic_web:operational,1,37,2.7,
 technical_by_number:two,ontology_semantic_web:this_type,0,1,0.0,
 technical_by_number:two,ontology_semantic_web:only_other_types,0,1,0.0,
 technical_by_number:two,ontology_semantic_web:no_type,1,1,100.0,
-technical_by_number:two,learner_model:operational,24,34,70.6,
-technical_by_number:two,learner_model:this_type,9,24,37.5,
-technical_by_number:two,learner_model:only_other_types,7,24,29.2,
-technical_by_number:two,learner_model:no_type,8,24,33.3,
-technical_by_number:two,competency_outcome:operational,24,34,70.6,
-technical_by_number:two,competency_outcome:this_type,10,24,41.7,
-technical_by_number:two,competency_outcome:only_other_types,5,24,20.8,
-technical_by_number:two,competency_outcome:no_type,9,24,37.5,
-technical_by_number:two,pairs:none,40,68,58.8,Technical paper-mechanism pairs.
-technical_by_number:two,papers:none,29,34,85.3,Papers with at least one such pair. Test types overlap.
-technical_by_number:two,pairs:representation,6,68,8.8,Technical paper-mechanism pairs.
-technical_by_number:two,papers:representation,5,34,14.7,Papers with at least one such pair. Test types overlap.
-technical_by_number:two,pairs:output,14,68,20.6,Technical paper-mechanism pairs.
-technical_by_number:two,papers:output,13,34,38.2,Papers with at least one such pair. Test types overlap.
-technical_by_number:two,pairs:fidelity,0,68,0.0,Technical paper-mechanism pairs.
-technical_by_number:two,papers:fidelity,0,34,0.0,Papers with at least one such pair. Test types overlap.
-technical_by_number:two,pairs:comparison,8,68,11.8,Technical paper-mechanism pairs.
-technical_by_number:two,papers:comparison,7,34,20.6,Papers with at least one such pair. Test types overlap.
-technical_by_number:two,pairs:all_direct,28,68,41.2,Technical paper-mechanism pairs.
-technical_by_number:three_or_more,papers,40,233,17.2,
-technical_by_number:three_or_more,technical,40,40,100.0,
-technical_by_number:three_or_more,operational,40,40,100.0,
-technical_by_number:three_or_more,direct,26,40,65.0,
-technical_by_number:three_or_more,component_comparison,11,40,27.5,
-technical_by_number:three_or_more,multiple,40,40,100.0,
-technical_by_number:three_or_more,multiple:all,1,40,2.5,
-technical_by_number:three_or_more,multiple:partial,25,40,62.5,
-technical_by_number:three_or_more,multiple:none,14,40,35.0,
-technical_by_number:three_or_more,multiple:component_comparison,11,40,27.5,
-technical_by_number:three_or_more,retrieval_and_graph:paper_ids,26,40,65.0,
+technical_by_number:two,learner_model:operational,25,37,67.6,
+technical_by_number:two,learner_model:this_type,9,25,36.0,
+technical_by_number:two,learner_model:only_other_types,8,25,32.0,
+technical_by_number:two,learner_model:no_type,8,25,32.0,
+technical_by_number:two,competency_outcome:operational,27,37,73.0,
+technical_by_number:two,competency_outcome:this_type,12,27,44.4,
+technical_by_number:two,competency_outcome:only_other_types,5,27,18.5,
+technical_by_number:two,competency_outcome:no_type,10,27,37.0,
+technical_by_number:two,pairs:none,44,74,59.5,Technical paper-mechanism pairs.
+technical_by_number:two,papers:none,32,37,86.5,Papers with at least one such pair. Test types overlap.
+technical_by_number:two,pairs:representation,6,74,8.1,Technical paper-mechanism pairs.
+technical_by_number:two,papers:representation,5,37,13.5,Papers with at least one such pair. Test types overlap.
+technical_by_number:two,pairs:output,15,74,20.3,Technical paper-mechanism pairs.
+technical_by_number:two,papers:output,14,37,37.8,Papers with at least one such pair. Test types overlap.
+technical_by_number:two,pairs:fidelity,0,74,0.0,Technical paper-mechanism pairs.
+technical_by_number:two,papers:fidelity,0,37,0.0,Papers with at least one such pair. Test types overlap.
+technical_by_number:two,pairs:comparison,9,74,12.2,Technical paper-mechanism pairs.
+technical_by_number:two,papers:comparison,8,37,21.6,Papers with at least one such pair. Test types overlap.
+technical_by_number:two,pairs:all_direct,30,74,40.5,Technical paper-mechanism pairs.
+technical_by_number:three_or_more,papers,41,242,16.9,
+technical_by_number:three_or_more,technical,41,41,100.0,
+technical_by_number:three_or_more,operational,41,41,100.0,
+technical_by_number:three_or_more,direct,26,41,63.4,
+technical_by_number:three_or_more,component_comparison,11,41,26.8,
+technical_by_number:three_or_more,multiple,41,41,100.0,
+technical_by_number:three_or_more,multiple:all,1,41,2.4,
+technical_by_number:three_or_more,multiple:partial,25,41,61.0,
+technical_by_number:three_or_more,multiple:none,15,41,36.6,
+technical_by_number:three_or_more,multiple:component_comparison,11,41,26.8,
+technical_by_number:three_or_more,retrieval_and_graph:paper_ids,26,41,63.4,
 technical_by_number:three_or_more,retrieval_and_graph:retrieval_test,6,26,23.1,
 technical_by_number:three_or_more,retrieval_and_graph:graph_test,8,26,30.8,
 technical_by_number:three_or_more,retrieval_and_graph:both_tested,3,26,11.5,
 technical_by_number:three_or_more,retrieval_and_graph:neither_tested,15,26,57.7,
-technical_by_number:three_or_more,document_retrieval:operational,39,40,97.5,
-technical_by_number:three_or_more,document_retrieval:this_type,10,39,25.6,
-technical_by_number:three_or_more,document_retrieval:only_other_types,15,39,38.5,
-technical_by_number:three_or_more,document_retrieval:no_type,14,39,35.9,
-technical_by_number:three_or_more,knowledge_graph:operational,27,40,67.5,
+technical_by_number:three_or_more,document_retrieval:operational,40,41,97.6,
+technical_by_number:three_or_more,document_retrieval:this_type,10,40,25.0,
+technical_by_number:three_or_more,document_retrieval:only_other_types,15,40,37.5,
+technical_by_number:three_or_more,document_retrieval:no_type,15,40,37.5,
+technical_by_number:three_or_more,knowledge_graph:operational,27,41,65.9,
 technical_by_number:three_or_more,knowledge_graph:this_type,9,27,33.3,
 technical_by_number:three_or_more,knowledge_graph:only_other_types,8,27,29.6,
 technical_by_number:three_or_more,knowledge_graph:no_type,10,27,37.0,
-technical_by_number:three_or_more,ontology_semantic_web:operational,7,40,17.5,
+technical_by_number:three_or_more,ontology_semantic_web:operational,7,41,17.1,
 technical_by_number:three_or_more,ontology_semantic_web:this_type,0,7,0.0,
 technical_by_number:three_or_more,ontology_semantic_web:only_other_types,6,7,85.7,
 technical_by_number:three_or_more,ontology_semantic_web:no_type,1,7,14.3,
-technical_by_number:three_or_more,learner_model:operational,32,40,80.0,
-technical_by_number:three_or_more,learner_model:this_type,8,32,25.0,
-technical_by_number:three_or_more,learner_model:only_other_types,13,32,40.6,
-technical_by_number:three_or_more,learner_model:no_type,11,32,34.4,
-technical_by_number:three_or_more,competency_outcome:operational,31,40,77.5,
-technical_by_number:three_or_more,competency_outcome:this_type,6,31,19.4,
-technical_by_number:three_or_more,competency_outcome:only_other_types,12,31,38.7,
-technical_by_number:three_or_more,competency_outcome:no_type,13,31,41.9,
-technical_by_number:three_or_more,pairs:none,103,136,75.7,Technical paper-mechanism pairs.
-technical_by_number:three_or_more,papers:none,39,40,97.5,Papers with at least one such pair. Test types overlap.
-technical_by_number:three_or_more,pairs:representation,9,136,6.6,Technical paper-mechanism pairs.
-technical_by_number:three_or_more,papers:representation,9,40,22.5,Papers with at least one such pair. Test types overlap.
-technical_by_number:three_or_more,pairs:output,7,136,5.1,Technical paper-mechanism pairs.
-technical_by_number:three_or_more,papers:output,6,40,15.0,Papers with at least one such pair. Test types overlap.
-technical_by_number:three_or_more,pairs:fidelity,2,136,1.5,Technical paper-mechanism pairs.
-technical_by_number:three_or_more,papers:fidelity,2,40,5.0,Papers with at least one such pair. Test types overlap.
-technical_by_number:three_or_more,pairs:comparison,15,136,11.0,Technical paper-mechanism pairs.
-technical_by_number:three_or_more,papers:comparison,11,40,27.5,Papers with at least one such pair. Test types overlap.
-technical_by_number:three_or_more,pairs:all_direct,33,136,24.3,Technical paper-mechanism pairs.
-technical,all_categories_in_comparisons,2,74,2.7,
-assessment_overlap,any_test,15,57,26.3,
-assessment_overlap,any_use,45,57,78.9,
-assessment_overlap,technical,26,57,45.6,
-overall,operational,185,233,79.4,
-overall,direct,82,233,35.2,
-overall,retrieval_and_graph:paper_ids,33,233,14.2,
-overall,retrieval_and_graph:retrieval_test,7,33,21.2,
-overall,retrieval_and_graph:graph_test,10,33,30.3,
-overall,retrieval_and_graph:both_tested,4,33,12.1,
-overall,retrieval_and_graph:neither_tested,20,33,60.6,
+technical_by_number:three_or_more,learner_model:operational,33,41,80.5,
+technical_by_number:three_or_more,learner_model:this_type,8,33,24.2,
+technical_by_number:three_or_more,learner_model:only_other_types,13,33,39.4,
+technical_by_number:three_or_more,learner_model:no_type,12,33,36.4,
+technical_by_number:three_or_more,competency_outcome:operational,32,41,78.0,
+technical_by_number:three_or_more,competency_outcome:this_type,6,32,18.8,
+technical_by_number:three_or_more,competency_outcome:only_other_types,12,32,37.5,
+technical_by_number:three_or_more,competency_outcome:no_type,14,32,43.8,
+technical_by_number:three_or_more,pairs:none,106,139,76.3,Technical paper-mechanism pairs.
+technical_by_number:three_or_more,papers:none,40,41,97.6,Papers with at least one such pair. Test types overlap.
+technical_by_number:three_or_more,pairs:representation,9,139,6.5,Technical paper-mechanism pairs.
+technical_by_number:three_or_more,papers:representation,9,41,22.0,Papers with at least one such pair. Test types overlap.
+technical_by_number:three_or_more,pairs:output,7,139,5.0,Technical paper-mechanism pairs.
+technical_by_number:three_or_more,papers:output,6,41,14.6,Papers with at least one such pair. Test types overlap.
+technical_by_number:three_or_more,pairs:fidelity,2,139,1.4,Technical paper-mechanism pairs.
+technical_by_number:three_or_more,papers:fidelity,2,41,4.9,Papers with at least one such pair. Test types overlap.
+technical_by_number:three_or_more,pairs:comparison,15,139,10.8,Technical paper-mechanism pairs.
+technical_by_number:three_or_more,papers:comparison,11,41,26.8,Papers with at least one such pair. Test types overlap.
+technical_by_number:three_or_more,pairs:all_direct,33,139,23.7,Technical paper-mechanism pairs.
+technical,all_categories_in_comparisons,2,78,2.6,
+assessment_overlap,any_test,16,61,26.2,
+assessment_overlap,any_use,48,61,78.7,
+assessment_overlap,technical,28,61,45.9,
+overall,operational,193,242,79.8,
+overall,direct,84,242,34.7,
+overall,retrieval_and_graph:paper_ids,34,242,14.0,
+overall,retrieval_and_graph:retrieval_test,7,34,20.6,
+overall,retrieval_and_graph:graph_test,10,34,29.4,
+overall,retrieval_and_graph:both_tested,4,34,11.8,
+overall,retrieval_and_graph:neither_tested,21,34,61.8,
