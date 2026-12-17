@@ -1,0 +1,12 @@
+﻿group,records,full_text,abstract,metadata,include,exclude,duplicate,unresolved
+first_six,6,6,0,0,6,0,0,0
+same_sentence,65,32,29,4,22,31,4,8
+across_sentences,10,3,7,0,3,6,0,1
+context_only,10,3,7,0,3,7,0,0
+missing_education_plus_cue,10,2,1,7,2,7,0,1
+missing_mechanism_or_system_only,10,1,0,9,0,10,0,0
+missing_other,10,0,1,9,0,10,0,0
+other,10,0,10,0,0,10,0,0
+review_terms,10,0,10,0,0,10,0,0
+sample,70,9,36,25,8,60,0,2
+total,141,47,65,29,36,91,4,10

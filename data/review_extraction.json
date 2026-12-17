@@ -30,7 +30,6 @@
       "No component ablation isolating reflection from retrieval"
     ],
     "grounding_pages": "2-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -39,7 +38,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S002",
@@ -73,7 +74,6 @@
       "Agent and OBE teaching reforms introduced together"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -90,7 +90,9 @@
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4-5"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S003",
@@ -126,7 +128,6 @@
       "Transfer appears as report rubric interpretation, not separately reported test"
     ],
     "grounding_pages": "5-10",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": null,
@@ -143,7 +144,9 @@
       "synthesis_outcome": "8-10",
       "appraisal_principal_finding": "9-10"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S004",
@@ -177,7 +180,6 @@
       "No comparator or validated learning measure"
     ],
     "grounding_pages": "3-5",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -194,7 +196,9 @@
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4-5"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S005",
@@ -227,7 +231,6 @@
       "Uneven domain distribution"
     ],
     "grounding_pages": "2-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 3,
@@ -236,7 +239,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S006",
@@ -269,7 +274,6 @@
       "No student outcomes"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -278,7 +282,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S007",
@@ -311,7 +317,6 @@
       "Realism measures are proxies"
     ],
     "grounding_pages": "3-10",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -320,7 +325,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S008",
@@ -353,7 +360,6 @@
       "Small expert validation set"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
@@ -362,7 +368,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S009",
@@ -395,7 +403,6 @@
       "Single course"
     ],
     "grounding_pages": "11-17",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -404,7 +411,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S010",
@@ -438,7 +447,6 @@
       "No objective learning or consultation-duration outcome"
     ],
     "grounding_pages": "6-11, 14-15, 19",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -447,7 +455,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S011",
@@ -480,7 +490,6 @@
       "One domain and limited seed counts"
     ],
     "grounding_pages": "7-14, 19-31",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 5,
@@ -489,7 +498,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S012",
@@ -522,7 +533,6 @@
       "KG example from one student"
     ],
     "grounding_pages": "2-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 3,
@@ -531,7 +541,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S013",
@@ -568,7 +580,6 @@
       "Incomplete clustering/statistical reporting"
     ],
     "grounding_pages": "3-10",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
@@ -585,7 +596,9 @@
       "synthesis_outcome": "8-9",
       "appraisal_principal_finding": "8-9"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S014",
@@ -618,7 +631,6 @@
       "Feedback validity not independently tested"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -631,10 +643,12 @@
       "mechanism": "competency_outcome",
       "current_level": 5,
       "source_pdf_pages": "2-4",
-      "author_verification_status": "pending_for_changed_grounding_code",
+      "author_verification_status": "assisted_source_check_confirmed_level",
       "basis": "Operational rubric-based scoring is directly tested against human reference judgments. This targets score agreement, not a causal learning effect or feedback efficacy."
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S015",
@@ -667,7 +681,6 @@
       "Sensor errors affect diagnostic feedback"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 4,
@@ -676,7 +689,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S016",
@@ -709,7 +724,6 @@
       "Stored history does not validate learner-state inference"
     ],
     "grounding_pages": "7-10",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 4,
@@ -718,7 +732,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": "ITAS; related system reports S028, S105, S121"
+    "related_reports": "ITAS; related system reports S028, S105, S121",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S017",
@@ -751,7 +767,6 @@
       "Competency-level classification ongoing"
     ],
     "grounding_pages": "1-5, 8",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -760,7 +775,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S018",
@@ -787,7 +804,7 @@
     "implemented_mechanism": "Patient, Clinical, System and Evaluator LLM roles; humans replace Clinical AI in benchmark",
     "grounding_actually_used": "Case vignette and images; System AI provides objective case data on request",
     "evidence_observed": "AI format benchmark plus small resident comparison; random case/order selection is not a human learning trial",
-    "warranted_conclusion": "Supports conversational benchmarking and simulator feasibility; educational effectiveness untested.",
+    "warranted_conclusion": "Residents provide a human benchmark for the diagnostic simulator. The study did not evaluate a teaching intervention for the residents.",
     "claim_evidence_pages": "6, 8-10, 12, 15, 18-19",
     "validity_limits": [
       "Ten residents at one institution and eight human-tested cases",
@@ -795,7 +812,6 @@
       "Restricted first-order diagnosis, not training transfer"
     ],
     "grounding_pages": "6, 8-10, 12, 15, 18-19",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -804,7 +820,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S019",
@@ -837,7 +855,6 @@
       "Foundational single-problem domain"
     ],
     "grounding_pages": "3-9, 13-14",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -846,7 +863,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S020",
@@ -879,7 +898,6 @@
       "No RAG/tool ablation"
     ],
     "grounding_pages": "4-12",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -888,7 +906,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S021",
@@ -921,7 +941,6 @@
       "Graph not integrated into agent reasoning"
     ],
     "grounding_pages": "2-4",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 3,
@@ -930,7 +949,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S022",
@@ -963,7 +984,6 @@
       "Integrated package does not isolate agents or independent learning"
     ],
     "grounding_pages": "8-17",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -980,7 +1000,9 @@
       "synthesis_outcome": "8-17",
       "appraisal_principal_finding": "15-17"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S023",
@@ -1013,7 +1035,6 @@
       "No educational learning or deployment outcomes"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1022,7 +1043,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S024",
@@ -1056,7 +1079,6 @@
       "No learning-gain comparator"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1069,10 +1091,12 @@
       "mechanism": "competency_outcome",
       "current_level": 5,
       "source_pdf_pages": "3-5",
-      "author_verification_status": "pending_for_changed_grounding_code",
+      "author_verification_status": "assisted_source_check_confirmed_level",
       "basis": "Tests target the implemented rubric-based scoring and fidelity mechanism. This establishes score agreement under those tasks, not a causal learning effect of the rubric or adaptation."
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S025",
@@ -1105,7 +1129,6 @@
       "Repeated runs are not independent educational cases"
     ],
     "grounding_pages": "7-16, 21-23",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1114,7 +1137,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S026",
@@ -1150,7 +1175,6 @@
       "No component ablation"
     ],
     "grounding_pages": "3-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -1167,7 +1191,9 @@
       "synthesis_outcome": "6",
       "appraisal_principal_finding": "6"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S027",
@@ -1200,7 +1226,6 @@
       "Logged memory does not retrieve historical patterns"
     ],
     "grounding_pages": "4, 6-10",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 3,
@@ -1209,7 +1234,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S028",
@@ -1244,7 +1271,6 @@
       "No controlled predecessor comparison"
     ],
     "grounding_pages": "2-9",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1253,7 +1279,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "ITAS; S016, S105, S121, distinct deployment evidence"
+    "related_reports": "ITAS; S016, S105, S121, distinct deployment evidence",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S029",
@@ -1288,7 +1316,6 @@
       "Small single-course sample"
     ],
     "grounding_pages": "6-12, 17",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -1305,7 +1332,9 @@
       "synthesis_outcome": "12",
       "appraisal_principal_finding": "12"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S030",
@@ -1339,7 +1368,6 @@
       "Multiple outcomes and limited retention evidence"
     ],
     "grounding_pages": "4-8, 14",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1356,7 +1384,9 @@
       "synthesis_outcome": "4-8, 14",
       "appraisal_principal_finding": "8"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S031",
@@ -1389,7 +1419,6 @@
       "Human discrimination is not predictive validation of learning response"
     ],
     "grounding_pages": "3-9, 36-40",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1398,7 +1427,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S032",
@@ -1411,7 +1442,7 @@
     "outcome_type": [
       "technical_output"
     ],
-    "outcomes_and_findings": "With retrieval alone, grading accuracy on questions 1 and 2 was 54.5% and 68.2%, compared with 9.1% and 50.0% for the zero-shot baseline (PDF p. 8, Table 3). Both questions grading accuracy 68.2%; rank correlations .7447/.9259; RAG/role components improve some metrics. Teacher-time comparison uses literature assumptions.",
+    "outcomes_and_findings": "With the self-refining retrieval module, grading accuracy on questions 1 and 2 was 54.5% and 68.2%, compared with 9.1% and 50.0% for the zero-shot baseline (PDF p. 8, Table 3). Both questions grading accuracy 68.2%; rank correlations .7447/.9259; RAG/role components improve some metrics. Teacher-time comparison uses literature assumptions.",
     "outcome_pages": "3-8",
     "duration_followup": "Offline answer grading; no follow-up",
     "delayed_retention": "no",
@@ -1431,7 +1462,6 @@
       "No measured teacher workflow or learner benefit"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -1444,10 +1474,12 @@
       "mechanism": "competency_outcome",
       "current_level": 5,
       "source_pdf_pages": "3,5-7",
-      "author_verification_status": "pending_for_changed_grounding_code",
+      "author_verification_status": "assisted_source_check_confirmed_level",
       "basis": "Rubric-based scoring is both operational and evaluated against reference scoring, matching the existing level-5 agreement criterion. The benchmark is restricted to two questions; this is not validation of longitudinal competence."
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S033",
@@ -1480,7 +1512,6 @@
       "Safety scored automatically"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -1489,7 +1520,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S034",
@@ -1525,7 +1558,6 @@
       "Broadly significant claims without test detail or uncertainty"
     ],
     "grounding_pages": "4-11",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 4,
@@ -1542,7 +1574,9 @@
       "synthesis_outcome": "4-11",
       "appraisal_principal_finding": "9,11"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S035",
@@ -1576,7 +1610,6 @@
       "Exclusion after errors/technical non-delivery"
     ],
     "grounding_pages": "8-18",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1585,7 +1618,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S036",
@@ -1618,7 +1653,6 @@
       "Realism and aggregate similarity do not establish prevention impact"
     ],
     "grounding_pages": "3-11",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1627,7 +1661,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S037",
@@ -1661,7 +1697,6 @@
       "Single curated resource base"
     ],
     "grounding_pages": "4-12",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -1670,7 +1705,9 @@
       "competency_outcome": 1
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S038",
@@ -1704,7 +1741,6 @@
       "Simulated feedback substitutes for user response"
     ],
     "grounding_pages": "3-8",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -1713,7 +1749,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S039",
@@ -1747,7 +1785,6 @@
       "One comparator/avatar setup"
     ],
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -1756,7 +1793,9 @@
       "competency_outcome": 1
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S040",
@@ -1789,7 +1828,6 @@
       "English-only prompted personality assumptions"
     ],
     "grounding_pages": "3-9",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1798,7 +1836,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S041",
@@ -1831,7 +1871,6 @@
       "Latency/scalability not measured"
     ],
     "grounding_pages": "3-7, 9-10",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1840,7 +1879,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S042",
@@ -1873,7 +1914,6 @@
       "Multimodal extent largely templates"
     ],
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -1882,7 +1922,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S043",
@@ -1915,7 +1957,6 @@
       "One teacher/school and unequal arms"
     ],
     "grounding_pages": "2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1932,7 +1973,9 @@
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4-5"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S044",
@@ -1965,7 +2008,6 @@
       "State/behavior alignment proxies not independent cognitive validation"
     ],
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -1974,7 +2016,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S045",
@@ -2007,7 +2051,6 @@
       "Low textual similarity is not necessarily source contradiction"
     ],
     "grounding_pages": "15-17, 20-26",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 3,
@@ -2016,7 +2059,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2049,7 +2094,6 @@
     ],
     "study_id": "S046",
     "grounding_pages": "6-9",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -2058,7 +2102,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2091,7 +2137,6 @@
     ],
     "study_id": "S047",
     "grounding_pages": "8-18",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": null,
@@ -2100,7 +2145,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": "ELA Tutor. Faculty interviews and the study of student use describe the same tutor."
+    "related_reports": "ELA Tutor. Faculty interviews and the study of student use describe the same tutor.",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2132,7 +2179,6 @@
     ],
     "study_id": "S048",
     "grounding_pages": "3-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2141,7 +2187,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2173,7 +2221,6 @@
     ],
     "study_id": "S049",
     "grounding_pages": "1-2",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -2182,7 +2229,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "Keshtkar et al. 2024 AI Tutor perceptions report; not current 62-person experiment."
+    "related_reports": "Keshtkar et al. 2024 AI Tutor perceptions report; not current 62-person experiment.",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2192,11 +2241,12 @@
     "design_evidence": "412 agent-assisted and 414 traditional-guidance students compared over 18 weeks.",
     "human_sample": "Chinese Language/Literature and Mathematics/Applied Mathematics undergraduates; 826 students, 412 intervention and 414 control, plus 10 teacher interviews. End-term survey samples of 398 and 402 were different denominators.",
     "outcome_type": [
+      "technical_output",
       "human_learning",
       "perceptions_usability",
       "teacher_workflow"
     ],
-    "outcomes_and_findings": "Overall GPA was 3.12 versus 2.78 and failure rates were 8.7% versus 16.2%, with reported significance thresholds. Satisfaction was higher and teacher issue-handling time lower. Accuracy was lower for students with GPA<2.",
+    "outcomes_and_findings": "Overall GPA was 3.12 versus 2.78 and failure rates were 8.7% versus 16.2%, with reported significance thresholds. Satisfaction was higher and teacher issue-handling time lower. Accuracy was lower for students with GPA<2. Risk alerts identified 86% of students considered at risk two to three weeks early. The study does not describe the reference labels in detail.",
     "outcome_pages": "4-5",
     "duration_followup": "18 weeks; p. 3 additionally claims a two-academic-year extension without reported follow-up results.",
     "delayed_retention": "unclear",
@@ -2213,16 +2263,16 @@
     "validity_limits": [
       "No explicit random assignment and limited baseline/control details.",
       "Statistical reporting lacks dispersion/effect uncertainty.",
-      "Two-year extension claim unsupported by separately reported results."
+      "Two-year extension claim unsupported by separately reported results.",
+      "Reference labels and the denominator of the risk detection measure were poorly documented."
     ],
     "study_id": "S050",
     "grounding_pages": "3",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 1,
       "ontology_semantic_web": 0,
-      "learner_model": 4,
+      "learner_model": 5,
       "competency_outcome": null
     },
     "assessment_findings": "yes",
@@ -2234,7 +2284,10 @@
       "synthesis_outcome": "4-5",
       "appraisal_principal_finding": "4"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields",
+    "post_review_check": "The reviewer confirmed the technical outcome and level 5 learner model based on risk identification on pp. 3 and 5."
   },
   {
     "eligibility_reason": "Specified conceptual MeMo Tutor architecture qualifies; no completed intervention.",
@@ -2265,7 +2318,6 @@
     ],
     "grounding_pages": "7-9",
     "study_id": "S051",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
@@ -2274,7 +2326,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2307,7 +2361,6 @@
     ],
     "grounding_pages": "3-7",
     "study_id": "S052",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2316,7 +2369,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2347,11 +2402,11 @@
     "validity_limits": [
       "Only two schools and no delayed/real-world transfer.",
       "Several secondary outcomes exploratory.",
-      "Knowledge interaction nonsignificant."
+      "Knowledge interaction nonsignificant.",
+      "The conditions changed message selection, timing and delivery together."
     ],
     "grounding_pages": "6-7,13",
     "study_id": "S053",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2368,7 +2423,9 @@
       "synthesis_outcome": "9-13",
       "appraisal_principal_finding": "9-10"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2401,7 +2458,6 @@
     ],
     "grounding_pages": "3-5",
     "study_id": "S054",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -2414,10 +2470,12 @@
       "mechanism": "competency_outcome",
       "current_level": 4,
       "source_pdf_pages": "3-5",
-      "author_verification_status": "pending_for_changed_grounding_code",
+      "author_verification_status": "assisted_source_check_confirmed_level",
       "basis": "Explicit criteria are used in runtime motion assessment. Retain level 4 because mechanism-targeted criterion validation is insufficiently documented."
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2450,7 +2508,6 @@
     ],
     "grounding_pages": "12-13,20-23,30",
     "study_id": "S055",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 4,
@@ -2459,7 +2516,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete agentic workflow creates educational knowledge-component structures; no direct learner intervention.",
@@ -2491,7 +2550,6 @@
     ],
     "grounding_pages": "3-8",
     "study_id": "S056",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 5,
@@ -2500,7 +2558,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2532,7 +2592,6 @@
     ],
     "grounding_pages": "2",
     "study_id": "S057",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -2541,7 +2600,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": "Related language-learning systems from the same programme."
+    "related_reports": "Related language-learning systems from the same programme.",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2573,7 +2634,6 @@
     ],
     "grounding_pages": "2-4",
     "study_id": "S058",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -2582,7 +2642,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Detailed concrete system architecture/proposal, although evaluation is absent.",
@@ -2614,7 +2676,6 @@
     ],
     "grounding_pages": "4-5,14-15",
     "study_id": "S059",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 3,
@@ -2623,7 +2684,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2657,7 +2720,6 @@
     ],
     "grounding_pages": "4-5,9",
     "study_id": "S060",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2674,7 +2736,9 @@
       "synthesis_outcome": "6-7",
       "appraisal_principal_finding": "7"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2707,7 +2771,6 @@
     ],
     "grounding_pages": "11,13-15",
     "study_id": "S061",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2724,7 +2787,9 @@
       "synthesis_outcome": "18-19,26-27",
       "appraisal_principal_finding": "18"
     },
-    "related_reports": ""
+    "related_reports": "MetaTutor. S061 and S169 examine strategy prompts and feedback with the same teaching material, similar procedures and different sample sizes. S169 includes 105 students and S061 analyzes 117. Participant overlap is possible. Its extent cannot be established from the papers.",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2757,7 +2822,6 @@
     ],
     "grounding_pages": "PDF pp. 3–4",
     "study_id": "S062",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -2766,7 +2830,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2801,7 +2867,6 @@
     ],
     "grounding_pages": "PDF pp. 5–6",
     "study_id": "S063",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2818,7 +2883,9 @@
       "synthesis_outcome": "PDF pp. 7–8,11",
       "appraisal_principal_finding": "8"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2854,7 +2921,6 @@
     ],
     "grounding_pages": "PDF pp. 2–3",
     "study_id": "S064",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -2871,7 +2937,9 @@
       "synthesis_outcome": "3-4",
       "appraisal_principal_finding": "3-4"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Specified proposed research/evaluation/generation agent studio and curriculum graph qualify as conceptual educational architecture.",
@@ -2903,7 +2971,6 @@
     ],
     "grounding_pages": "PDF pp. 9,11,18–19",
     "study_id": "S065",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 3,
@@ -2912,7 +2979,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2944,7 +3013,6 @@
     ],
     "grounding_pages": "PDF pp. 2,5",
     "study_id": "S066",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -2953,7 +3021,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -2988,7 +3058,6 @@
     ],
     "grounding_pages": "PDF pp. 2–5",
     "study_id": "S067",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -2997,7 +3066,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3019,7 +3090,7 @@
     "domain": "School mathematics",
     "central_claim": "Integrated diagnosis–recommendation–feedback supports personalized learning.",
     "implemented_mechanism": "NCD proficiency embeddings, BECAT item selection, dynamically populated LLM prompts.",
-    "grounding_actually_used": "Individual mastery vectors and item--knowledge mappings used during operation; knowledge graph stated in recommendation workflow. Retrieval-grounded prompting future.",
+    "grounding_actually_used": "The adaptive test selects an existing ASSISTments item from a bank using mastery by knowledge point. Retrieval of text for the feedback prompt is proposed separately.",
     "evidence_observed": "Prediction curves and 3 feedback examples, not intervention learning.",
     "warranted_conclusion": "Implemented diagnostic/feedback pipeline and predictive fit; personalization benefit and feedback accuracy unverified.",
     "claim_evidence_pages": "PDF pp. 3–6",
@@ -3030,16 +3101,18 @@
     ],
     "grounding_pages": "PDF pp. 3–6",
     "study_id": "S068",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
-      "document_retrieval": 0,
+      "document_retrieval": 4,
       "knowledge_graph": 4,
       "ontology_semantic_web": 0,
       "learner_model": 5,
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields",
+    "subsequent_review": "Retrieval recoded in the source trace. No new human verification."
   },
   {
     "eligibility_reason": "Specified conceptual modules/operations and educational inner/outer interaction loop.",
@@ -3071,7 +3144,6 @@
     ],
     "grounding_pages": "PDF pp. 4–6",
     "study_id": "S069",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
@@ -3080,7 +3152,9 @@
       "competency_outcome": 1
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3113,7 +3187,6 @@
     ],
     "grounding_pages": "PDF p. 5",
     "study_id": "S070",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -3122,7 +3195,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3156,7 +3231,6 @@
     ],
     "grounding_pages": "PDF pp. 7–10",
     "study_id": "S071",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -3165,7 +3239,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3198,7 +3274,6 @@
     ],
     "grounding_pages": "PDF pp. 5–8,11",
     "study_id": "S072",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -3207,7 +3282,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Specified governance-layer agent roles, lifecycle and integration hooks for ITS.",
@@ -3240,7 +3317,6 @@
     ],
     "grounding_pages": "PDF pp. 7–11,15",
     "study_id": "S073",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -3249,7 +3325,9 @@
       "competency_outcome": 1
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3282,7 +3360,6 @@
     ],
     "grounding_pages": "PDF pp. 8–12,18",
     "study_id": "S074",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3291,7 +3368,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3323,7 +3402,6 @@
     ],
     "grounding_pages": "PDF pp. 7–9,12–13",
     "study_id": "S075",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -3332,7 +3410,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": "Related language-learning systems from the same programme."
+    "related_reports": "Related language-learning systems from the same programme.",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3365,7 +3445,6 @@
     ],
     "grounding_pages": "PDF pp. 4–6,9",
     "study_id": "S076",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3374,7 +3453,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3398,7 +3479,7 @@
     "domain": "Digital integrated circuit design; AI practical course in simulation",
     "central_claim": "ToM-enhanced MAS promotes higher-order cognition and learning engagement.",
     "implemented_mechanism": "Four role agents with cognitive/emotional hypothesis generation and filtering, a context manager and a speaking controller.",
-    "grounding_actually_used": "Operational textbook KG, accumulated ToM learner-state hypotheses and Bloom cognitive levels; conversation retrieval distinct from course-document retrieval. Grounding evidence: Bloom-based cognitive levels operate in the workflow, but the reported cognitive-component-removal test removes learner cognition, not the Bloom criterion representation. Human discussion ratings use other discussion-quality criteria. No separate Bloom-label agreement or taxonomy-specific intervention is established. Retrieval evidence: Context Manager explicitly retrieves pertinent entities and relations from the course knowledge graph for current responses; controller uses that retrieved knowledge to choose action/knowledge points. This is implemented external curriculum-knowledge lookup, distinct from conversation memory; no retrieval-specific component test established.",
+    "grounding_actually_used": "Operational textbook KG, accumulated ToM learner-state hypotheses and Bloom cognitive levels; conversation retrieval distinct from course-document retrieval. Grounding evidence: Bloom-based cognitive levels operate in the workflow, but the comparison withholds cognitive scaffolding. Its effect on the separate estimation and response steps is unclear. Human discussion ratings use other discussion-quality criteria. No separate Bloom-label agreement or taxonomy-specific intervention is established. Retrieval evidence: Context Manager explicitly retrieves pertinent entities and relations from the course knowledge graph for current responses; controller uses that retrieved knowledge to choose action/knowledge points. This is implemented external curriculum-knowledge lookup, distinct from conversation memory; no retrieval-specific component test established.",
     "evidence_observed": "Simulated ablations and real comparative observer/perception ratings.",
     "warranted_conclusion": "Feasibility and discussion/perception evidence; independent higher-order learning gains and labor savings not measured.",
     "claim_evidence_pages": "PDF pp. 3–9",
@@ -3409,7 +3490,6 @@
     ],
     "grounding_pages": "PDF pp. 3–6",
     "study_id": "S077",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -3418,7 +3498,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3451,7 +3533,6 @@
     ],
     "grounding_pages": "PDF pp. 4–6",
     "study_id": "S078",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -3460,7 +3541,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3493,7 +3576,6 @@
     ],
     "grounding_pages": "PDF pp. 5,8–9",
     "study_id": "S079",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": null,
@@ -3502,7 +3584,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3535,7 +3619,6 @@
     ],
     "grounding_pages": "PDF pp. 1–4",
     "study_id": "S080",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3544,7 +3627,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3579,7 +3664,6 @@
     ],
     "grounding_pages": "PDF pp. 5–7,10–11",
     "study_id": "S081",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
@@ -3596,7 +3680,9 @@
       "synthesis_outcome": "PDF pp. 8–11",
       "appraisal_principal_finding": "9"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3630,7 +3716,6 @@
     ],
     "grounding_pages": "PDF pp. 6–9",
     "study_id": "S082",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3647,7 +3732,9 @@
       "synthesis_outcome": "8-9",
       "appraisal_principal_finding": "8-9"
     },
-    "related_reports": "APIP-CECAR planner; separately cited algorithm validation, DOI 10.1109/C358072.2023.10436195."
+    "related_reports": "APIP-CECAR planner; separately cited algorithm validation, DOI 10.1109/C358072.2023.10436195.",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3679,7 +3766,6 @@
     ],
     "grounding_pages": "PDF pp. 1–2",
     "study_id": "S083",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3688,7 +3774,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3721,7 +3809,6 @@
     ],
     "grounding_pages": "PDF pp. 7–11",
     "study_id": "S084",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3730,7 +3817,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3764,7 +3853,6 @@
     ],
     "grounding_pages": "PDF pp. 11–13",
     "study_id": "S085",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -3773,7 +3861,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3795,7 +3885,7 @@
     "domain": "Cross-disciplinary book and learning-resource recommendation",
     "central_claim": "Educational multi-agent architecture can personalize recommendations, with broader dropout/emotion support envisaged.",
     "implemented_mechanism": "Manager/classifier agents with J48 and cosine user/item similarity; current implementation is the recommendation subsystem of EMAS.",
-    "grounding_actually_used": "Student demographics, interests and borrowing history used for user profiling; structured book metadata and association rules. Retrieval evidence: Manager/classifier agents access the educational-platform/library database and select/retrieve book recommendations using learner profile and borrowing similarities. Under the resource-lookup definition this is implemented educational-resource retrieval. Reported recommender metrics do not directly establish retrieval faithful use of the grounding information, so the evidence does not support level 5.",
+    "grounding_actually_used": "Student demographics, interests and borrowing history used for user profiling; structured book metadata and association rules. Retrieval evidence: Manager/classifier agents access the educational-platform/library database and select/retrieve book recommendations using learner profile and borrowing similarities. Under the resource-lookup definition this is implemented educational-resource retrieval. Table 10 evaluates the selection of candidate books. The final ranking was not tested separately.",
     "evidence_observed": "Historical-data recommender performance metrics.",
     "warranted_conclusion": "Supports limited technical feasibility of personalized recommendations; does not test educational attainment, engagement or the broader proposed EMAS.",
     "claim_evidence_pages": "PDF pp. 10,13–16",
@@ -3806,7 +3896,6 @@
     ],
     "grounding_pages": "PDF pp. 8–10,13–15",
     "study_id": "S086",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -3815,7 +3904,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3848,7 +3939,6 @@
     ],
     "grounding_pages": "PDF pp. 2,4",
     "study_id": "S087",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -3857,7 +3947,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete implemented educational agent.",
@@ -3890,7 +3982,6 @@
     ],
     "grounding_pages": "PDF pp. 11–14,19–20",
     "study_id": "S088",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -3899,7 +3990,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Concrete multimodal project-analysis and sound-recommendation infrastructure for specified CAI educational action workflow; CAI dialogue agent itself remains prospective.",
@@ -3931,7 +4024,6 @@
     ],
     "study_id": "S089",
     "grounding_pages": "3-6",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
@@ -3940,7 +4032,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented multi-agent online classroom with management actions and course preparation.",
@@ -3975,7 +4069,6 @@
     ],
     "study_id": "S090",
     "grounding_pages": "8-13",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 3,
@@ -3992,7 +4085,9 @@
       "synthesis_outcome": "8-12",
       "appraisal_principal_finding": "11-12"
     },
-    "related_reports": "MAIC; companion Slide 2 Lecture and SimClass papers (p.3)"
+    "related_reports": "MAIC; companion Slide 2 Lecture and SimClass papers (p.3)",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented DeepSeek/Coze scenario agent retrieves curated cases and adaptively escalates scaffolding.",
@@ -4025,7 +4120,6 @@
     ],
     "study_id": "S091",
     "grounding_pages": "3-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -4034,7 +4128,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "SCALA implemented and deployed with question-prediction debate, routing and answering agents.",
@@ -4067,7 +4163,6 @@
     ],
     "study_id": "S092",
     "grounding_pages": "2-4",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -4076,7 +4171,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented embodied affect-sensitive educational companion ZB/Ray-Z.",
@@ -4111,7 +4208,6 @@
     ],
     "study_id": "S093",
     "grounding_pages": "3-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4120,7 +4216,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented Coze course-retrieval workflow with fallback and question suggestions.",
@@ -4153,7 +4251,6 @@
     ],
     "study_id": "S094",
     "grounding_pages": "2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -4162,7 +4259,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Specified Socratic-Metacognitive Framework has parsing, state inference, strategy selection and response modules.",
@@ -4194,7 +4293,6 @@
     ],
     "study_id": "S095",
     "grounding_pages": "3-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
@@ -4203,7 +4301,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented embodied ChipBot/GPT assistant tracks XR interactions and performs contextual coaching actions.",
@@ -4237,7 +4337,6 @@
     ],
     "study_id": "S096",
     "grounding_pages": "7-9",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4254,7 +4353,9 @@
       "synthesis_outcome": "12-14",
       "appraisal_principal_finding": "13"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented n 8n AI workflow forms groups, generates analysis prompts and project schedules.",
@@ -4289,7 +4390,6 @@
     ],
     "study_id": "S097",
     "grounding_pages": "7-12",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -4306,7 +4406,9 @@
       "synthesis_outcome": "13-15",
       "appraisal_principal_finding": "13-15"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Specified multi-agent educational action architecture qualifies as conceptual system report.",
@@ -4338,7 +4440,6 @@
     ],
     "study_id": "S098",
     "grounding_pages": "5-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -4347,7 +4448,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Reported production multi-tier agent learning platform with personalized feedback/recommendations.",
@@ -4381,7 +4484,6 @@
     ],
     "study_id": "S099",
     "grounding_pages": "2-4",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -4390,7 +4492,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Deployed Math Nation teachable agent with contextual dialogue and curriculum problems.",
@@ -4424,7 +4528,6 @@
     ],
     "study_id": "S100",
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4433,7 +4536,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": "Math Nation teachable agents; possibly related S108 (cohort overlap not established)"
+    "related_reports": "Math Nation teachable agents; possibly related S108 (cohort overlap not established)",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented closed-loop multimodal assessment, persistent records and retrieval-grounded conversational tutor.",
@@ -4467,7 +4572,6 @@
     ],
     "study_id": "S101",
     "grounding_pages": "4-10",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -4484,7 +4588,9 @@
       "synthesis_outcome": "8-10",
       "appraisal_principal_finding": "9-10"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Specified conceptual AI educational agent framework with role/task/output configuration; no evaluated operational tutor.",
@@ -4516,7 +4622,6 @@
     ],
     "study_id": "S102",
     "grounding_pages": "4,7-9",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -4525,7 +4630,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented embodied pedagogical agent Jing used in school enrichment.",
@@ -4557,7 +4664,6 @@
     ],
     "study_id": "S103",
     "grounding_pages": "7-8",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4566,7 +4672,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Two implemented Coze educational agents for adult AIGC training.",
@@ -4599,7 +4707,6 @@
     ],
     "study_id": "S104",
     "grounding_pages": "3-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -4608,7 +4715,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Deployed multi-agent intelligent tutoring system and instructor analytics.",
@@ -4643,7 +4752,6 @@
     ],
     "study_id": "S105",
     "grounding_pages": "3-8",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4652,7 +4760,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "ITAS; S121 latency/cost companion; earlier quantum prototype and domain-specific pilot share system/data"
+    "related_reports": "ITAS; S121 latency/cost companion; earlier quantum prototype and domain-specific pilot share system/data",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented tool-using agent generates programming debugging guidance.",
@@ -4686,7 +4796,6 @@
     ],
     "study_id": "S106",
     "grounding_pages": "3-8,11",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -4695,7 +4804,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented multi-agent educational question-generation workflows.",
@@ -4728,7 +4839,6 @@
     ],
     "study_id": "S107",
     "grounding_pages": "2-4",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4737,7 +4847,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Deployed LLM teachable agent plus mentor in Math Nation.",
@@ -4772,7 +4884,6 @@
     ],
     "study_id": "S108",
     "grounding_pages": "6-9,17",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4789,7 +4900,9 @@
       "synthesis_outcome": "8,11-14",
       "appraisal_principal_finding": "8,12-14"
     },
-    "related_reports": "Math Nation S100; related system, cohort overlap not established"
+    "related_reports": "Math Nation S100; related system, cohort overlap not established",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented modular agentic wound-care chatbot.",
@@ -4823,7 +4936,6 @@
     ],
     "study_id": "S109",
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -4832,7 +4944,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Actual MentorAI disability-persona roleplay agents deployed in elective course.",
@@ -4866,7 +4980,6 @@
     ],
     "study_id": "S110",
     "grounding_pages": "1-2",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4875,11 +4988,13 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
-    "eligibility_reason": "Multi-agent planning/verification system for curriculum knowledge tagging.",
-    "eligibility_pages": "3-4",
+    "eligibility_reason": "The platform uses concept matching to check generated questions for the practice pool and links mistakes to feedback. Only the tagging decision has a documented benchmark.",
+    "eligibility_pages": "3-4, 7",
     "design": "technical_benchmark",
     "design_pages": "4-7",
     "design_evidence": "Twenty-four grade 1-3 knowledge concepts, with roughly 100 candidate questions each; comparisons include single LLMs, multiple agents and classifier baselines.",
@@ -4908,7 +5023,6 @@
     ],
     "study_id": "S111",
     "grounding_pages": "3-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4917,7 +5031,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "I-VIP deployed multi-agent teacher professional-development tutor.",
@@ -4951,7 +5067,6 @@
     ],
     "study_id": "S112",
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -4960,7 +5075,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "The MAESTRO proof of concept orchestrates indicator/SQL, chart and metatutor teams.",
@@ -4993,7 +5110,6 @@
     ],
     "study_id": "S113",
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5002,7 +5118,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented Stellar question-generation multi-agent graph framework.",
@@ -5036,7 +5154,6 @@
     ],
     "study_id": "S114",
     "grounding_pages": "4-14",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -5045,7 +5162,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "An implemented instructional-material generation and teacher co-pilot system.",
@@ -5080,7 +5199,6 @@
     ],
     "study_id": "S115",
     "grounding_pages": "3-6,13-14",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5089,7 +5207,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented reflective inquiry and research-mentoring assistants.",
@@ -5124,7 +5244,6 @@
     ],
     "study_id": "S116",
     "grounding_pages": "11-15",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5133,21 +5252,23 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented multi-agent IntelliCode tutor with explicit persistent state.",
     "eligibility_pages": "2-5",
     "design": "technical_benchmark",
     "design_pages": "5-7",
-    "design_evidence": "Results section labels evaluation 'Validation with Simulated Learners'.",
-    "human_sample": "No evaluated humans; ten simulated learner trajectories.",
+    "design_evidence": "Published Table 2 compares two simulated conditions varying problem selection, hints and attempts together.",
+    "human_sample": "Ten simulated learners, each followed for 14 days under both configurations.",
     "outcome_type": [
       "technical_output"
     ],
-    "outcomes_and_findings": "The simulation reports a mean internal mastery gain of 5.04%; hint-using tasks have 89.1% success versus a 52.4% overall baseline. Proposed calibration, latency and fairness targets are not all reported as achieved.",
-    "outcome_pages": "5-7",
-    "duration_followup": "Simulated trajectories; no human follow-up",
+    "outcomes_and_findings": "Mean simulated mastery gains were 3.42% with adaptation and 0.54% with the stateless baseline. Expected calibration errors were 0.043 and 0.286. Selected tasks covered 38 and 36 topics.",
+    "outcome_pages": "6-7",
+    "duration_followup": "Fourteen simulated days in each condition.",
     "delayed_retention": "no",
     "transfer_test": "no",
     "teacher_workflow_measured": "no",
@@ -5156,26 +5277,28 @@
     "central_claim": "Centralized versioned learner state supports coherent adaptive multi-agent tutoring.",
     "implemented_mechanism": "A single-writer StateGraph orchestrator coordinates six agents, BKT-inspired mastery updates, a 40/50/10 policy, SM2 reviews and ArangoDB state.",
     "grounding_actually_used": "Explicit mastery vectors, misconceptions, behavioral signals and a prerequisite graph drive hints and content; operation is exercised in simulation. Retrieval evidence: The implemented Content Curator assigns existing DSA curriculum problems using a 40/50/10 policy over due reviews, mastery zones and challenge tasks, while enforcing prerequisite and repetition constraints. The demo reports this task selection during operation. It is educational-resource selection distinct from reading learner-state parameters; evaluation targets described later are not retrieval-specific validation.",
-    "evidence_observed": "Simulated state changes, task success and content coverage.",
+    "evidence_observed": "Table 2 reports calibration against simulated responses and topic coverage.",
     "warranted_conclusion": "Prototype orchestration and simulated adaptation are demonstrated. Actual learner diagnosis, causal hint efficacy and human gains remain untested.",
     "claim_evidence_pages": "2-7",
     "validity_limits": [
-      "Internal mastery updates are not independent learning measurements.",
-      "Hint use versus the overall baseline is not a randomized hint comparison.",
-      "Calibration/fairness targets and human outcomes remain unvalidated."
+      "The mastery score is internal to the simulation.",
+      "Problem selection, hints and allowed attempts vary together.",
+      "The study gives no human assessment."
     ],
     "study_id": "S117",
-    "grounding_pages": "2-6,8-9",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
+    "grounding_pages": "2-7, 9-10",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 4,
       "ontology_semantic_web": 0,
-      "learner_model": 4,
+      "learner_model": 5,
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields",
+    "post_review_check": "The reviewer confirmed the level 5 learner model using calibration in the ACL proceedings paper, Table 2. Earlier checks used the previous version."
   },
   {
     "eligibility_reason": "Concrete non-LLM educational agents for adaptive instruction, learner-state updating and content sequencing qualify under broad AI-agent scope.",
@@ -5209,7 +5332,6 @@
     ],
     "study_id": "S118",
     "grounding_pages": "3-8,12",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -5226,7 +5348,9 @@
       "synthesis_outcome": "8-11",
       "appraisal_principal_finding": "8-9"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented multi-agent rubric-based educational assessment pipeline.",
@@ -5259,7 +5383,6 @@
     ],
     "study_id": "S119",
     "grounding_pages": "5-8",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5268,7 +5391,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented EEG-informed multi-agent learning environment with evaluation/content-planning agents.",
@@ -5301,7 +5426,6 @@
     ],
     "study_id": "S120",
     "grounding_pages": "5-8,11-12",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -5310,7 +5434,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "Author manuscript title: A brain-computer interface-based intelligent learning system for learner's mental efforts recognition; HAL hal-04350891v 1 / DOI 10.1016/j.eswa.2023.121253"
+    "related_reports": "Author manuscript title: A brain-computer interface-based intelligent learning system for learner's mental efforts recognition; HAL hal-04350891v 1 / DOI 10.1016/j.eswa.2023.121253",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Operational ITAS multi-agent architecture evaluated for latency/cost.",
@@ -5343,7 +5469,6 @@
     ],
     "study_id": "S121",
     "grounding_pages": "3-4",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5352,7 +5477,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "S105 ITAS; shared system/source seminar, distinct replay experiment"
+    "related_reports": "S105 ITAS; shared system/source seminar, distinct replay experiment",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "Implemented MIXAP/MRGEN AI authoring and contextual tutor modules.",
@@ -5387,7 +5514,6 @@
     ],
     "study_id": "S122",
     "grounding_pages": "3-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5396,7 +5522,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "An implemented six-agent grader and teacher-facing delegation interface.",
@@ -5422,16 +5550,15 @@
     "implemented_mechanism": "Guideline extractor, rubric creator, twin markers, arbitrator and confidence estimator, with staged explanations.",
     "grounding_actually_used": "Question-specific extraction from official marking documents and explicit step/criterion rubrics; no learner state. Grounding evidence: The Guideline Extractor receives the full marking guideline, question and solution in its prompt, and copies the relevant rules. This is in-context extraction from a supplied document; no external corpus lookup or query-based retrieval step is documented.",
     "evidence_observed": "Expert gold-standard mark accuracy, ablations, teacher delegation, timing, NASA-TLX and interviews.",
-    "warranted_conclusion": "Local grading and workflow tradeoffs are supported. Staged explanations also increase reliance on incorrect AI; fairness, long-term workload and learning benefits remain future work.",
+    "warranted_conclusion": "The explanation format influenced delegation. The study did not establish the accuracy of the marks teachers entered after changing an incorrect mark.",
     "claim_evidence_pages": "6-17",
     "validity_limits": [
       "Fourteen employee teachers, proprietary prompts/data and commercial coauthors.",
       "Typed Singapore mathematics responses do not represent broad grading domains.",
-      "Overreliance with staged explanations and overcorrection with summaries remain; the workload difference is null."
+      "The workload difference was small and statistically nonsignificant. The classroom consequences of delegation remain unclear."
     ],
     "study_id": "S123",
     "grounding_pages": "4-9",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5440,7 +5567,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "An implemented hybrid agent system includes a concrete educational module for explaining separation processes.",
@@ -5472,7 +5601,6 @@
     ],
     "study_id": "S124",
     "grounding_pages": "PDF pp.4-6,9-10",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": null,
@@ -5481,7 +5609,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "The report specifies five interacting agents for adaptive lesson selection and feedback, including a student-state module.",
@@ -5515,7 +5645,6 @@
     ],
     "study_id": "S125",
     "grounding_pages": "PDF pp.5-9,13-16",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -5532,7 +5661,9 @@
       "synthesis_outcome": "PDF pp.10-16",
       "appraisal_principal_finding": "10-14"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "EduAdaptor specifies and benchmarks a nine-agent instructional-design system with skill and dialogue graphs.",
@@ -5567,7 +5698,6 @@
     ],
     "study_id": "S126",
     "grounding_pages": "PDF pp.3-7",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
@@ -5584,7 +5714,9 @@
       "synthesis_outcome": "PDF pp.5-7",
       "appraisal_principal_finding": "5-7"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "The system explicitly coordinates learner-modeling, knowledge-construction and learning-path agents for adaptive instruction.",
@@ -5618,7 +5750,6 @@
     ],
     "study_id": "S127",
     "grounding_pages": "PDF pp.2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 5,
@@ -5627,7 +5758,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "An implemented four-agent prototype generates mind maps, explanations and checking questions from uploaded learning materials.",
@@ -5660,7 +5793,6 @@
     ],
     "study_id": "S128",
     "grounding_pages": "PDF pp.3-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -5669,7 +5801,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "A concrete iterative question-generation and evaluation architecture is specified, with a web prototype and partially implemented agent logic.",
@@ -5702,7 +5836,6 @@
     ],
     "study_id": "S129",
     "grounding_pages": "PDF pp.4-7,9-11",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5711,7 +5844,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "AHAlogy is a deployed curriculum-aligned conversational agent with explanation and brainstorming workflows.",
@@ -5745,7 +5880,6 @@
     ],
     "study_id": "S130",
     "grounding_pages": "PDF pp.3,5-6",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -5762,7 +5896,9 @@
       "synthesis_outcome": "PDF pp.4-6",
       "appraisal_principal_finding": "4-5"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "The web platform uses an LLM to assess student prompts and deliver immediate, rubric-based pedagogical feedback.",
@@ -5798,7 +5934,6 @@
     ],
     "study_id": "S131",
     "grounding_pages": "PDF pp.2-5",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5815,7 +5950,9 @@
       "synthesis_outcome": "PDF pp.4-7",
       "appraisal_principal_finding": "5-6"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "The Virtual Tutor implements stateful cognitive control and LLM-generated essay-writing guidance.",
@@ -5849,7 +5986,6 @@
     ],
     "study_id": "S132",
     "grounding_pages": "PDF pp.5-10,15-17",
-    "human_verification_status": "author_check_confirmed",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5866,7 +6002,9 @@
       "synthesis_outcome": "11-13",
       "appraisal_principal_finding": "11-13"
     },
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "author_check_confirmed",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "eligibility_reason": "The system provides a concrete collaborative tutor that diagnoses discussion state, selects intervention timing and generates feedback.",
@@ -5899,7 +6037,6 @@
     ],
     "study_id": "S133",
     "grounding_pages": "PDF pp.4-7",
-    "human_verification_status": "prior_author_check_confirmed_grounding_update_pending",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -5908,7 +6045,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "prior_author_check_confirmed_grounding_update_pending",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S134",
@@ -5944,7 +6083,6 @@
       "Output review by instructors was described without a workload measure"
     ],
     "grounding_pages": "6-19",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -5953,7 +6091,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "Related tutoring systems for laboratory courses by Modran. One paper describes a prototype and one reports a course evaluation."
+    "related_reports": "Related tutoring systems for laboratory courses by Modran. One paper describes a prototype and one reports a course evaluation.",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S135",
@@ -5977,26 +6117,27 @@
     "domain": "Graduate pattern recognition course",
     "central_claim": "Answer course questions using structured and textual resources.",
     "implemented_mechanism": "A controller selects graph and vector tools and combines retrieved evidence for course answers.",
-    "grounding_actually_used": "The graph links course attributes, chapters, concepts and resources. Vector search retrieves passages.",
+    "grounding_actually_used": "The graph links course attributes, chapters, concepts and resources. Search templates use defined entity types and directions of relations. Vector search retrieves passages.",
     "evidence_observed": "Four configurations varied graph access and the controller.",
     "warranted_conclusion": "The comparison concerns access to the graph. The scoring rule measures factual agreement of answers.",
     "claim_evidence_pages": "5-17",
     "validity_limits": [
       "No separate relevance labels for retrieved items",
-      "Reported percentages do not correspond to simple proportions of 50 binary judgments",
+      "The experts resolved disagreements by discussion. The denominator for the percentages remains unclear with 50 questions.",
       "One course"
     ],
     "grounding_pages": "5-17",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
-      "ontology_semantic_web": 0,
+      "ontology_semantic_web": 4,
       "learner_model": 0,
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S136",
@@ -6030,7 +6171,6 @@
       "No learning outcome from the use of feedback"
     ],
     "grounding_pages": "10-24",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6039,7 +6179,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S137",
@@ -6072,7 +6214,6 @@
       "Use of recommended resources and subsequent revisions were not measured"
     ],
     "grounding_pages": "4-14",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6081,7 +6222,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S138",
@@ -6115,7 +6258,6 @@
       "No independent comprehension test"
     ],
     "grounding_pages": "2-9",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -6124,7 +6266,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S139",
@@ -6157,7 +6301,6 @@
       "Queries include developer and synthetic examples"
     ],
     "grounding_pages": "2, 20-34",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -6166,7 +6309,9 @@
       "competency_outcome": 0
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S140",
@@ -6198,10 +6343,10 @@
     "validity_limits": [
       "No concurrent comparator",
       "Tasks differ in content",
-      "No delayed or unaided assessment"
+      "No delayed or unaided assessment",
+      "Table 4 reports partial eta squared of .19. The reported F statistic and degrees of freedom give approximately .125 under the conventional partial eta squared formula. The descriptive scores are retained."
     ],
     "grounding_pages": "8-23",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6210,7 +6355,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "yes",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S141",
@@ -6242,7 +6389,6 @@
       "No separate performance results for students"
     ],
     "grounding_pages": "4-12",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 1,
@@ -6251,7 +6397,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S142",
@@ -6283,7 +6431,6 @@
       "The design comparisons provide no performance estimates"
     ],
     "grounding_pages": "4-12",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 0,
@@ -6292,7 +6439,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S143",
@@ -6324,7 +6473,6 @@
       "No separate assessment of student knowledge"
     ],
     "grounding_pages": "4-15",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -6333,7 +6481,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S144",
@@ -6363,10 +6513,10 @@
     "warranted_conclusion": "Table III compares two retrieval configurations. Graph expansion is the change of interest. Both use document retrieval. No passage relevance comparison holds the graph constant.",
     "claim_evidence_pages": "3-5",
     "validity_limits": [
-      "The comparison concerns an immediate test. Access to the tutor during testing and the scoring procedure are unclear."
+      "The comparison concerns an immediate test. Access to the tutor during testing and the scoring procedure are unclear.",
+      "Graph expansion can add passages. The paper does not report the actual amount of context per condition."
     ],
     "grounding_pages": "3-5",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
@@ -6375,7 +6525,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "yes",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S145",
@@ -6398,24 +6550,25 @@
     "domain": "University course questions",
     "central_claim": "University course questions",
     "implemented_mechanism": "The system retrieves evidence for answers and checks these answers against a multimodal course graph.",
-    "grounding_actually_used": "Text passages and extracted entities support answers in three courses.",
+    "grounding_actually_used": "The system uses an ontology to identify and group entity types when constructing its course graph. It compares generated answers with retrieved passages.",
     "evidence_observed": "The reported similarity between answers and the top three passages ranged from 87% to 95%. Entity coverage was 0.712 versus 0.624 for standard retrieval.",
     "warranted_conclusion": "Table 2 evaluates entity extraction. Section 5.2 compares generated answers with retrieved passages. The system comparison changes several steps.",
     "claim_evidence_pages": "5-11",
     "validity_limits": [
       "Similarity can remain high for an incorrect answer."
     ],
-    "grounding_pages": "5-11",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
+    "grounding_pages": "5-12",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 5,
-      "ontology_semantic_web": 0,
+      "ontology_semantic_web": 4,
       "learner_model": 0,
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S146",
@@ -6446,7 +6599,6 @@
       "The paper provides no measured student outcomes or execution logs."
     ],
     "grounding_pages": "3-5",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 3,
       "knowledge_graph": 3,
@@ -6455,7 +6607,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S147",
@@ -6479,7 +6633,7 @@
     "domain": "Data structures and algorithms",
     "central_claim": "Data structures and algorithms",
     "implemented_mechanism": "The tutor queries a graph built from video and textbook content and retrieves passages to answer course questions.",
-    "grounding_actually_used": "Entities and relations link concepts in the two sources. The instructional goal is to explain algorithms.",
+    "grounding_actually_used": "Configured entity and relation types guide extraction of course concepts and prerequisite links from textbooks and videos. The tutor uses the graph and retrieved passages to explain algorithms.",
     "evidence_observed": "Entity and relation F1 scores were 88.1% and 83.6%. The expert judged 82% of answers fully correct. Reported satisfaction was 86.7%.",
     "warranted_conclusion": "Table 1 measures entity and relation extraction. The multimodal and text pipelines also differ in inputs. No separate passage test was identified.",
     "claim_evidence_pages": "5-15",
@@ -6487,16 +6641,17 @@
       "One expert assessed the answers. No test of student knowledge was reported."
     ],
     "grounding_pages": "5-15",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 5,
-      "ontology_semantic_web": 0,
+      "ontology_semantic_web": 4,
       "learner_model": 0,
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S148",
@@ -6528,7 +6683,6 @@
       "The survey combines responses of different strength."
     ],
     "grounding_pages": "3-7",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6537,7 +6691,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S149",
@@ -6568,7 +6724,6 @@
       "The embedding pilot used only three article and question pairs. No patient knowledge test was reported."
     ],
     "grounding_pages": "Methods and Results, Tables 1-2",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -6577,7 +6732,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S150",
@@ -6608,7 +6765,6 @@
       "The evaluation concerns outputs judged by professionals."
     ],
     "grounding_pages": "1-2",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6617,7 +6773,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S151",
@@ -6648,7 +6806,6 @@
       "The experiment introduced a change in the data. Teachers did not evaluate the recommendations."
     ],
     "grounding_pages": "5-9",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6657,7 +6814,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S152",
@@ -6688,7 +6847,6 @@
       "The labels and sample size are unclear."
     ],
     "grounding_pages": "2-4",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -6697,7 +6855,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S153",
@@ -6728,7 +6888,6 @@
       "The sample and scoring protocol are unclear."
     ],
     "grounding_pages": "1-5",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -6737,7 +6896,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S154",
@@ -6760,7 +6921,7 @@
     "domain": "Information technology courses",
     "central_claim": "Information technology courses",
     "implemented_mechanism": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services.",
-    "grounding_actually_used": "Indexed course resources supply material for explanations and quizzes.",
+    "grounding_actually_used": "Indexed course resources supply material for explanations and quizzes. The planner specifies the perceived learner level as an input. Its effect on the plan remains unclear.",
     "evidence_observed": "Reported response times ranged from 2 to 5 seconds with short contexts and from 15 to 45 seconds with longer contexts.",
     "warranted_conclusion": "Table 5 reports latency. It does not evaluate the selected passages.",
     "claim_evidence_pages": "4-11",
@@ -6768,16 +6929,17 @@
       "Models and context lengths varied. The proposed comparative study had no results."
     ],
     "grounding_pages": "4-11",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
       "ontology_semantic_web": 0,
-      "learner_model": 0,
+      "learner_model": 3,
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S155",
@@ -6808,7 +6970,6 @@
       "The comparison involves several system differences."
     ],
     "grounding_pages": "3-7",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 4,
@@ -6817,7 +6978,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S156",
@@ -6848,7 +7011,6 @@
       "The focused search assumes that the correct document is known."
     ],
     "grounding_pages": "3-9",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -6857,7 +7019,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S157",
@@ -6888,7 +7052,6 @@
       "The measures concern annotated pairs. The full pipeline comparison combines several changes."
     ],
     "grounding_pages": "2-4",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 1,
@@ -6897,7 +7060,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S158",
@@ -6930,7 +7095,6 @@
       "Responses from students working in the same team may be related"
     ],
     "grounding_pages": "1, 3-7, 9",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -6939,7 +7103,9 @@
       "competency_outcome": 2
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S159",
@@ -6973,7 +7139,6 @@
       "Student achievement was not assessed"
     ],
     "grounding_pages": "6-26",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": null,
       "knowledge_graph": 0,
@@ -6982,7 +7147,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "ELA Tutor. Faculty interviews and the study of student use describe the same tutor."
+    "related_reports": "ELA Tutor. Faculty interviews and the study of student use describe the same tutor.",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S160",
@@ -6997,7 +7164,7 @@
       "perceptions_usability",
       "human_learning"
     ],
-    "outcomes_and_findings": "The mean proportion of correct test choices was 81.25% with the avatar and 30% in the click game. Six of eight students proposed adequate, data-based support with the avatar and three of eight in the click game. Students also rated motivation and usability.",
+    "outcomes_and_findings": "The mean proportion of correct test choices was 81.25% with the avatar and 30% in the click game. Six of eight students proposed adequate, data-based support with the avatar and three of eight in the click game. Students also rated motivation and usability. Students chose 1.25 tests on average with the avatar and 3.62 in the click game. Seven of eight found the correct tool with the avatar and all eight did so in the click game.",
     "outcome_pages": "3-7",
     "duration_followup": "Two sessions two weeks apart. Performance was scored during each case.",
     "delayed_retention": "no",
@@ -7017,7 +7184,6 @@
       "No separate test of independent diagnostic skill"
     ],
     "grounding_pages": "3-7",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -7026,7 +7192,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "yes",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S161",
@@ -7060,7 +7228,6 @@
       "Survey responses came from three schools"
     ],
     "grounding_pages": "3-4, 9",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 0,
@@ -7069,7 +7236,9 @@
       "competency_outcome": 5
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S162",
@@ -7100,7 +7269,6 @@
       "The evaluation set and the role of simulation and expert estimates are unclear."
     ],
     "grounding_pages": "3-6",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 0,
       "knowledge_graph": 3,
@@ -7109,7 +7277,9 @@
       "competency_outcome": 3
     },
     "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S163",
@@ -7142,7 +7312,6 @@
       "The authors did not isolate the effect of using the learner profile"
     ],
     "grounding_pages": "6-7, 12-13, 20-25, 30",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -7151,7 +7320,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": "Related language-learning systems from the same programme."
+    "related_reports": "Related language-learning systems from the same programme.",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S164",
@@ -7185,7 +7356,6 @@
       "The study gives no measure of learning"
     ],
     "grounding_pages": "9-19",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 5,
       "knowledge_graph": 0,
@@ -7194,49 +7364,9 @@
       "competency_outcome": 4
     },
     "assessment_findings": "no",
-    "related_reports": ""
-  },
-  {
-    "study_id": "S165",
-    "eligibility_reason": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear.",
-    "eligibility_pages": "4, 9-13",
-    "design": "observational_human",
-    "design_pages": "11-13",
-    "design_evidence": "The authors surveyed students and interviewed the lecturer after a course evaluation.",
-    "human_sample": "The initial survey had 28 student and seven faculty responses. A second trial involved 12 students and one lecturer.",
-    "outcome_type": [
-      "perceptions_usability"
-    ],
-    "outcomes_and_findings": "Ten of 12 students preferred Eva to the regular survey tool and eight liked the individual follow-up questions. The lecturer valued the results display.",
-    "outcome_pages": "11-13",
-    "duration_followup": "One course evaluation lasting 10 to 15 minutes.",
-    "delayed_retention": "no",
-    "transfer_test": "no",
-    "teacher_workflow_measured": "no",
-    "educational_context": "University course evaluation in business education",
-    "domain": "University course evaluation in business education",
-    "central_claim": "Collect student comments during a course and help instructors review proposed changes.",
-    "implemented_mechanism": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear.",
-    "grounding_actually_used": "Instructors supply course questions. The paper describes follow-up questions without specifying a learner model or criteria for student learning.",
-    "evidence_observed": "The authors surveyed students and interviewed the lecturer after a course evaluation.",
-    "warranted_conclusion": "The trial documents acceptance of conversational course evaluation in one small class.",
-    "claim_evidence_pages": "4, 9-13",
-    "validity_limits": [
-      "The first survey received only 28 responses from 266 invited students",
-      "The lecturer reviewed a mock-up",
-      "Changes in teaching and time saved were not measured"
-    ],
-    "grounding_pages": "4, 9-13",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
-    "grounding_levels": {
-      "document_retrieval": 0,
-      "knowledge_graph": 0,
-      "ontology_semantic_web": 0,
-      "learner_model": null,
-      "competency_outcome": 0
-    },
-    "assessment_findings": "no",
-    "related_reports": ""
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
   },
   {
     "study_id": "S166",
@@ -7268,7 +7398,6 @@
       "This summary refers to the accessible preprint"
     ],
     "grounding_pages": "3-9",
-    "human_verification_status": "new_ai_extraction_pending_author_check",
     "grounding_levels": {
       "document_retrieval": 4,
       "knowledge_graph": 0,
@@ -7277,6 +7406,147 @@
       "competency_outcome": 1
     },
     "assessment_findings": "no",
-    "related_reports": "Related tutoring systems for laboratory courses by Modran. One paper describes a prototype and one reports a course evaluation."
+    "related_reports": "Related tutoring systems for laboratory courses by Modran. One paper describes a prototype and one reports a course evaluation.",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_source_check_six_fields"
+  },
+  {
+    "study_id": "S167",
+    "eligibility_reason": "ADVENTURE selects the next exercise from the submitted program, concept links and prior work (pp. 4-6).",
+    "eligibility_pages": "4-6",
+    "design": "nonrandomized_comparative_human",
+    "design_pages": "6-8",
+    "design_evidence": "Three groups of 29 balanced on study year. Random assignment is not reported.",
+    "human_sample": "87 undergraduate programming students in Thailand.",
+    "outcome_type": [
+      "technical_output",
+      "assisted_task_performance",
+      "perceptions_usability"
+    ],
+    "outcomes_and_findings": "The proportions of repeated GPT-4 recommendations reported for the generative and hybrid modes were 76.95% and 71.54%. Both groups made more correct submissions than the adaptive group. Students reported greater effort during practice in the generative mode.",
+    "outcome_pages": "8-10",
+    "duration_followup": "15 days of practice",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Undergraduate programming practice",
+    "domain": "Computer programming",
+    "central_claim": "Feedback and exercise recommendations support programming practice.",
+    "implemented_mechanism": "ADVENTURE selects the next exercise from the submitted program, concept links and prior work (pp. 4-6).",
+    "grounding_actually_used": "A graph built from CONTINUOUS links exercise nodes. A history-aware retriever selects exercises. The adaptive route updates skill ratings and item difficulty using unit tests. The generative route uses GPT-4.",
+    "evidence_observed": "Recommendation logs, in-system code submissions and learner questionnaires.",
+    "warranted_conclusion": "Repeated recommendations measure the selection of exercises. Feedback, selection and user choice differed across modes. Practice logs cover tasks of varying difficulty and the placement pretest has no reported score.",
+    "claim_evidence_pages": "4-11",
+    "validity_limits": [
+      "Allocation was balanced by year without reported randomization.",
+      "Students worked on different exercises.",
+      "The comparison changes several operations at once."
+    ],
+    "grounding_pages": "4-6, 10, 12-13",
+    "grounding_levels": {
+      "document_retrieval": 5,
+      "knowledge_graph": 4,
+      "ontology_semantic_web": 3,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "no",
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_author_review_nine_items"
+  },
+  {
+    "study_id": "S168",
+    "eligibility_reason": "The proposed agent selects portfolio documents and prepares an assessment for the instructor. The pilot uses a fine-tuned language model to identify possible causes of learning obstacles.",
+    "eligibility_pages": "Sections 1.5.2-1.5.3",
+    "design": "technical_benchmark",
+    "design_pages": "Section 1.5.3",
+    "design_evidence": "The study compares the confidence scores of instructors and a model for possible causes of 35 learning obstacles recorded in a course.",
+    "human_sample": "35 events. The numbers of distinct students and instructors are unspecified.",
+    "outcome_type": [
+      "technical_output"
+    ],
+    "outcomes_and_findings": "For obstacles related to the learning environment, the mean confidence score was 78.02 for instructors and 1.55 for the model. For fear of failure the scores were 69.73 and 41.24, respectively.",
+    "outcome_pages": "Section 1.5.3, Fig. 1.3",
+    "duration_followup": "Records from a one-semester course. No follow-up described.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "Hands-on laboratory assignments in an operating systems course",
+    "domain": "Operating systems",
+    "central_claim": "A portfolio can help instructors identify why students have difficulty with laboratory assignments.",
+    "implemented_mechanism": "The model extracts documents from a folder assembled for each event and estimates the likely cause of the difficulty.",
+    "grounding_actually_used": "Each folder contains the description of an event and related course records. The model uses selected documents to estimate the cause of the obstacle.",
+    "evidence_observed": "Average confidence scores by possible cause for the model and instructors.",
+    "warranted_conclusion": "The estimates differed by cause. The comparison leaves diagnostic accuracy and the effects on teaching decisions open.",
+    "claim_evidence_pages": "Sections 1.5.2-1.5.3",
+    "validity_limits": [
+      "The number of students and the number of events per student are unspecified.",
+      "The model used portfolio documents and instructors could observe the classroom directly.",
+      "The study gives no independent reference diagnosis or agreement measure for individual events."
+    ],
+    "grounding_pages": "Sections 1.5.2-1.5.3",
+    "grounding_levels": {
+      "document_retrieval": 4,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 5,
+      "competency_outcome": 2
+    },
+    "assessment_findings": "no",
+    "related_reports": "",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_follow_up_five_items"
+  },
+  {
+    "study_id": "S169",
+    "eligibility_reason": "Rules select one of four pedagogical agents to prompt a study strategy and give feedback in response to learner actions or elapsed time.",
+    "eligibility_pages": "HTML 2.2",
+    "design": "randomized_human",
+    "design_pages": "HTML 2.1-2.3",
+    "design_evidence": "Random assignment to prompts with feedback or self-initiated study in the same tutor.",
+    "human_sample": "The study included 105 undergraduates at North American universities. The prompt and feedback group had 58 students and the control group had 47.",
+    "outcome_type": [
+      "human_learning"
+    ],
+    "outcomes_and_findings": "Mean normalized knowledge gains were 0.39 (SD 0.16) with prompts and feedback and 0.10 (SD 0.19) in the control group, t(91.4) = 8.50, p < .01. The prompt and feedback group used more strategies. The groups showed no significant difference in transitions between strategies.",
+    "outcome_pages": "HTML 3.1-3.3",
+    "duration_followup": "Pretest on day 1. A 60-minute study session, questionnaires and posttest on day 2.",
+    "delayed_retention": "no",
+    "transfer_test": "no",
+    "teacher_workflow_measured": "no",
+    "educational_context": "University laboratory learning",
+    "domain": "Human circulatory system/biology",
+    "central_claim": "Agent prompts and feedback support self-regulation and knowledge acquisition.",
+    "implemented_mechanism": "Rules select one of four pedagogical agents to prompt a study strategy and give feedback in response to learner actions or elapsed time.",
+    "grounding_actually_used": "MetaTutor identifies the strategy a learner uses and tracks progress towards study goals. The agents support planning, summarizing and monitoring progress in a fixed set of 47 pages.",
+    "evidence_observed": "Pretest and posttest scores and logs of strategy use.",
+    "warranted_conclusion": "Students who received both prompts and feedback had higher immediate knowledge gains. The comparison leaves the contributions of prompting, feedback and the rules that select the prompts unresolved.",
+    "claim_evidence_pages": "HTML 1.4, 2.1-2.5, 3.1-3.3",
+    "validity_limits": [
+      "The intervention changed prompts and feedback together.",
+      "The posttest followed a single learning session.",
+      "S169 includes 105 students and S061 analyzes 117. Participant overlap is possible. Its extent cannot be established from the papers."
+    ],
+    "grounding_pages": "HTML 1, 2.2",
+    "grounding_levels": {
+      "document_retrieval": 0,
+      "knowledge_graph": 0,
+      "ontology_semantic_web": 0,
+      "learner_model": 4,
+      "competency_outcome": 4
+    },
+    "assessment_findings": "yes",
+    "sample_source_pages": {
+      "setting": "HTML 2.1",
+      "human_sample": "HTML 2.1"
+    },
+    "finding_source_pages": {
+      "synthesis_outcome": "HTML 3.1-3.3",
+      "appraisal_principal_finding": "HTML 3.1"
+    },
+    "related_reports": "MetaTutor. S061 and S169 examine strategy prompts and feedback with the same teaching material, similar procedures and different sample sizes. S169 includes 105 students and S061 analyzes 117. Participant overlap is possible. Its extent cannot be established from the papers.",
+    "baseline_extraction_status": "new_ai_extraction_pending_author_check",
+    "human_verification_status": "assisted_follow_up_six_items"
   }
 ]

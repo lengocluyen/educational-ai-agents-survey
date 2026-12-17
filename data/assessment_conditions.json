@@ -1,8 +1,8 @@
 {
   "unit": "One assessment family, condition or time-point record, not an independent statistical effect. Shared-condition subscales are grouped.",
   "counting_rule": "Count distinct study_id values with at least one record where result_reported=yes for each condition. Categories overlap; records without identifiable separate results remain listed but do not enter coverage counts.",
-  "verification_status": "AI-assisted classification and targeted source-page review. Separate author verification is pending.",
-  "source_page_convention": "PDF page positions, including any cover page.",
+  "verification_status": "A reviewer checked the first 45 records against the articles on the second form. The fourth form covered the immediate knowledge assessment for S169. The paper did not specify the scorer or whether AI assistance was available during the assessment.",
+  "source_page_convention": "PDF page positions, including any cover page, or numbered sections for HTML.",
   "records": [
     {
       "outcome_id": "S002-O01",
@@ -684,6 +684,21 @@
       "finding_paraphrase": "Six of eight proposed adequate, data-based support with the avatar and three of eight in the click game.",
       "source_pdf_pages": "5-7",
       "interpretation_note": "The same raters assessed proposed measures and interpretations. Differences in cases and order remain.",
+      "transfer_administration": "not_identified",
+      "transfer_result_reported": "not_identified"
+    },
+    {
+      "outcome_id": "S169-O01",
+      "study_id": "S169",
+      "outcome_family": "Circulation knowledge multiple-choice test",
+      "condition": "reported assessment",
+      "result_reported": "yes",
+      "ai_availability": "not_reported",
+      "scoring_agent": "unspecified",
+      "timing_category": "immediate_or_end_course",
+      "finding_paraphrase": "Mean normalized knowledge gains were 0.39 (SD 0.16) with prompts and feedback and 0.10 (SD 0.19) in the control group, t(91.4) = 8.50, p < .01.",
+      "source_pdf_pages": "HTML 2.3, 2.5, 3.1",
+      "interpretation_note": "The posttest followed instruction and questionnaires on day 2. Scoring personnel and access to assistance were unspecified.",
       "transfer_administration": "not_identified",
       "transfer_result_reported": "not_identified"
     }

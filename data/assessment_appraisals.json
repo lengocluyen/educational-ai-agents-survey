@@ -62,7 +62,8 @@
       "value": "Supports a reported course-performance difference; does not isolate an agent effect or demonstrate retention",
       "source_pdf_pages": "4-5"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S003",
@@ -127,7 +128,8 @@
       "value": "Reported classroom association; no isolated agent effect or independent transfer test",
       "source_pdf_pages": "6,8-10"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S004",
@@ -192,7 +194,8 @@
       "value": "Deployment/interaction description only; do not treat mastery dashboard as demonstrated learning",
       "source_pdf_pages": "4-5"
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S013",
@@ -257,7 +260,8 @@
       "value": "Supports assessed writing performance; not evidence that skills persist without AI",
       "source_pdf_pages": "8-9"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S022",
@@ -322,7 +326,8 @@
       "value": "Reported positive findings require statistical clarification; no robust agent-specific causal magnitude",
       "source_pdf_pages": "14-17"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S026",
@@ -387,7 +392,8 @@
       "value": "Shows reported supported motor-performance findings; durable unaided learning cannot be inferred",
       "source_pdf_pages": "5-6"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S029",
@@ -452,7 +458,8 @@
       "value": "The reported randomized comparison supports better assisted programming products under the complete AI-CL package. It does not demonstrate unaided transfer, delayed retention, or an isolated agent-component effect",
       "source_pdf_pages": "9-12,17"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S030",
@@ -517,7 +524,8 @@
       "value": "Mixed immediate component evidence; does not show general superiority of multi-agent/embodied instruction",
       "source_pdf_pages": "6-8"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S034",
@@ -582,7 +590,8 @@
       "value": "Do not convert reported improvement language into confirmed learning evidence",
       "source_pdf_pages": "7-11"
     },
-    "assessment_findings": "unclear"
+    "assessment_findings": "unclear",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S043",
@@ -647,7 +656,8 @@
       "value": "Behavioral help-seeking finding only; learning effect undetermined",
       "source_pdf_pages": "4-5"
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S050",
@@ -712,7 +722,8 @@
       "value": "Association with course attainment; not a demonstrated mechanism-specific knowledge gain",
       "source_pdf_pages": "3-5"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S053",
@@ -750,7 +761,7 @@
       "source_pdf_pages": "9-10"
     },
     "comparator_suitability": {
-      "value": "Content-matched randomized comparison supports incremental adaptive-scaffolding test",
+      "value": "Randomized comparison of two advice conditions with similar content. Message selection, generation and timing changed together",
       "source_pdf_pages": "7-8"
     },
     "baseline_differences": {
@@ -777,7 +788,8 @@
       "value": "No detected additional knowledge gain, not equivalence; supports in-game scaffolding within study conditions",
       "source_pdf_pages": "9-10"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S060",
@@ -842,7 +854,8 @@
       "value": "Describes achievement among completers; neither retention effect nor causal agent benefit demonstrated",
       "source_pdf_pages": "5,7"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S061",
@@ -907,7 +920,8 @@
       "value": "Supports short-term advantage of scaffolded condition, with unequal exposure; not long-term SRL skill growth",
       "source_pdf_pages": "18,26-27"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S063",
@@ -972,7 +986,8 @@
       "value": "Mixed preliminary evidence; avoid asserting improved programming correctness or validated SRL skill",
       "source_pdf_pages": "8"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S064",
@@ -1037,7 +1052,8 @@
       "value": "Reported assessed performance advantage, not independently established learning gain without AI",
       "source_pdf_pages": "2-4"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S081",
@@ -1102,7 +1118,8 @@
       "value": "Preliminary comparative knowledge result; cannot credit unimplemented DRL or isolate multi-agent design",
       "source_pdf_pages": "10-11"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S082",
@@ -1167,7 +1184,8 @@
       "value": "System/path demonstration; no reported human learning finding",
       "source_pdf_pages": "8-9"
     },
-    "assessment_findings": "no"
+    "assessment_findings": "no",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S090",
@@ -1232,7 +1250,8 @@
       "value": "Documents delayed assessment, not proven durable agent benefit; do not equate engagement correlation with effect",
       "source_pdf_pages": "11-12"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S096",
@@ -1297,7 +1316,8 @@
       "value": "Appropriately targeted AI addition test yielded null reported knowledge contrasts; small N/carryover preclude equivalence",
       "source_pdf_pages": "11-14"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S097",
@@ -1362,7 +1382,8 @@
       "value": "Supports a reported advantage in AI-assisted collaborative product quality, not individual knowledge acquisition, retention or an isolated agent effect",
       "source_pdf_pages": "9-15"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S101",
@@ -1427,7 +1448,8 @@
       "value": "Improvement in automated scores during practice; causal and independent skill-validation claims remain limited",
       "source_pdf_pages": "10"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S108",
@@ -1492,7 +1514,8 @@
       "value": "No detected personality effect on posttest; message/learning associations are not mediation or causal proof",
       "source_pdf_pages": "12-14"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S118",
@@ -1557,7 +1580,8 @@
       "value": "Reported assessment findings, with major verification limits; not reliable evidence of 45% causal retention benefit",
       "source_pdf_pages": "8-11"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S125",
@@ -1622,7 +1646,8 @@
       "value": "Do not reinterpret predictive model performance as demonstrated human learning",
       "source_pdf_pages": "10-15"
     },
-    "assessment_findings": "unclear"
+    "assessment_findings": "unclear",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S126",
@@ -1687,7 +1712,8 @@
       "value": "Treat as human learning claim with unclear assessment finding, not confirmed effect",
       "source_pdf_pages": "6-7"
     },
-    "assessment_findings": "unclear"
+    "assessment_findings": "unclear",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S130",
@@ -1752,7 +1778,8 @@
       "value": "Mixed short-term additional benefit for some ideation dimensions; not broad knowledge or lasting creativity effect",
       "source_pdf_pages": "4-6"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S131",
@@ -1817,7 +1844,8 @@
       "value": "No detected knowledge increase on initial test; context-in-prompt improvement does not prove broad AI literacy gain",
       "source_pdf_pages": "5-7"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S132",
@@ -1882,7 +1910,8 @@
       "value": "Evidence for immediate AI-assisted rubric-defined essay performance in this cohort; does not establish durable unaided writing gains, direct SRL-process change, or superiority to an unconstrained chatbot",
       "source_pdf_pages": "11-13,15-16"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S140",
@@ -1940,14 +1969,15 @@
       "source_pdf_pages": "17"
     },
     "reporting_completeness": {
-      "value": "Means, standard deviations, confidence intervals and participation by task are provided. No independent posttest.",
-      "source_pdf_pages": "16-17"
+      "value": "Table 4 reports partial eta squared of .19. The reported F statistic and degrees of freedom give approximately .125 under the conventional partial eta squared formula. The descriptive scores are retained.",
+      "source_pdf_pages": "16-18"
     },
     "causal_interpretation": {
       "value": "Observed performance may reflect practice, task differences, feedback and other course activities.",
       "source_pdf_pages": "8, 16-17"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S144",
@@ -2012,7 +2042,8 @@
       "value": "The contrast supports an immediate difference between these tutor configurations. No passage-level comparison isolates the reason.",
       "source_pdf_pages": "4-5"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
   },
   {
     "study_id": "S160",
@@ -2046,7 +2077,7 @@
       "source_pdf_pages": "5-7"
     },
     "principal_finding": {
-      "value": "The mean proportion of correct test choices was 81.25% with the avatar and 30% in the click game. Six of eight students proposed adequate, data-based support with the avatar and three of eight in the click game. Students also rated motivation and usability.",
+      "value": "The mean proportion of correct test choices was 81.25% with the avatar and 30% in the click game. Six of eight students proposed adequate, data-based support with the avatar and three of eight in the click game. Students also rated motivation and usability. Students chose 1.25 tests on average with the avatar and 3.62 in the click game. Seven of eight found the correct tool with the avatar and all eight did so in the click game.",
       "source_pdf_pages": "6-7"
     },
     "comparator_suitability": {
@@ -2077,6 +2108,73 @@
       "value": "The comparison concerns decisions made during assisted practice. The two-week interval separated different tasks and was not a retention test.",
       "source_pdf_pages": "4-7"
     },
-    "assessment_findings": "yes"
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_review_accepted_finding_status_and_six_domains"
+  },
+  {
+    "study_id": "S169",
+    "classification_reason": "A randomized study reports gains on 30-item tests of circulation knowledge.",
+    "setting": {
+      "value": "Laboratory study at North American universities.",
+      "source_pdf_pages": "HTML 2.1"
+    },
+    "human_sample": {
+      "value": "The study included 105 undergraduates at North American universities. The prompt and feedback group had 58 students and the control group had 47.",
+      "source_pdf_pages": "HTML 2.1"
+    },
+    "intervention": {
+      "value": "Rules select one of four pedagogical agents to prompt a study strategy and give feedback in response to learner actions or elapsed time.",
+      "source_pdf_pages": "HTML 2.2"
+    },
+    "comparator": {
+      "value": "Students used the same material and could initiate strategies. The agent remained static and provided no prompts or feedback.",
+      "source_pdf_pages": "HTML 2.2"
+    },
+    "knowledge_skill_measure": {
+      "value": "30-item multiple-choice tests of the human circulatory system. The normalized change accounts for initial knowledge.",
+      "source_pdf_pages": "HTML 2.3, 2.5"
+    },
+    "ai_during_assessment": {
+      "value": "AI availability during the test was unspecified.",
+      "source_pdf_pages": "HTML 2.3"
+    },
+    "timing": {
+      "value": "Pretest on day 1 and posttest on day 2 after 60 minutes of learning and questionnaires.",
+      "source_pdf_pages": "HTML 2.3"
+    },
+    "principal_finding": {
+      "value": "Mean normalized knowledge gains were 0.39 (SD 0.16) with prompts and feedback and 0.10 (SD 0.19) in the control group, t(91.4) = 8.50, p < .01.",
+      "source_pdf_pages": "HTML 3.1"
+    },
+    "comparator_suitability": {
+      "value": "Random allocation and a common platform support comparison of the combined prompt and feedback condition.",
+      "source_pdf_pages": "HTML 2.1-2.2"
+    },
+    "baseline_differences": {
+      "value": "Normalized change uses each pretest score. Group baseline means are absent from the reported comparison.",
+      "source_pdf_pages": "HTML 2.5, 3.1"
+    },
+    "outcome_validity": {
+      "value": "The items cover the studied topic. The paper gives no evidence of transfer to another task.",
+      "source_pdf_pages": "HTML 2.3, 2.5, 3.1"
+    },
+    "assessment_independence": {
+      "value": "The posttest followed the study session. Scoring personnel and permitted assistance are unspecified.",
+      "source_pdf_pages": "HTML 2.3, 2.5"
+    },
+    "attrition": {
+      "value": "The group sizes total 105. The paper gives no separate account of recruitment losses or missing tests.",
+      "source_pdf_pages": "HTML 2.1, 3.1"
+    },
+    "reporting_completeness": {
+      "value": "Group gains, standard deviations and the test statistic are available. Raw pretest and posttest means by group are absent.",
+      "source_pdf_pages": "HTML 3.1"
+    },
+    "causal_interpretation": {
+      "value": "Students who received both prompts and feedback had higher immediate knowledge gains. The comparison leaves the contributions of prompting, feedback and the rules that select the prompts unresolved.",
+      "source_pdf_pages": "HTML 2.1-2.3, 3.1"
+    },
+    "assessment_findings": "yes",
+    "appraisal_review_status": "assisted_follow_up_accepted_six_domains_together"
   }
 ]

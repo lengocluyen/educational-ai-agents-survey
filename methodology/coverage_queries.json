@@ -1,0 +1,51 @@
+{
+  "purpose": "Exploratory coverage check of the vocabulary used to locate studies of adaptive selection and feedback. Results remain separate from the primary selection.",
+  "endpoint": "https://api.openalex.org/works",
+  "timezone": "UTC",
+  "queries": [
+    {
+      "query": "A",
+      "executed_utc": "2026-12-15T21:03:08.164771+00:00",
+      "request_url": "https://api.openalex.org/works?filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-06-30%2Ctitle.search%3A%28%22adaptive+task+selection%22+OR+%22adaptive+problem+selection%22+OR+%22adaptive+example+selection%22+OR+%22adaptive+scaffolding%22+OR+%22adaptive+exercise+selection%22+OR+%22adaptive+sequencing%22+OR+%22adaptive+feedback%22%29+AND+%28%22tutor%22+OR+%22tutoring%22+OR+%22intelligent+tutoring%22+OR+%22knowledge+tracing%22+OR+%22learner+model%22+OR+%22student+model%22%29&sort=publication_date%3Aasc&per_page=100&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Clanguage%2Ctype%2Copen_access%2Cabstract_inverted_index",
+      "request_parameters": {
+        "filter": "from_publication_date:2019-01-01,to_publication_date:2026-06-30,title.search:(\"adaptive task selection\" OR \"adaptive problem selection\" OR \"adaptive example selection\" OR \"adaptive scaffolding\" OR \"adaptive exercise selection\" OR \"adaptive sequencing\" OR \"adaptive feedback\") AND (\"tutor\" OR \"tutoring\" OR \"intelligent tutoring\" OR \"knowledge tracing\" OR \"learner model\" OR \"student model\")",
+        "sort": "publication_date:asc",
+        "per_page": 100,
+        "page": 1,
+        "select": "id,doi,title,publication_date,language,type,open_access,abstract_inverted_index"
+      },
+      "total_hits": 12,
+      "pagination": "All positions returned on page 1."
+    },
+    {
+      "query": "B",
+      "executed_utc": "2026-12-15T21:03:50.813918+00:00",
+      "request_url": "https://api.openalex.org/works?filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-06-30%2Ctitle.search%3A%28%22knowledge+tracing%22+OR+%22student+model%22+OR+%22learner+model%22+OR+%22learner+modeling%22+OR+%22learner+modelling%22%29+AND+%28%22learning+gain%22+OR+%22learning+gains%22+OR+%22learning+outcome%22+OR+%22learning+outcomes%22+OR+%22adaptive+practice%22+OR+%22problem+selection%22+OR+%22task+selection%22+OR+%22exercise+selection%22+OR+%22student+performance%22+OR+%22adaptive+tutoring%22+OR+%22controlled+trial%22%29&sort=publication_date%3Aasc&per_page=100&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Clanguage%2Ctype%2Copen_access%2Cabstract_inverted_index",
+      "request_parameters": {
+        "filter": "from_publication_date:2019-01-01,to_publication_date:2026-06-30,title.search:(\"knowledge tracing\" OR \"student model\" OR \"learner model\" OR \"learner modeling\" OR \"learner modelling\") AND (\"learning gain\" OR \"learning gains\" OR \"learning outcome\" OR \"learning outcomes\" OR \"adaptive practice\" OR \"problem selection\" OR \"task selection\" OR \"exercise selection\" OR \"student performance\" OR \"adaptive tutoring\" OR \"controlled trial\")",
+        "sort": "publication_date:asc",
+        "per_page": 100,
+        "page": 1,
+        "select": "id,doi,title,publication_date,language,type,open_access,abstract_inverted_index"
+      },
+      "total_hits": 22,
+      "pagination": "All positions returned on page 1."
+    },
+    {
+      "query": "C",
+      "executed_utc": "2026-12-15T21:03:58.331077+00:00",
+      "request_url": "https://api.openalex.org/works?filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-06-30%2Ctitle.search%3A%28%22rubric%22+OR+%22competency+model%22+OR+%22competency-based%22%29+AND+%28%22intelligent+tutoring+system%22+OR+%22adaptive+tutoring%22+OR+%22adaptive+feedback%22+OR+%22automated+feedback%22+OR+%22AI+tutor%22%29&sort=publication_date%3Aasc&per_page=100&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Clanguage%2Ctype%2Copen_access%2Cabstract_inverted_index",
+      "request_parameters": {
+        "filter": "from_publication_date:2019-01-01,to_publication_date:2026-06-30,title.search:(\"rubric\" OR \"competency model\" OR \"competency-based\") AND (\"intelligent tutoring system\" OR \"adaptive tutoring\" OR \"adaptive feedback\" OR \"automated feedback\" OR \"AI tutor\")",
+        "sort": "publication_date:asc",
+        "per_page": 100,
+        "page": 1,
+        "select": "id,doi,title,publication_date,language,type,open_access,abstract_inverted_index"
+      },
+      "total_hits": 4,
+      "pagination": "All positions returned on page 1."
+    }
+  ],
+  "unit": "Search position. No abstract text redistributed. The two versions B08 and B12 have distinct identifiers.",
+  "basis": "AI-assisted screening. All returned rows retained. Each result describes the evidence inspected. No formal independent agreement measured."
+}

@@ -8921,7 +8921,7 @@
   },
   {
     "study_id": "S117",
-    "source_pages_checked": "2-5",
+    "source_pages_checked": "1-7, 9-10",
     "coverage": "targeted_fulltext_sections_checked",
     "implementation_status": "implemented_as_reported",
     "implementation_evidence": {
@@ -8994,7 +8994,7 @@
       "note": "Coding-tutor demo with simulated learners; education level of an actual learner population is not specified."
     },
     "residual_uncertainties": [
-      "Targets in the evaluation-protocol section must not be interpreted as achieved measurements."
+      "Calibration is measured in simulation. The comparison varies multiple types of support together."
     ]
   },
   {
@@ -11838,9 +11838,9 @@
       "note": "No specific use identified in the system description."
     },
     "learner_state": {
-      "value": "not_documented",
-      "pages": "4-11",
-      "note": "No specific use identified in the system description."
+      "value": "yes",
+      "pages": "4-5, 7",
+      "note": "The study planner specifies a perceived learner level as an input. Derived architecture consistency edit following review of the learner model."
     },
     "planning": {
       "value": "yes",
@@ -11858,9 +11858,9 @@
       "note": "A local coordinator plans responses and assigns course questions, summaries and quizzes to services. Indexed course resources supply material for explanations and quizzes."
     },
     "learner_state_origin": {
-      "value": "not_applicable",
-      "pages": "4-11",
-      "note": "Indexed course resources supply material for explanations and quizzes."
+      "value": "unclear",
+      "pages": "4-5, 7",
+      "note": "The source does not establish whether the recorded level came from observed or simulated learners."
     },
     "intended_educational_purpose": {
       "value": "Information technology courses",
@@ -12680,86 +12680,6 @@
     }
   },
   {
-    "study_id": "S165",
-    "source_pages_checked": "4, 9-13",
-    "coverage": "targeted_fulltext_sections_checked",
-    "implementation_status": "mixed_prototype_and_proposal",
-    "implementation_evidence": {
-      "pages": "4, 9-13",
-      "note": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear."
-    },
-    "residual_uncertainties": [
-      "The first survey received only 28 responses from 266 invited students",
-      "The lecturer reviewed a mock-up",
-      "Changes in teaching and time saved were not measured"
-    ],
-    "dialogue": {
-      "value": "yes",
-      "pages": "4, 9-13",
-      "note": "Eva collects course feedback in dialogue and asks individual follow-up questions."
-    },
-    "retrieval": {
-      "value": "not_documented",
-      "pages": "4, 9-13",
-      "note": "Instructors provide course-specific questions. No external document search is described."
-    },
-    "structured_domain_knowledge": {
-      "value": "not_documented",
-      "pages": "4, 9-13",
-      "note": "The course survey lacks an explicit model of subject relations."
-    },
-    "learner_state": {
-      "value": "unclear",
-      "pages": "4, 9-13",
-      "note": "Individual follow-up is reported but the paper does not explain how responses are retained or represented."
-    },
-    "planning": {
-      "value": "not_documented",
-      "pages": "4, 9-13",
-      "note": "The paper describes survey delivery without an explicit planning mechanism."
-    },
-    "external_tool_use": {
-      "value": "not_documented",
-      "pages": "4, 9-13",
-      "note": "A mock-up shows login and reporting features without a documented agent call to external services."
-    },
-    "multi_agent_coordination": {
-      "value": "not_documented",
-      "pages": "4, 9-13",
-      "note": "One evaluation bot interacts with participants."
-    },
-    "learner_state_origin": {
-      "value": "unclear",
-      "pages": "4, 9-13",
-      "note": "Individual follow-up is reported but the paper does not explain how responses are retained or represented."
-    },
-    "intended_educational_purpose": {
-      "value": "Collect student comments during a course and help instructors review proposed changes.",
-      "pages": "4, 9-13",
-      "note": "Eva asks individual follow-up questions in a course evaluation and allows students to comment on teaching changes. The implementation of question selection is unclear."
-    },
-    "facing": {
-      "value": "both",
-      "pages": "4, 9-13",
-      "note": "Collect student comments during a course and help instructors review proposed changes."
-    },
-    "educational_level": {
-      "value": "higher",
-      "pages": "4, 9-13",
-      "note": "University course evaluation in business education"
-    },
-    "domain": {
-      "value": "University course evaluation in business education",
-      "pages": "4, 9-13",
-      "note": "Collect student comments during a course and help instructors review proposed changes."
-    },
-    "assessment_setting": {
-      "value": "classroom_course",
-      "pages": "4, 9-13",
-      "note": "The authors surveyed students and interviewed the lecturer after a course evaluation."
-    }
-  },
-  {
     "study_id": "S166",
     "source_pages_checked": "3-9",
     "coverage": "targeted_fulltext_sections_checked",
@@ -12837,5 +12757,243 @@
       "pages": "3-9",
       "note": "The prototype illustrates a response to a question about Arduino and LabVIEW."
     }
+  },
+  {
+    "study_id": "S167",
+    "source_pages_checked": "1, 3-13",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "4-8",
+      "note": "ADVENTURE selects the next exercise from the submitted program, concept links and prior work (pp. 4-6)."
+    },
+    "residual_uncertainties": [
+      "Allocation was balanced by year without reported randomization.",
+      "Students worked on different exercises.",
+      "The comparison changes several operations at once."
+    ],
+    "dialogue": {
+      "value": "yes",
+      "pages": "4-6",
+      "note": "Responses to code submissions use prior exchanges through a history-aware prompt."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "4-6",
+      "note": "Vector search selects exercise nodes."
+    },
+    "structured_domain_knowledge": {
+      "value": "yes",
+      "pages": "4-6",
+      "note": "The graph represents relationships between questions."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "4-6",
+      "note": "Skill and item ratings change after submissions."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "4-6",
+      "note": "The adaptive mode updates the sequence of exercises by matching difficulty and learner skill after each submission."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "4-6",
+      "note": "The system calls a vector store and runs unit tests."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "4-6",
+      "note": "Three software modes are described without coordinated agents."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "5-8",
+      "note": "Ratings use submissions by enrolled students."
+    },
+    "intended_educational_purpose": {
+      "value": "Guide programming practice",
+      "pages": "4-6",
+      "note": "ADVENTURE selects the next exercise from the submitted program, concept links and prior work (pp. 4-6)."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "4-6",
+      "note": "Students receive feedback and recommendations."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "6-7",
+      "note": "Undergraduate students."
+    },
+    "domain": {
+      "value": "Computer programming",
+      "pages": "4-6",
+      "note": "Exercises in programming languages."
+    },
+    "assessment_setting": {
+      "value": "mixed",
+      "pages": "7-10",
+      "note": "Practice sessions, feedback surveys and recommendation logs."
+    }
+  },
+  {
+    "study_id": "S168",
+    "source_pages_checked": "Sections 1.5-1.7",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "mixed_prototype_and_proposal",
+    "implementation_evidence": {
+      "pages": "Sections 1.5.2-1.5.3",
+      "note": "The proposed agent selects portfolio documents and prepares an assessment for the instructor. The pilot uses a fine-tuned language model to identify possible causes of learning obstacles."
+    },
+    "residual_uncertainties": [
+      "The number of students and the number of events per student are unspecified.",
+      "The model used portfolio documents and instructors could observe the classroom directly.",
+      "The study gives no independent reference diagnosis or agreement measure for individual events."
+    ],
+    "dialogue": {
+      "value": "unclear",
+      "pages": "Section 1.5.2",
+      "note": "The proposed assistant responds to requests for assessment. A conversational exchange is unspecified."
+    },
+    "retrieval": {
+      "value": "yes",
+      "pages": "Sections 1.5.2-1.5.3",
+      "note": "The pilot selects relevant documents within each portfolio folder. Search across the learning platform and external sources belongs to the proposed framework."
+    },
+    "structured_domain_knowledge": {
+      "value": "unclear",
+      "pages": "Section 1.5.2",
+      "note": "The proposed system lists a course information source (CRIM) without describing its concepts or relations."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "Section 1.5.3, Fig. 1.3",
+      "note": "The model assigns confidence scores to possible causes of a learning obstacle."
+    },
+    "planning": {
+      "value": "yes",
+      "pages": "Section 1.5.2",
+      "note": "The proposed agent divides assessment requests into smaller steps. The pilot does not test this function."
+    },
+    "external_tool_use": {
+      "value": "yes",
+      "pages": "Section 1.5.2",
+      "note": "The proposed agent can call an external search service. The pilot uses prepared folders."
+    },
+    "multi_agent_coordination": {
+      "value": "not_documented",
+      "pages": "Section 1.5.2",
+      "note": "The framework describes one assessment agent."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "Section 1.5.3",
+      "note": "The researchers collected course records and logs over a semester."
+    },
+    "intended_educational_purpose": {
+      "value": "Support instructor assessment of learning obstacles",
+      "pages": "Sections 1.5.2-1.5.3",
+      "note": "The proposed agent selects portfolio documents and prepares an assessment for the instructor. The pilot uses a fine-tuned language model to identify possible causes of learning obstacles."
+    },
+    "facing": {
+      "value": "teacher",
+      "pages": "Sections 1.5.2-1.5.3",
+      "note": "The instructor receives an assessment of the learning process."
+    },
+    "educational_level": {
+      "value": "unspecified",
+      "pages": "Section 1.5.3",
+      "note": "The chapter names the course without specifying the level of the students."
+    },
+    "domain": {
+      "value": "Operating systems",
+      "pages": "Section 1.5.3",
+      "note": "The author describes a course in information operating systems."
+    },
+    "assessment_setting": {
+      "value": "technical_benchmark",
+      "pages": "Section 1.5.3, Fig. 1.3",
+      "note": "The pilot compares estimated causes using course records and instructor observations."
+    }
+  },
+  {
+    "study_id": "S169",
+    "source_pages_checked": "HTML 1-1.4, 2.1-2.5, 3.1-3.3",
+    "coverage": "targeted_fulltext_sections_checked",
+    "implementation_status": "implemented_as_reported",
+    "implementation_evidence": {
+      "pages": "HTML 2.1-2.3",
+      "note": "Rules select one of four pedagogical agents to prompt a study strategy and give feedback in response to learner actions or elapsed time."
+    },
+    "dialogue": {
+      "value": "yes",
+      "pages": "HTML 1, 2.2",
+      "note": "Agents prompt learners to use a strategy and give feedback on their response."
+    },
+    "retrieval": {
+      "value": "not_documented",
+      "pages": "HTML 2.2",
+      "note": "Learners choose pages from an embedded table of contents. The system does not describe selecting external resources."
+    },
+    "structured_domain_knowledge": {
+      "value": "not_documented",
+      "pages": "HTML 2.2",
+      "note": "The paper describes diagrams and text without specifying a formal model of biological concepts."
+    },
+    "learner_state": {
+      "value": "yes",
+      "pages": "HTML 1, 2.2",
+      "note": "The system detects individual strategy use and tracks progress towards goals."
+    },
+    "planning": {
+      "value": "not_documented",
+      "pages": "HTML 2.2",
+      "note": "An agent supports the learner in planning. No agent-generated sequence of activities is specified."
+    },
+    "external_tool_use": {
+      "value": "not_documented",
+      "pages": "HTML 2.2",
+      "note": "The strategy palette and timer are built into MetaTutor."
+    },
+    "multi_agent_coordination": {
+      "value": "yes",
+      "pages": "HTML 2.2",
+      "note": "Production rules select among four agents for navigation, planning, study strategies and monitoring."
+    },
+    "learner_state_origin": {
+      "value": "real_learner",
+      "pages": "HTML 2.1-2.3",
+      "note": "Rules respond to student actions during learning."
+    },
+    "intended_educational_purpose": {
+      "value": "Scaffold self-regulated learning in hypermedia instruction",
+      "pages": "HTML 1, 2.2",
+      "note": "Support self-regulated learning through strategy prompts and feedback during study of the human circulatory system."
+    },
+    "facing": {
+      "value": "learner",
+      "pages": "HTML 2.2",
+      "note": "Students receive prompts and feedback."
+    },
+    "educational_level": {
+      "value": "higher",
+      "pages": "HTML 2.1",
+      "note": "North American undergraduates."
+    },
+    "domain": {
+      "value": "Human circulatory system",
+      "pages": "HTML 2.2",
+      "note": "Students study human circulation through text and diagrams."
+    },
+    "assessment_setting": {
+      "value": "laboratory_human",
+      "pages": "HTML 2.1-2.3",
+      "note": "Two-day laboratory study."
+    },
+    "residual_uncertainties": [
+      "S169 includes 105 students and S061 analyzes 117. Participant overlap is possible. Its extent cannot be established from the papers."
+    ]
   }
 ]

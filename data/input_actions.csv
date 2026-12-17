@@ -1,0 +1,189 @@
+﻿definition,study_id,mechanism,selected_action,active,test_anywhere,test_on_action,component_on_action,instructional,coordination
+survey,S008,document_retrieval,Recommend the next steps in physics,1,0,0,0,1,yes
+survey,S008,knowledge_graph,Recommend the next steps in physics,1,1,1,1,1,yes
+survey,S008,learner_model,Recommend the next steps in physics,1,0,0,0,1,yes
+survey,S011,competency_outcome,Allow a simulated tutoring action,1,0,0,0,1,not_documented
+survey,S011,knowledge_graph,Allow a simulated tutoring action,1,1,0,0,1,not_documented
+survey,S011,learner_model,Allow a simulated tutoring action,1,0,0,0,1,not_documented
+survey,S013,document_retrieval,Recommend related literary material,1,0,0,0,1,not_documented
+survey,S013,knowledge_graph,Recommend related literary material,1,1,0,0,1,not_documented
+survey,S013,ontology_semantic_web,Recommend related literary material,1,0,0,0,1,not_documented
+survey,S019,competency_outcome,Select support or advance a learner,1,0,0,0,1,yes
+survey,S019,learner_model,Select support or advance a learner,1,0,0,0,1,yes
+survey,S020,competency_outcome,Validate a coding question,1,1,1,0,1,yes
+survey,S020,document_retrieval,Validate a coding question,1,0,0,0,1,yes
+survey,S024,competency_outcome,Choose feedback for a student,1,1,1,0,1,not_documented
+survey,S024,learner_model,Choose feedback for a student,1,0,0,0,1,not_documented
+survey,S027,competency_outcome,Generate a practice quiz,1,1,1,0,1,yes
+survey,S027,document_retrieval,Generate a practice quiz,1,1,0,0,1,yes
+survey,S027,learner_model,Generate a practice quiz,1,0,0,0,1,yes
+survey,S031,competency_outcome,Simulate a learner making an error,1,0,0,0,0,yes
+survey,S031,learner_model,Simulate a learner making an error,1,1,1,1,0,yes
+survey,S032,competency_outcome,Assign a mark to a dental answer,1,1,1,0,1,yes
+survey,S032,document_retrieval,Assign a mark to a dental answer,1,1,1,1,1,yes
+survey,S034,document_retrieval,Match course concepts to teaching material,1,1,1,0,1,not_documented
+survey,S034,knowledge_graph,Match course concepts to teaching material,1,0,0,0,1,not_documented
+survey,S034,ontology_semantic_web,Match course concepts to teaching material,1,0,0,0,1,not_documented
+survey,S038,competency_outcome,Prepare content for a learning session,1,1,1,0,1,yes
+survey,S038,document_retrieval,Prepare content for a learning session,1,0,0,0,1,yes
+survey,S038,learner_model,Prepare content for a learning session,1,0,0,0,1,yes
+survey,S046,competency_outcome,Prepare a curriculum-aligned lesson,1,0,0,0,1,unclear
+survey,S046,document_retrieval,Prepare a curriculum-aligned lesson,1,0,0,0,1,unclear
+survey,S054,competency_outcome,Evaluate a movement against a style,1,0,0,0,1,not_documented
+survey,S054,document_retrieval,Evaluate a movement against a style,1,0,0,0,1,not_documented
+survey,S054,knowledge_graph,Evaluate a movement against a style,1,0,0,0,1,not_documented
+survey,S055,knowledge_graph,Update a simulated student's knowledge,1,0,0,0,0,yes
+survey,S055,learner_model,Update a simulated student's knowledge,1,0,0,0,0,yes
+survey,S067,competency_outcome,Recommend practice on weak topics,1,1,0,0,1,unclear
+survey,S067,document_retrieval,Recommend practice on weak topics,1,0,0,0,1,unclear
+survey,S067,knowledge_graph,Recommend practice on weak topics,1,0,0,0,1,unclear
+survey,S067,learner_model,Recommend practice on weak topics,1,0,0,0,1,unclear
+survey,S068,competency_outcome,Select a diagnostic item,1,0,0,0,1,not_documented
+survey,S068,knowledge_graph,Select a diagnostic item,1,0,0,0,1,not_documented
+survey,S068,learner_model,Select a diagnostic item,1,1,0,0,1,not_documented
+survey,S077,competency_outcome,Choose a discussion intervention,1,0,0,0,1,yes
+survey,S077,document_retrieval,Choose a discussion intervention,1,0,0,0,1,yes
+survey,S077,knowledge_graph,Choose a discussion intervention,1,0,0,0,1,yes
+survey,S077,learner_model,Choose a discussion intervention,1,1,0,0,1,yes
+survey,S078,document_retrieval,Generate a simulated student's reply,1,0,0,0,1,yes
+survey,S078,learner_model,Generate a simulated student's reply,1,1,0,0,1,yes
+survey,S080,competency_outcome,Classify a tutor response,1,1,1,0,0,yes
+survey,S080,learner_model,Classify a tutor response,1,0,0,0,0,yes
+survey,S082,competency_outcome,Plan a thinking-skills exercise,1,0,0,0,1,not_documented
+survey,S082,learner_model,Plan a thinking-skills exercise,1,0,0,0,1,not_documented
+survey,S086,document_retrieval,Select books for a student,1,1,0,0,1,yes
+survey,S086,learner_model,Select books for a student,1,0,0,0,1,yes
+survey,S101,competency_outcome,Recommend presentation practice,1,1,0,0,1,not_documented
+survey,S101,learner_model,Recommend presentation practice,1,0,0,0,1,not_documented
+survey,S112,competency_outcome,Choose a hint or move to the next stage,1,0,0,0,1,yes
+survey,S112,learner_model,Choose a hint or move to the next stage,1,0,0,0,1,yes
+survey,S114,competency_outcome,Generate a question for a learning goal,1,0,0,0,1,yes
+survey,S114,document_retrieval,Generate a question for a learning goal,1,0,0,0,1,yes
+survey,S114,knowledge_graph,Generate a question for a learning goal,1,0,0,0,1,yes
+survey,S117,competency_outcome,Choose a programming exercise,1,0,0,0,1,yes
+survey,S117,document_retrieval,Choose a programming exercise,1,1,1,0,1,yes
+survey,S117,knowledge_graph,Choose a programming exercise,1,0,0,0,1,yes
+survey,S117,learner_model,Choose a programming exercise,1,1,0,0,1,yes
+survey,S124,document_retrieval,Explain a glossary term,1,0,0,0,1,unclear
+survey,S124,ontology_semantic_web,Explain a glossary term,1,0,0,0,1,unclear
+survey,S126,competency_outcome,Prepare a personalized lesson plan,1,0,0,0,1,yes
+survey,S126,document_retrieval,Prepare a personalized lesson plan,1,0,0,0,1,yes
+survey,S126,knowledge_graph,Prepare a personalized lesson plan,1,1,1,1,1,yes
+survey,S126,learner_model,Prepare a personalized lesson plan,1,0,0,0,1,yes
+survey,S127,knowledge_graph,Select a learning path,1,1,0,0,1,yes
+survey,S127,learner_model,Select a learning path,1,1,0,0,1,yes
+survey,S134,competency_outcome,Rank passages for a course question,1,0,0,0,1,yes
+survey,S134,document_retrieval,Rank passages for a course question,1,1,1,1,1,yes
+survey,S134,learner_model,Rank passages for a course question,1,0,0,0,1,yes
+survey,S135,document_retrieval,Select evidence for a course answer,1,0,0,0,1,not_documented
+survey,S135,knowledge_graph,Select evidence for a course answer,1,1,0,0,1,not_documented
+survey,S135,ontology_semantic_web,Select evidence for a course answer,1,0,0,0,1,not_documented
+survey,S136,competency_outcome,Mark a course submission,1,1,1,0,1,not_documented
+survey,S136,document_retrieval,Mark a course submission,1,0,0,0,1,not_documented
+survey,S137,competency_outcome,Recommend review material after grading,1,1,0,0,1,yes
+survey,S137,document_retrieval,Recommend review material after grading,1,0,0,0,1,yes
+survey,S137,learner_model,Recommend review material after grading,1,0,0,0,1,yes
+survey,S140,competency_outcome,Provide assignment feedback,1,0,0,0,1,not_documented
+survey,S140,document_retrieval,Provide assignment feedback,1,0,0,0,1,not_documented
+survey,S144,document_retrieval,Choose passages to answer a finance question,1,0,0,0,1,not_documented
+survey,S144,knowledge_graph,Choose passages to answer a finance question,1,1,0,0,1,not_documented
+survey,S145,document_retrieval,Select evidence for an answer,1,1,0,0,1,not_documented
+survey,S145,knowledge_graph,Select evidence for an answer,1,1,0,0,1,not_documented
+survey,S145,ontology_semantic_web,Select evidence for an answer,1,0,0,0,1,not_documented
+survey,S155,competency_outcome,Guide a physics solution,1,0,0,0,1,yes
+survey,S155,document_retrieval,Guide a physics solution,1,0,0,0,1,yes
+survey,S155,knowledge_graph,Guide a physics solution,1,0,0,0,1,yes
+survey,S156,competency_outcome,Retrieve material for a lesson,1,0,0,0,1,yes
+survey,S156,document_retrieval,Retrieve material for a lesson,1,1,0,0,1,yes
+survey,S163,competency_outcome,Sequence language activities,1,0,0,0,1,yes
+survey,S163,document_retrieval,Sequence language activities,1,1,0,0,1,yes
+survey,S163,learner_model,Sequence language activities,1,0,0,0,1,yes
+actor,S011,knowledge_graph,Decide whether a concept can be taught,1,1,0,0,1,not_documented
+actor,S011,learner_model,Decide whether a concept can be taught,1,0,0,0,1,not_documented
+actor,S011,competency_outcome,Decide whether a concept can be taught,1,0,0,0,1,not_documented
+actor,S013,document_retrieval,Rank related literary materials,1,0,0,0,1,not_documented
+actor,S013,knowledge_graph,Rank related literary materials,1,1,0,0,1,not_documented
+actor,S013,ontology_semantic_web,Rank related literary materials,1,0,0,0,1,not_documented
+actor,S019,learner_model,Decide whether to advance,1,0,0,0,1,yes
+actor,S019,competency_outcome,Decide whether to advance,1,0,0,0,1,yes
+actor,S020,document_retrieval,Draft a coding question,1,0,0,0,1,yes
+actor,S020,competency_outcome,Draft a coding question,1,1,0,0,1,yes
+actor,S024,learner_model,Choose formative feedback,1,0,0,0,1,not_documented
+actor,S024,competency_outcome,Choose formative feedback,1,1,1,0,1,not_documented
+actor,S027,document_retrieval,Write an adaptive quiz item,1,1,0,0,1,yes
+actor,S027,learner_model,Write an adaptive quiz item,1,0,0,0,1,yes
+actor,S027,competency_outcome,Write an adaptive quiz item,1,1,1,0,1,yes
+actor,S031,learner_model,Set the simulated learner's next directive,1,1,0,0,0,yes
+actor,S031,competency_outcome,Set the simulated learner's next directive,1,0,0,0,0,yes
+actor,S032,document_retrieval,Assign a rubric score to the response,1,1,1,1,1,yes
+actor,S032,competency_outcome,Assign a rubric score to the response,1,1,1,0,1,yes
+actor,S034,document_retrieval,Match a course concept to teaching materials,1,1,1,0,1,not_documented
+actor,S034,knowledge_graph,Match a course concept to teaching materials,1,0,0,0,1,not_documented
+actor,S034,ontology_semantic_web,Match a course concept to teaching materials,1,0,0,0,1,not_documented
+actor,S038,document_retrieval,Outline a learning session,1,0,0,0,1,yes
+actor,S038,learner_model,Outline a learning session,1,0,0,0,1,yes
+actor,S038,competency_outcome,Outline a learning session,1,1,0,0,1,yes
+actor,S045,document_retrieval,Select curriculum documents,1,0,0,0,1,unclear
+actor,S045,learner_model,Select curriculum documents,1,0,0,0,1,unclear
+actor,S045,competency_outcome,Select curriculum documents,1,0,0,0,1,unclear
+actor,S046,document_retrieval,Select curriculum content for the requested lesson,1,0,0,0,1,unclear
+actor,S046,competency_outcome,Select curriculum content for the requested lesson,1,0,0,0,1,unclear
+actor,S054,document_retrieval,Select the style rule applicable to a movement,1,0,0,0,1,not_documented
+actor,S054,knowledge_graph,Select the style rule applicable to a movement,1,0,0,0,1,not_documented
+actor,S054,competency_outcome,Select the style rule applicable to a movement,1,0,0,0,1,not_documented
+actor,S055,knowledge_graph,Update mastery at a concept node,1,0,0,0,0,yes
+actor,S055,learner_model,Update mastery at a concept node,1,0,0,0,0,yes
+actor,S068,document_retrieval,Select a diagnostic item,1,0,0,0,1,not_documented
+actor,S068,knowledge_graph,Select a diagnostic item,1,0,0,0,1,not_documented
+actor,S068,learner_model,Select a diagnostic item,1,1,0,0,1,not_documented
+actor,S068,competency_outcome,Select a diagnostic item,1,0,0,0,1,not_documented
+actor,S077,document_retrieval,Compose a discussion intervention,1,0,0,0,1,yes
+actor,S077,knowledge_graph,Compose a discussion intervention,1,0,0,0,1,yes
+actor,S077,learner_model,Compose a discussion intervention,1,1,0,0,1,yes
+actor,S077,competency_outcome,Compose a discussion intervention,1,0,0,0,1,yes
+actor,S078,document_retrieval,Retrieve a pattern for a simulated reply,1,0,0,0,1,yes
+actor,S078,learner_model,Retrieve a pattern for a simulated reply,1,1,0,0,1,yes
+actor,S080,learner_model,Assign mistake and guidance labels,1,0,0,0,0,yes
+actor,S080,competency_outcome,Assign mistake and guidance labels,1,1,1,0,0,yes
+actor,S082,learner_model,Select a thinking routine,1,0,0,0,1,not_documented
+actor,S082,competency_outcome,Select a thinking routine,1,0,0,0,1,not_documented
+actor,S086,document_retrieval,Predict candidate books,1,1,1,0,1,yes
+actor,S086,learner_model,Predict candidate books,1,0,0,0,1,yes
+actor,S101,learner_model,Recommend presentation practice,1,0,0,0,1,not_documented
+actor,S101,competency_outcome,Recommend presentation practice,1,1,0,0,1,not_documented
+actor,S112,learner_model,Decide whether to hint or advance,1,0,0,0,1,yes
+actor,S112,competency_outcome,Decide whether to hint or advance,1,0,0,0,1,yes
+actor,S114,document_retrieval,Select a conceptual path from a learning goal,1,0,0,0,1,yes
+actor,S114,knowledge_graph,Select a conceptual path from a learning goal,1,0,0,0,1,yes
+actor,S114,competency_outcome,Select a conceptual path from a learning goal,1,0,0,0,1,yes
+actor,S117,document_retrieval,Choose programming exercises,1,1,1,0,1,yes
+actor,S117,knowledge_graph,Choose programming exercises,1,0,0,0,1,yes
+actor,S117,learner_model,Choose programming exercises,1,1,0,0,1,yes
+actor,S117,competency_outcome,Choose programming exercises,1,0,0,0,1,yes
+actor,S124,document_retrieval,Select a glossary entry with its class relations,1,0,0,0,1,unclear
+actor,S124,ontology_semantic_web,Select a glossary entry with its class relations,1,0,0,0,1,unclear
+actor,S127,knowledge_graph,Update the knowledge graph,1,1,1,0,1,yes
+actor,S127,learner_model,Update the knowledge graph,1,1,0,0,1,yes
+actor,S134,document_retrieval,Reorder candidate course passages,1,1,1,1,1,yes
+actor,S134,learner_model,Reorder candidate course passages,1,0,0,0,1,yes
+actor,S134,competency_outcome,Reorder candidate course passages,1,0,0,0,1,yes
+actor,S135,document_retrieval,Select evidence for a course answer,1,0,0,0,1,not_documented
+actor,S135,knowledge_graph,Select evidence for a course answer,1,1,0,0,1,not_documented
+actor,S135,ontology_semantic_web,Select evidence for a course answer,1,0,0,0,1,not_documented
+actor,S136,document_retrieval,Score submitted coursework,1,0,0,0,1,not_documented
+actor,S136,competency_outcome,Score submitted coursework,1,1,1,0,1,not_documented
+actor,S140,document_retrieval,Draft corrective programming feedback,1,0,0,0,1,not_documented
+actor,S140,competency_outcome,Draft corrective programming feedback,1,0,0,0,1,not_documented
+actor,S144,document_retrieval,Expand the passage set,1,0,0,0,1,not_documented
+actor,S144,knowledge_graph,Expand the passage set,1,1,0,0,1,not_documented
+actor,S145,document_retrieval,Select supporting evidence by entity type,1,1,0,0,1,not_documented
+actor,S145,knowledge_graph,Select supporting evidence by entity type,1,1,0,0,1,not_documented
+actor,S145,ontology_semantic_web,Select supporting evidence by entity type,1,0,0,0,1,not_documented
+actor,S155,document_retrieval,Plan a syllabus-constrained physics solution,1,0,0,0,1,yes
+actor,S155,knowledge_graph,Plan a syllabus-constrained physics solution,1,0,0,0,1,yes
+actor,S155,competency_outcome,Plan a syllabus-constrained physics solution,1,0,0,0,1,yes
+actor,S156,document_retrieval,Select candidate passages for a lesson,1,1,0,0,1,yes
+actor,S156,competency_outcome,Select candidate passages for a lesson,1,0,0,0,1,yes
+actor,S163,document_retrieval,Propose a learning path,1,1,0,0,1,yes
+actor,S163,learner_model,Propose a learning path,1,0,0,0,1,yes
+actor,S163,competency_outcome,Propose a learning path,1,0,0,0,1,yes

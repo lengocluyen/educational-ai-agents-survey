@@ -1,0 +1,704 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "A: Dialogue",
+        "description": "Dialogue with a user. The paper describes the feature. This includes proposed designs. Papers: S001, S002, S003, S004, S005, S006, S007, S008, S009, S010, S012, S013, S016, S018, S019, S021, S022, S023, S024, S027, S028, S029, S030, S031, S036, S037, S038, S039, S040, S041, S042, S044, S045, S046, S047, S048, S049, S050, S051, S055, S057, S059, S060, S061, S062, S063, S064, S066, S067, S069, S070, S071, S074, S075, S076, S077, S078, S079, S080, S081, S083, S085, S087, S088, S089, S090, S091, S092, S093, S094, S095, S096, S099, S100, S101, S102, S103, S104, S105, S106, S107, S108, S109, S110, S112, S113, S115, S116, S117, S118, S121, S122, S124, S126, S128, S130, S131, S132, S133, S134, S135, S138, S139, S141, S142, S143, S144, S145, S146, S147, S148, S149, S150, S152, S153, S154, S155, S157, S158, S159, S160, S163, S164, S166, S167, S169",
+        "x": -0.0291,
+        "y": -0.0299,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 371.0,
+          "Papers": 126
+        }
+      },
+      {
+        "id": 2,
+        "label": "A: Retrieval feature",
+        "description": "External resource retrieval in the architecture. The paper describes the feature. This includes proposed designs. Papers: S001, S002, S003, S004, S006, S008, S009, S010, S013, S016, S020, S021, S026, S027, S032, S033, S034, S037, S038, S042, S045, S046, S047, S051, S054, S057, S058, S059, S062, S065, S066, S067, S069, S071, S072, S075, S077, S078, S079, S081, S085, S086, S088, S089, S090, S091, S092, S094, S095, S099, S104, S106, S109, S114, S117, S118, S120, S124, S126, S130, S134, S135, S136, S137, S138, S139, S140, S141, S142, S143, S144, S145, S146, S147, S148, S149, S150, S151, S152, S153, S154, S155, S156, S157, S163, S164, S166, S167, S168",
+        "x": 0.8697,
+        "y": -0.3288,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 298.0,
+          "Papers": 89
+        }
+      },
+      {
+        "id": 3,
+        "label": "A: Structured knowledge",
+        "description": "Structured representation of domain knowledge. The paper describes the feature. This includes proposed designs. Papers: S002, S004, S005, S006, S008, S011, S012, S013, S015, S016, S017, S021, S026, S027, S034, S043, S045, S054, S055, S056, S059, S065, S067, S068, S077, S079, S082, S088, S089, S090, S096, S099, S111, S112, S114, S117, S118, S120, S124, S126, S127, S128, S135, S141, S144, S145, S146, S147, S155, S162, S167",
+        "x": 0.4565,
+        "y": 0.6628,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 194.0,
+          "Papers": 51
+        }
+      },
+      {
+        "id": 4,
+        "label": "A: Learner or task state",
+        "description": "Representation of learner or task state. The paper describes the feature. This includes proposed designs. Papers: S002, S004, S005, S007, S008, S011, S012, S015, S016, S017, S019, S022, S024, S026, S027, S031, S033, S038, S040, S042, S044, S045, S047, S048, S049, S050, S051, S053, S055, S057, S059, S061, S067, S068, S070, S071, S074, S075, S076, S077, S078, S080, S081, S082, S083, S084, S085, S086, S087, S088, S089, S091, S093, S095, S096, S097, S098, S099, S101, S104, S105, S112, S117, S118, S120, S125, S126, S127, S132, S133, S134, S137, S140, S141, S142, S143, S146, S151, S154, S155, S158, S159, S162, S163, S164, S167, S168, S169",
+        "x": -0.9403,
+        "y": -0.0645,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 286.0,
+          "Papers": 88
+        }
+      },
+      {
+        "id": 5,
+        "label": "A: Planning",
+        "description": "Planning a sequence of actions. The paper describes the feature. This includes proposed designs. Papers: S001, S002, S003, S004, S008, S010, S016, S019, S026, S031, S032, S033, S036, S038, S042, S054, S055, S057, S058, S059, S060, S067, S068, S069, S071, S072, S075, S077, S079, S081, S082, S088, S090, S091, S095, S097, S098, S099, S101, S106, S111, S112, S115, S117, S118, S120, S124, S125, S126, S127, S132, S133, S135, S139, S140, S142, S154, S155, S156, S161, S163, S167, S168",
+        "x": -0.374,
+        "y": 0.5993,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 216.0,
+          "Papers": 63
+        }
+      },
+      {
+        "id": 6,
+        "label": "A: Tool use",
+        "description": "Use of external tools. The paper describes the feature. This includes proposed designs. Papers: S001, S002, S004, S008, S010, S012, S013, S014, S015, S016, S020, S021, S022, S026, S027, S028, S030, S031, S032, S033, S034, S035, S036, S037, S038, S039, S046, S047, S048, S050, S051, S053, S054, S055, S056, S057, S058, S059, S060, S062, S065, S066, S067, S068, S069, S071, S072, S073, S075, S077, S078, S079, S081, S083, S085, S086, S088, S089, S090, S091, S092, S093, S094, S095, S096, S097, S098, S099, S101, S103, S104, S105, S106, S109, S111, S112, S113, S115, S117, S118, S120, S122, S124, S126, S128, S130, S132, S134, S135, S136, S137, S139, S140, S141, S142, S143, S144, S145, S147, S148, S149, S150, S151, S152, S153, S154, S155, S156, S157, S158, S159, S160, S163, S164, S166, S167, S168",
+        "x": 0.3882,
+        "y": -0.0645,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 372.0,
+          "Papers": 117
+        }
+      },
+      {
+        "id": 7,
+        "label": "A: Agent coordination",
+        "description": "Coordination among multiple agents. The paper describes the feature. This includes proposed designs. Papers: S005, S007, S008, S009, S012, S015, S016, S018, S019, S020, S022, S023, S025, S027, S028, S031, S032, S033, S036, S038, S040, S041, S042, S047, S052, S053, S055, S056, S057, S058, S059, S060, S061, S065, S069, S071, S072, S073, S074, S075, S076, S077, S078, S079, S080, S081, S086, S087, S088, S090, S092, S098, S099, S105, S107, S108, S109, S111, S112, S113, S114, S115, S116, S117, S118, S119, S120, S121, S123, S125, S126, S127, S128, S133, S134, S137, S139, S141, S143, S150, S153, S154, S155, S156, S159, S161, S163, S169",
+        "x": -0.5485,
+        "y": -0.8459,
+        "cluster": 1,
+        "weights": {
+          "Links": 10,
+          "Total link strength": 245.0,
+          "Papers": 88
+        }
+      },
+      {
+        "id": 8,
+        "label": "G: Resource retrieval",
+        "description": "Selection of external resources for the current task. Used or directly tested (level 4 or 5). Papers: S001, S002, S003, S004, S006, S008, S009, S010, S013, S020, S021, S026, S027, S032, S033, S034, S037, S038, S042, S045, S046, S047, S054, S057, S058, S062, S066, S067, S068, S071, S072, S075, S077, S078, S079, S085, S086, S088, S090, S091, S092, S094, S099, S104, S106, S109, S114, S117, S118, S120, S124, S126, S130, S134, S135, S136, S137, S138, S139, S140, S141, S143, S144, S145, S147, S148, S149, S150, S151, S152, S153, S154, S155, S156, S157, S163, S164, S166, S167, S168",
+        "x": 0.5017,
+        "y": -0.6189,
+        "cluster": 2,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 488.0,
+          "Papers": 80
+        }
+      },
+      {
+        "id": 9,
+        "label": "G: Knowledge graph",
+        "description": "Knowledge graph. Used or directly tested (level 4 or 5). Papers: S002, S004, S006, S008, S011, S013, S015, S016, S026, S034, S054, S055, S056, S067, S068, S077, S088, S099, S114, S117, S118, S126, S127, S135, S144, S145, S147, S155, S167",
+        "x": 0.1636,
+        "y": 0.5623,
+        "cluster": 2,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 203.0,
+          "Papers": 29
+        }
+      },
+      {
+        "id": 10,
+        "label": "G: Ontology",
+        "description": "Ontology or Semantic Web technology. Used or directly tested (level 4 or 5). Papers: S002, S013, S034, S088, S120, S124, S135, S145, S147",
+        "x": 0.7906,
+        "y": 0.4764,
+        "cluster": 2,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 62.0,
+          "Papers": 9
+        }
+      },
+      {
+        "id": 11,
+        "label": "G: Learner model",
+        "description": "Learner model or knowledge tracing. Used or directly tested (level 4 or 5). Papers: S002, S004, S007, S008, S011, S015, S017, S019, S024, S026, S027, S031, S038, S040, S042, S044, S045, S048, S049, S050, S053, S055, S061, S067, S068, S071, S077, S078, S080, S082, S086, S088, S089, S093, S096, S097, S099, S101, S105, S112, S117, S118, S120, S126, S127, S132, S133, S134, S137, S141, S151, S158, S159, S163, S164, S167, S168, S169",
+        "x": -0.6587,
+        "y": 0.0702,
+        "cluster": 2,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 355.0,
+          "Papers": 58
+        }
+      },
+      {
+        "id": 12,
+        "label": "G: Objectives / criteria",
+        "description": "Educational objectives, assessment criteria or competencies. Used or directly tested (level 4 or 5). Papers: S002, S004, S011, S014, S015, S019, S020, S024, S025, S026, S027, S028, S031, S032, S038, S041, S045, S046, S048, S049, S052, S054, S061, S067, S068, S071, S076, S077, S080, S082, S083, S084, S087, S088, S089, S097, S099, S101, S105, S107, S111, S112, S114, S115, S117, S119, S120, S121, S123, S126, S129, S131, S132, S134, S136, S137, S140, S141, S143, S155, S156, S159, S160, S161, S163, S164, S167, S169",
+        "x": -0.5179,
+        "y": -0.3424,
+        "cluster": 2,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 374.0,
+          "Papers": 68
+        }
+      },
+      {
+        "id": 13,
+        "label": "E: Technical output",
+        "description": "Technical outcome. This outcome can overlap other outcomes. Papers: S001, S003, S004, S005, S007, S008, S010, S011, S012, S013, S014, S018, S019, S020, S023, S024, S025, S026, S027, S028, S031, S032, S033, S034, S036, S037, S038, S039, S040, S044, S045, S046, S050, S052, S054, S055, S056, S066, S067, S068, S072, S076, S077, S078, S079, S080, S082, S083, S084, S085, S086, S088, S089, S090, S092, S094, S099, S100, S101, S105, S106, S107, S108, S109, S111, S112, S114, S115, S116, S117, S119, S120, S121, S122, S123, S124, S125, S126, S127, S129, S131, S133, S134, S135, S136, S137, S138, S139, S140, S141, S143, S144, S145, S147, S148, S149, S150, S151, S152, S153, S154, S155, S156, S157, S159, S161, S162, S163, S164, S167, S168",
+        "x": -0.1136,
+        "y": -0.528,
+        "cluster": 3,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 615.0,
+          "Papers": 111
+        }
+      },
+      {
+        "id": 14,
+        "label": "E: Perceptions / usability",
+        "description": "User perceptions or usability. This outcome can overlap other outcomes. Papers: S003, S006, S009, S010, S013, S015, S018, S024, S026, S029, S030, S034, S035, S037, S038, S039, S046, S047, S048, S050, S053, S058, S060, S062, S063, S064, S067, S070, S071, S074, S077, S081, S085, S087, S090, S091, S093, S096, S097, S102, S103, S104, S109, S110, S112, S114, S115, S116, S122, S123, S126, S128, S130, S131, S134, S135, S137, S138, S144, S147, S148, S158, S159, S160, S161, S163, S164, S167",
+        "x": 0.1445,
+        "y": -0.7797,
+        "cluster": 3,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 333.0,
+          "Papers": 68
+        }
+      },
+      {
+        "id": 15,
+        "label": "E: Assisted work",
+        "description": "Assisted task performance. This outcome can overlap other outcomes. Papers: S002, S003, S004, S013, S018, S026, S028, S029, S035, S043, S053, S063, S064, S071, S077, S081, S093, S097, S099, S100, S105, S106, S108, S110, S116, S118, S127, S131, S132, S134, S140, S160, S167",
+        "x": -0.6509,
+        "y": 0.4191,
+        "cluster": 3,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 170.0,
+          "Papers": 33
+        }
+      },
+      {
+        "id": 16,
+        "label": "E: Knowledge / skills",
+        "description": "Knowledge or skill assessment with a reported result, including assisted work and null results. This outcome can overlap other outcomes. Papers: S002, S003, S013, S022, S026, S029, S030, S050, S053, S060, S061, S063, S064, S081, S090, S096, S097, S101, S108, S118, S130, S131, S132, S140, S144, S160, S169",
+        "x": -0.1529,
+        "y": 0.7637,
+        "cluster": 3,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 130.0,
+          "Papers": 27
+        }
+      },
+      {
+        "id": 17,
+        "label": "E: Teacher workflow",
+        "description": "Teacher workflow. This outcome can overlap other outcomes. Papers: S013, S028, S034, S050, S067, S093, S105, S115, S122, S123, S134, S136",
+        "x": 0.6709,
+        "y": 0.0488,
+        "cluster": 3,
+        "weights": {
+          "Links": 12,
+          "Total link strength": 62.0,
+          "Papers": 12
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 62.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 20.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 10,
+        "strength": 7.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 11,
+        "strength": 44.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 12,
+        "strength": 44.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 13,
+        "strength": 79.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 14,
+        "strength": 57.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 15,
+        "strength": 26.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 16,
+        "strength": 23.0
+      },
+      {
+        "source_id": 1,
+        "target_id": 17,
+        "strength": 9.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 8,
+        "strength": 79.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 9,
+        "strength": 23.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 10,
+        "strength": 9.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 11,
+        "strength": 28.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 12,
+        "strength": 31.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 13,
+        "strength": 64.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 14,
+        "strength": 35.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 15,
+        "strength": 14.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 16,
+        "strength": 10.0
+      },
+      {
+        "source_id": 2,
+        "target_id": 17,
+        "strength": 5.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 8,
+        "strength": 31.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 9,
+        "strength": 29.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 10,
+        "strength": 9.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 11,
+        "strength": 26.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 12,
+        "strength": 24.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 13,
+        "strength": 38.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 14,
+        "strength": 17.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 15,
+        "strength": 10.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 16,
+        "strength": 7.0
+      },
+      {
+        "source_id": 3,
+        "target_id": 17,
+        "strength": 3.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 8,
+        "strength": 39.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 9,
+        "strength": 19.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 10,
+        "strength": 3.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 11,
+        "strength": 58.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 12,
+        "strength": 46.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 13,
+        "strength": 55.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 14,
+        "strength": 30.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 15,
+        "strength": 17.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 16,
+        "strength": 14.0
+      },
+      {
+        "source_id": 4,
+        "target_id": 17,
+        "strength": 5.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 8,
+        "strength": 40.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 9,
+        "strength": 19.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 10,
+        "strength": 5.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 11,
+        "strength": 29.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 12,
+        "strength": 30.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 13,
+        "strength": 45.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 14,
+        "strength": 20.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 15,
+        "strength": 15.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 16,
+        "strength": 11.0
+      },
+      {
+        "source_id": 5,
+        "target_id": 17,
+        "strength": 2.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 8,
+        "strength": 73.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 9,
+        "strength": 25.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 10,
+        "strength": 9.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 11,
+        "strength": 42.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 12,
+        "strength": 45.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 13,
+        "strength": 78.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 14,
+        "strength": 49.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 15,
+        "strength": 21.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 16,
+        "strength": 19.0
+      },
+      {
+        "source_id": 6,
+        "target_id": 17,
+        "strength": 11.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 8,
+        "strength": 39.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 9,
+        "strength": 14.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 10,
+        "strength": 2.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 11,
+        "strength": 33.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 12,
+        "strength": 41.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 13,
+        "strength": 62.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 14,
+        "strength": 27.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 15,
+        "strength": 13.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 16,
+        "strength": 9.0
+      },
+      {
+        "source_id": 7,
+        "target_id": 17,
+        "strength": 5.0
+      },
+      {
+        "source_id": 8,
+        "target_id": 13,
+        "strength": 64.0
+      },
+      {
+        "source_id": 8,
+        "target_id": 14,
+        "strength": 34.0
+      },
+      {
+        "source_id": 8,
+        "target_id": 15,
+        "strength": 13.0
+      },
+      {
+        "source_id": 8,
+        "target_id": 16,
+        "strength": 9.0
+      },
+      {
+        "source_id": 8,
+        "target_id": 17,
+        "strength": 5.0
+      },
+      {
+        "source_id": 9,
+        "target_id": 13,
+        "strength": 24.0
+      },
+      {
+        "source_id": 9,
+        "target_id": 14,
+        "strength": 13.0
+      },
+      {
+        "source_id": 9,
+        "target_id": 15,
+        "strength": 9.0
+      },
+      {
+        "source_id": 9,
+        "target_id": 16,
+        "strength": 5.0
+      },
+      {
+        "source_id": 9,
+        "target_id": 17,
+        "strength": 3.0
+      },
+      {
+        "source_id": 10,
+        "target_id": 13,
+        "strength": 8.0
+      },
+      {
+        "source_id": 10,
+        "target_id": 14,
+        "strength": 4.0
+      },
+      {
+        "source_id": 10,
+        "target_id": 15,
+        "strength": 2.0
+      },
+      {
+        "source_id": 10,
+        "target_id": 16,
+        "strength": 2.0
+      },
+      {
+        "source_id": 10,
+        "target_id": 17,
+        "strength": 2.0
+      },
+      {
+        "source_id": 11,
+        "target_id": 13,
+        "strength": 42.0
+      },
+      {
+        "source_id": 11,
+        "target_id": 14,
+        "strength": 22.0
+      },
+      {
+        "source_id": 11,
+        "target_id": 15,
+        "strength": 15.0
+      },
+      {
+        "source_id": 11,
+        "target_id": 16,
+        "strength": 11.0
+      },
+      {
+        "source_id": 11,
+        "target_id": 17,
+        "strength": 5.0
+      },
+      {
+        "source_id": 12,
+        "target_id": 13,
+        "strength": 56.0
+      },
+      {
+        "source_id": 12,
+        "target_id": 14,
+        "strength": 25.0
+      },
+      {
+        "source_id": 12,
+        "target_id": 15,
+        "strength": 15.0
+      },
+      {
+        "source_id": 12,
+        "target_id": 16,
+        "strength": 10.0
+      },
+      {
+        "source_id": 12,
+        "target_id": 17,
+        "strength": 7.0
+      }
+    ]
+  }
+}

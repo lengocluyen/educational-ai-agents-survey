@@ -1,0 +1,136 @@
+﻿worksheet,record,title,initial,historical_reason,archived_abstract,route,archived_id,linked_id,linked_decision
+U001,R00005,Advancing Adaptive Assessment in English Language Teaching: A Deep Learning-based Approach within Intelligent Tutoring Systems,exclude,,yes,metadata,,,
+U002,R00006,BPMN-Based Design of Multi-Agent Systems: Personalized Language Learning Workflow Automation with RAG-Enhanced Knowledge Access,include,,yes,unavailable,NR001,S163,included
+U003,R00008,Knowledge Graph Based Recommender System Development in Intelligent Tutoring System on Programming Domain,exclude,,yes,metadata,,,
+U004,R00011,Research and Implementation of Intelligent Tutoring System for AI Education Domain Based on LLM-Powered Agents,include,,yes,unavailable,NR002,NR002,unavailable
+U005,R00012,Interdisciplinary Knowledge Graph-Driven STEM Teacher Assistant Agent: Model Construction and Evaluation,include,,yes,unavailable,NR003,NR003,unavailable
+U006,R00013,Interactive web resource for teaching computer science in general secondary education with AI agent integration,include,,yes,unavailable,NR004,NR004,unavailable
+U007,R00014,Knowledge-Based and Generative-AI-Driven Pedagogical Conversational Agents: A Comparative Study of Grice?s Cooperative Principles and Trust,exclude,,yes,metadata,,,
+U008,R00015,Design and Evaluation of an AI-Based Conversational Agent for Adaptive Feedback in Educational Robotics,exclude,,yes,metadata,,,
+U009,R00020,A Survey on Agentic AI-Powered Adaptive Learning Platforms,exclude,,yes,metadata,,,
+U010,R00023,"Exploring the Application of Generative AI Agents to Higher Education: A Case Study of ""Preschool Educational Psychology""",exclude,,yes,metadata,,,
+U011,R00033,Confucius: A Knowledge Graph-Enhanced LLM Agent for Intelligent Teaching Video Supervision,include,,yes,unavailable,NR005,NR005,unavailable
+U012,R00034,The Effect of a Diagnostic System for Scientific Competency Combined with a Personalized Intelligent Tutoring Module through Machine Learning for Enhancing the Learning Progression of Seventh Grade Students,exclude,,yes,metadata,,,
+U013,R00036,Academic Advising Chatbot Powered with AI Agent,include,,yes,unavailable,NR006,NR006,unavailable
+U014,R00037,ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings,exclude,not_education,yes,metadata,,,
+U015,R00039,Artificial intelligence in education : challenges and opportunities for sustainable development,exclude,not_agent,yes,metadata,,,
+U016,R00049,Design and Implementation of a Multi-Agent AI-Powered Learning Path Platform for Outcome-Based Engineering Education,include,,yes,unavailable,NR007,NR007,unavailable
+U017,R00050,Design and Evaluation of Trustworthy Knowledge Tracing Model for Intelligent Tutoring System,exclude,not_agent,yes,metadata,,,
+U018,R00051,The interaction effect of pedagogical agent and emotional feedback on effective learning: a 2 ? 2 factorial experiment in online formative assessment,include,,yes,unavailable,NR008,NR008,excluded
+U019,R00058,E-GPT: A Multi-Agent LLM Framework for Intelligent Educational Assistance,include,,yes,unavailable,NR009,NR009,unavailable
+U020,R00065,AI agent based cognitive diagnosis for mathematical personalized teaching,include,,yes,unavailable,NR010,NR010,unavailable
+U021,R00066,Evaluation of a State-Aware Conversational AI Agent for Immersive Anatomy Education,exclude,not_relevant,no,metadata,,,
+U022,R00075,"AI-Powered Educational Agents: Opportunities, Innovations, and Ethical Challenges",exclude,not_relevant,yes,metadata,,,
+U023,R00078,Analyzing Pedagogical Quality and Efficiency of LLM Responses with TA Feedback to Live Student Questions,exclude,not_agent,yes,metadata,,,
+U024,R00081,Enhancing Learner Models for Pedagogical Agent Scaffolding of Self-Regulated Learning,maybe,,no,unavailable,NR011,NR011,excluded
+U025,R00090,Is AI changing learning and assessment as we know it? Evidence from a ChatGPT experiment and a conceptual framework,exclude,not_agent,yes,metadata,,,
+U026,R00094,LPITutor: an LLM based personalized intelligent tutoring system using RAG and prompt engineering,include,,yes,unavailable,NR012,S164,included
+U027,R00095,Exploring the Impact of Affective Pedagogical Agents: Enhancing Emotional Engagement in Higher Education,exclude,not_relevant,no,metadata,,,
+U028,R00098,An Agentic Reasoning-Based Feedback System for Programming Assignments,exclude,not_education,yes,metadata,,,
+U029,R00099,The Impact of Humorous Pedagogical Agents on Student Engagement and Academic Performance in Science Education,exclude,not_relevant,no,metadata,,,
+U030,R00105,Running a double-blind true social experiment with a goal oriented adaptive AI-based conversational agent in educational research,exclude,,no,metadata,,,
+U031,R00112,Understanding University Students' Expectations for Pedagogical AI Agent's Support in Online English Learning,exclude,not_agent,yes,metadata,,,
+U032,R00113,Knowledge Graph Enhanced AI Agent Framework for Programming Competition Training,include,,yes,unavailable,NR013,NR013,unavailable
+U033,R00116,?Intelligent Tutoring System in Education for Disabled Learners Using Human?Computer Interaction and Augmented Reality?,exclude,,yes,metadata,,,
+U034,R00118,"Realization of parasocial interaction theory in STEAM education with an AI pedagogical agent: insights from learning performance, collaboration tendency, and problem-solving tendency",include,,yes,unavailable,NR014,NR014,unavailable
+U035,R00120,Research on the Application of AI Agent in Postgraduate Education,include,,yes,unavailable,NR015,NR015,unavailable
+U036,R00121,"Trust Me, I'm Funny: Humor, Personalization, and Trust in Conversational Agents - A Systematic Literature Review on User Engagement, Educational Adoption, and Responsible Use",exclude,,no,metadata,,,
+U037,R00124,Measuring the effects of pedagogical agent cognitive and affective feedback on students? academic performance,include,,yes,unavailable,NR016,S158,included
+U038,R00126,Emotional design of pedagogical agents: the influence of enthusiasm and model-observer similarity,exclude,,yes,metadata,,,
+U039,R00129,An Adaptive Multi-Agent Architecture with Reinforcement Learning and Generative AI for Intelligent Tutoring Systems: A Moodle-Based Case Study,include,,yes,unavailable,NR017,S159,included
+U040,R00130,The Application of a Multimodal Analysis System Based on the COZE AI Agent in Education,include,,yes,unavailable,NR018,NR018,unavailable
+U041,R00136,Empathetic Pedagogical Agent: Mitigating Harmful Effects of Negative Feedback Through Self-Disclosure,exclude,,yes,metadata,,,
+U042,R00138,The Effect of the Integration of Metacognitive and Motivation Scaffolding Through a Pedagogical Agent on Self- and Co-Regulation Learning,include,,yes,unavailable,NR019,NR019,unavailable
+U043,R00139,Expressive Auditory Gestures in a Voice-Based Pedagogical Agent,exclude,not_relevant,yes,metadata,,,
+U044,R00143,Explainable AI for English Reading Comprehension Support in Intelligent Tutoring Systems,exclude,not_relevant,yes,metadata,,,
+U045,R00146,"Adaptive AI Agent Systems for Personalized Learning: Frameworks, Algorithms, and Practical Applications in Education",include,,yes,unavailable,NR020,NR020,unavailable
+U046,R00151,A Framework of Interactive Educational Measurement through Traditional Scale Transformation with LLM Agent,exclude,,yes,metadata,,,
+U047,R00154,Does a pedagogical agent?s gesture frequency assist advanced foreign language users with learning declarative knowledge?,exclude,,yes,metadata,,,
+U048,R00157,Pedagogical AI conversational agents in higher education: a conceptual framework and survey of the state of the art,exclude,,yes,metadata,,,
+U049,R00170,Interactive Pedagogical Agents for Learning Sequence Diagrams,exclude,,yes,metadata,,,
+U050,R00171,Designing a Conversational Agent as a Formative Course Evaluation Tool,maybe,,yes,unavailable,NR021,S165,excluded
+U051,R00173,Learning in virtual physics laboratories assisted by a pedagogical agent,include,,yes,unavailable,NR022,NR022,excluded
+U052,R00176,"COURSE FORGE AI IN COMPUTERS: AN AGENTIC, MODULAR, AND EXPLAINABLE EDUCATIONAL ASSISTANT USING LLMS AND RAG",maybe,,no,unavailable,NR023,S143,included
+U053,R00179,Digital Trust in Transition: Student Perceptions of AI-Enhanced Learning for Sustainable Educational Futures,exclude,,yes,metadata,,,
+U054,R00188,Development of a generative AI-powered teachable agent for middle school mathematics learning: A design-based research study,include,,yes,unavailable,NR024,NR024,unavailable
+U055,R00201,Do AI chatbots improve students learning outcomes? Evidence from a meta?analysis,exclude,,yes,metadata,,,
+U056,R00202,Agent-Based Personalized Assessment Tasks Recommendation Considering Objective and Subjective Factors,exclude,,yes,metadata,,,
+U057,R00204,Social presence: A key factor in embedding a pedagogical agent into online learning in primary education,exclude,,yes,metadata,,,
+U058,R00213,AI Agent to Prepare Students for Final Assessments: A Strategy to Strengthen and Maximize Student Performance in Engineering Programs,exclude,,yes,metadata,,,
+U059,R00214,Enhancing Chatbot Literacy through Inquiry-Based Learning with an AI Conversational Agent,exclude,not_agent,yes,metadata,,,
+U060,R00215,Design and Implementation of Collaborative Learning Algorithm for Vocational Education Based on Multi Agent System,include,,yes,unavailable,NR025,NR025,unavailable
+U061,R00216,Revisiting contextual relevance: pedagogical agent appearance,exclude,,yes,metadata,,,
+U062,R00229,Future of Education with Neuro-Symbolic AI Agents in Self-Improving Adaptive Instructional Systems,exclude,,no,metadata,,,
+U063,R00239,Research on Personalized Postgraduate Training Mode Based on AI Agent and DeepSeek,exclude,,yes,metadata,,,
+U064,R00246,Understanding secondary students? continuance intention to adopt AI-powered intelligent tutoring system for English learning,exclude,,yes,metadata,,,
+U065,R00247,Effects of immersive virtual reality on primary students? science performance in classroom settings: a generative AI pedagogical agents-enhanced 5E approach,maybe,,no,unavailable,NR026,NR026,unavailable
+U066,R00248,The Construction of U-OCAET Classroom Model for Primary School Calligraphy Appreciation Empowered by ?Platform + AI Agent?,exclude,,no,metadata,,,
+U067,R00249,Leveraging Agentic AI for Enhancing Multiple Assessments on Hands-On Learning,maybe,,no,unavailable,NR027,S168,included
+U068,R00251,Designing GenAI Tools for Personalized Learning Implementation: Theoretical Analysis and Prototype of a Multi-Agent System,maybe,,no,unavailable,NR028,NR028,unavailable
+U069,R00254,Fostering Diagnostic Decision-Making in Special Education Students through Simulation-Based Games and AI Pedagogical Agents: A Case-Based Learning Comparison in Higher Education,include,,yes,unavailable,NR029,S160,included
+U070,R00265,A Knowledge-Model for AI-Driven Tutoring Systems,exclude,,yes,metadata,,,
+U071,R00269,Towards reducing teacher burden in Performance-Based assessments using aivaluate: an emotionally intelligent LLM-Augmented pedagogical AI conversational agent,exclude,,no,metadata,,,
+U072,R00272,AI agent as a simulated patient for history-taking training in clinical clerkship: an example in stomatology,exclude,,yes,metadata,,,
+U073,R00282,The voice quality of pedagogical agent impacts learning and agent perceptions,exclude,,yes,metadata,,,
+U074,R00286,Design of Pedagogical Agent Based on Open-Source Large Language Model in Online Learning,maybe,,yes,unavailable,NR030,NR030,unavailable
+U075,R00297,An AI-based Chat Agent for Measuring Students? Self-Regulated Learning Skills,include,,yes,unavailable,NR031,NR031,unavailable
+U076,R00298,Task-Oriented Context Engineering for Pedagogic Agent Powered by Large Language Model,exclude,,yes,metadata,,,
+U077,R00299,Collaborative Learning Environments by Educational Agent Feedback Systems,exclude,,yes,metadata,,,
+U078,R00305,Simulated patient systems powered by large language model-based AI agents offer potential for transforming medical education,exclude,,no,metadata,,,
+U079,R00306,Development of an Conversational LLM-Based Conversational AI Agent to Promote Creative Metacognition in Teacher Education,include,,yes,unavailable,NR032,NR032,excluded_metadata
+U080,R00307,An Analysis of the Effects of Applying an AI Legislative Agent (ALE) in Legislative Education -Development and Implementation of ALE (AI agent for Legislative Education) -,exclude,,no,metadata,,,
+U081,R00314,"AI-Agents in Tutoring: Potential, Challenges, and Integration Prospects",exclude,,yes,metadata,,,
+U082,R00315,Intelligent Tutoring Systems for Leveraging Manufacturing Practical Skill Development,exclude,,yes,metadata,,,
+U083,R00318,Learning Agent-based Modeling with LLM Companions: Experiences of Novices and Experts Using ChatGPT & NetLogo Chat,exclude,not_agent,yes,metadata,,,
+U084,R00322,Pedagogical Agent Support and Its Relationship to Learners' Self-regulated Learning Strategy Use with an Intelligent Tutoring System,maybe,,no,unavailable,NR033,S169,included
+U085,R00329,A Multi-Agent System in Education Facility Design,exclude,not_education,yes,metadata,,,
+U086,R00330,An architecture for the dynamic adaptation of an intelligent multi-tutoring system,exclude,,yes,metadata,,,
+U087,R00332,Developing an Analysis Framework for Studies on Pedagogical Agent in an e-Learning Environment,exclude,,yes,metadata,,,
+U088,R00339,MathTales: Designing and Studying an AI Agent-Based Story Generation System for Teaching Mathematical Problem Solving to Children,maybe,,no,unavailable,NR034,S161,included
+U089,R00353,Exploring Factors Influencing Teachers' Acceptance of AI Tools for Creating Animated Educational Videos With Pedagogical Agents,maybe,,no,unavailable,NR035,NR035,unavailable
+U090,R00361,A Multi-Agent System for Ubiquitous Learning for Hospital Education,exclude,,yes,metadata,,,
+U091,R00375,MULTI-AGENT SYSTEM IN VIRTUAL EDUCATION,exclude,,no,metadata,,,
+U092,R00377,A Multi-agent Architecture for an Intelligent Tutoring System,exclude,,no,metadata,,,
+U093,R00388,Roles and impacts of generative AI agents in STEAM learning: insights from students? perceptions and learning experiences using information world mapping,exclude,,no,metadata,,,
+U094,R00389,Meta-analysis on the influence of AI agents on K-12 student cognitive performance,exclude,,no,metadata,,,
+U095,R00390,"Enhancing Global Artificial Intelligence Literacy, Innovation and Entrepreneurship Through an Exploratory Cross-Cultural Study: Interactions With Pedagogical Agents in Immersive Virtual Reality Environments",exclude,,no,metadata,,,
+U096,R00397,From Tools to Teammates: The Role of Agentic AI in Collaborative Learning and Classroom Dynamics,maybe,,no,unavailable,NR036,NR036,excluded
+U097,R00402,Lightweight AI Agents Reconstructing the Virtual Teaching-Research Landscape in County and Rural Areas,exclude,,no,metadata,,,
+U098,R00406,Research on the Application of Pedagogical Agents in Interdisciplinary Teaching,exclude,,no,metadata,,,
+U099,R00407,Thematic Structure of Pedagogical Agent Studies: LDA Analysis for the Period 2020?2025,exclude,,no,metadata,,,
+U100,R00408,Doubled Pedagogical Agents in an Immersive Virtual Environment,exclude,,no,metadata,,,
+U101,R00409,"Design and Development of an LLM-Empowered Arguing Pedagogical Agent with a Personalized Avatar, Movements, and Voice",exclude,,no,metadata,,,
+U102,R00411,Developing PeACE: A Pedagogical Agent for Children?s Emotions,exclude,,no,metadata,,,
+U103,R00413,Leveraging AI to Support Virtual Students in Intelligent Tutoring Systems,exclude,,no,metadata,,,
+U104,R00414,Fostering Critical Thinking in Intelligent Tutoring Systems Through a Supervised Multi-agent Pedagogical Framework,exclude,,no,metadata,,,
+U105,R00415,Advancing Learning Environments With AI Agents,exclude,,no,metadata,,,
+U106,R00416,AI Agent for Intelligent Tutoring in Natural Science Teaching,maybe,,no,unavailable,NR037,NR037,excluded
+U107,R00424,"Correction to: Pedagogical agent positioning in external videos improves English academic presentation proficiency in desktop virtual reality settings (British Journal of Educational Technology, (2025), 56, 4, (1507-1529), 10.1111/bjet.13531)",exclude,not_paper,no,metadata,,,
+U108,R00425,Shift in Design Thinking of Educational Agents: From Technology Integration to Realization of Educational Value,exclude,,no,metadata,,,
+U109,R00426,Student Learning Profile Based on AI Agent and Multimodal Data Fusion,exclude,,no,metadata,,,
+U110,R00442,Multi-Agentic LLMs for Personalizing STEM Texts,exclude,,yes,metadata,,,
+U111,R00452,A Prompt-Driven Modular Framework for LLM-Based Agents in Scalable Interactive Learning Systems,exclude,,yes,metadata,,,
+U112,R00470,Adaptive Multi-Agent Tutoring for Personalized Learning,include,,yes,unavailable,NR038,NR038,unavailable
+U113,R00473,A Study on LLM-Agent-Driven Methods for Generating Short English Speaking Scenarios,exclude,,yes,metadata,,,
+U114,R00474,Common ground improves learning with conversational agents,exclude,,no,metadata,,,
+U115,R00478,Simulating Collaborative Learning with Data-Driven LLM-Agents,exclude,,no,metadata,,,
+U116,R00494,You?ve Got AI Friend in Me: LLMs as Collaborative Learning Partners,exclude,not_agent,yes,metadata,,,
+U117,R00495,PETRA: A Personalized Educational Tutoring Tool for Recursive Assistance Leveraging Multi-model LLMs for Dynamic Programming Learning,include,,yes,unavailable,NR039,NR039,unavailable
+U118,R00507,High-Level Framework for AI-based Teaching and Learning in Construction Management,exclude,,yes,metadata,,,
+U119,R00518,You?ve Got AI Friend in Me: LLMs as Collaborative Learning Partners,exclude,duplicate,yes,metadata,,,
+U120,R00526,An XGBoost Regression-Driven AI Agent for Vocational Skill Acquisition,exclude,,no,metadata,,,
+U121,R00543,AutoCSMap: A Multi-Agent Automated Framework for Computer Science Problem-Solving Roadmap Generation,exclude,not_education,yes,metadata,,,
+U122,R00552,Personalized Remote Piano Education via an AI-Empowered Teacher?Student Framework,exclude,,yes,metadata,,,
+U123,R00565,AI-Simulated Expert Annotation for CASE-Aligned Knowledge Graph Construction in Education,exclude,,yes,metadata,,,
+U124,R00578,Innovative Research on Interdisciplinary Collaborative Education Mechanisms Driven by Artificial Intelligence,exclude,,yes,metadata,,,
+U125,R00580,QuizBot,exclude,,yes,metadata,,,
+U126,R00597,Adaptive Multi-Agent Learning Systems: A Reinforcement Learning Framework with LLM-Powered Assessment for Personalized Online Education and study,exclude,,no,metadata,,,
+U127,R00617,EduCore: A Privacy-Aware LLM-Driven Education Framework with Intelligent Multi-Agent Support,exclude,,no,metadata,,,
+U128,R00630,Human vs. AI: What makes students prefer to self-disclosure to AI teaching assistant? The effect of psychological safety and relationship norms,exclude,,no,metadata,,,
+U129,R00662,Collaborative Multi-Agent Platform with LIDAR Recognition and Web Integration for STEM Education,include,,yes,unavailable,NR040,NR040,excluded
+U130,R00663,WIP: Multi-Agent Artificial Intelligence Model to Enhance Self-Regulated Learning and Conceptual Understanding in Computer Science Education,include,,yes,unavailable,NR041,NR041,unavailable
+U131,R00678,Leveraging LLM-based multi-agent simulations to boost participatory design education: An experimental exploration in residential area design,exclude,,no,metadata,,,
+U132,R00698,Platform-independent and curriculum-oriented intelligent assistant for higher education,exclude,,yes,metadata,,,
+U133,R00735,Beyond Assistance: Embracing AI as a Collaborative Co-Agent in Education,exclude,not_agent,yes,metadata,,,
+U134,R00736,A Study on the Multi-Agent Application Mechanism in Project-Based Learning from the Perspective of Human-Machine Collaboration,exclude,,yes,metadata,,,
+U135,R00737,Research and Application Demonstration of AI-Based Online-Offline Tutorial Agent in Vocational Education,exclude,,yes,metadata,,,

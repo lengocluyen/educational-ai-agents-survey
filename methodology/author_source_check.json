@@ -1,0 +1,1847 @@
+{
+  "method": "Assisted author review",
+  "independent": false,
+  "records": [
+    {
+      "record": "R00127",
+      "title": "Mathematics intelligent tutoring system for learning multiplication and division of fractions based on diagnostic teaching",
+      "scope": "focus",
+      "source": "https://link.springer.com/content/pdf/10.1007/s10639-022-11553-z.pdf",
+      "publication": "https://doi.org/10.1007/s10639-022-11553-z",
+      "worksheet_pdf_sha256": "273a6fbfa63b88b59238158851ff3528b2d470e69ffc15c1984d213e69b299a2",
+      "answer": {
+        "decision": "include",
+        "where": "Education and Information Technologies 28 (2023), pp. 9195-9204. Sections 4.1, 4.3-4.4 and 4.6, Tables 1-3 and 5, Figs. 4-5.",
+        "reason": "The tutor compares each stage of the fraction solution with stored patterns. It routes a blank entry, an error and a correct response to different instruction.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "The response-driven tutoring program after block matching.",
+        "action": "Choose the next dialogue branch for an attempted solution, such as a hint for an incorrect formula or a simpler illustrated problem after a repeated error.",
+        "trace": "The matcher first compares the formula, working and answer against stored patterns. It produces a likely misconception. The dialogue then uses the matched pattern, the inferred error and the step criteria to select a prompt. The diagnosis is an output at the earlier matching step.",
+        "assessment": "Of 89 pupils, 66 completed the study. Adjusted means on a parallel test within two days of teaching were 81.57 for 35 pupils using the tutor and 76.74 for 31 taught by a teacher. The one-week interval preceded instruction.",
+        "gaps": "Figure 4 guided a fixed task order. The paper does not show the tutor traversing this graph during feedback. The worked example gives no diagnostic accuracy estimate. The classroom comparison also changes the provider and format.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00128",
+      "title": "SeisTutor: A Custom-Tailored Intelligent Tutoring System and Sustainable Education",
+      "scope": "focus",
+      "source": "https://www.mdpi.com/2071-1050/14/7/4167/pdf",
+      "publication": "https://doi.org/10.3390/su14074167",
+      "worksheet_pdf_sha256": "44599b53e254baf516bd8a09b428acb5e1460e1073978f606643e24629ab5aa0",
+      "answer": {
+        "decision": "include",
+        "where": "Sustainability 14 (2022), 4167. PDF pp. 6-11, Sections 3-4.1 and Table 1. See Section 5.2, Table 3 on pp. 14-15 and Section 5.4, Tables 9-12 on pp. 20-21.",
+        "reason": "SeisTutor uses pretest results and preferred presentation formats to select material and adapt navigation within the same seismic interpretation course.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "The SeisTutor pedagogy module.",
+        "action": "Select and sequence learning units for a learner from the linked course topics.",
+        "trace": "The domain model links prerequisite concepts to alternative units. The pretest gives a knowledge category and a preferred format. The pedagogy module uses these results to organize the available units and remove links outside the selected curriculum.",
+        "assessment": "Tables 9 and 11 report mean scores of 1.72 before and 3.94 during the personalized course (28 participants), and 2.41 and 3.65 in the standard course (32). Section 4.1 also gives the reverse allocation. The paired tests are within each group.",
+        "gaps": "The personalized course also tracks emotion and estimates understanding. Treat this as access to a package of adaptive guidance. A module interpretation assumes those added functions can be separated. The correlation with estimated understanding does not test the chosen sequence.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "input",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "representation",
+            "link": "downstream",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "The automated estimate of understanding correlated with course quiz gain in the personalized group (r = 0.484, n = 28).",
+            "location": "PDF pp. 7-8 and 14-15, Fig. 4 and Table 3.",
+            "basis": "The system scores a written summary after study. The correlation examines this later estimate. It does not validate the initial learner classification or the chosen lessons."
+          },
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "policy",
+            "endpoint": "learner",
+            "measure": "Mean quiz scores reached 3.94 with personalized content and 3.65 with the common curriculum, from different starting scores.",
+            "location": "Table 1 and Tables 9-12, PDF pp. 11 and 20-21.",
+            "basis": "Both groups used SeisTutor. Personalized sequencing, tracking and understanding checks changed together. The paper does not supply a controlled estimate for any one operation."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00133",
+      "title": "Developing an Intelligent Tutoring System for Personalized Skill Development Using Reinforcement Learning",
+      "scope": "focus",
+      "source": "https://technoqubahan.com/techno/index.php/QTJ/article/download/43/29",
+      "publication": "https://doi.org/10.48161/qtj.v4n1a43",
+      "worksheet_pdf_sha256": "e82a0c4b5c9394d2c7f15b70dee6be1e5a98093360e36f304de39c6c986ad4b5",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 6-13, Sections III-VI, Tables 1-3, especially the baselines on p. 10 and test timing on p. 11.",
+        "reason": "RL-Tutor uses an estimate of current Python skills and recent attempts to decide which skill to practice, at what difficulty and when to offer a hint.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "The learned policy in the pedagogical module.",
+        "action": "Select the target skill and difficulty for the next programming problem.",
+        "trace": "The student model supplies mastery by skill, recent performance and contextual indicators. The action space specifies available skills and difficulty options. The policy chooses an action before the next response updates the learner state.",
+        "assessment": "The study reports 1,000 simulated students and 90 novices assigned to three tutors for 45 minutes. Mean immediate scores were 80.5, 70.2 and 56.3 for learned, rule-based and static tutors. One week later the same test yielded 75.1, 62.8 and 49.5.",
+        "gaps": "The three tutors change sequencing and hint rules. A common interface with only adaptive access varied is undocumented. The domain description includes an ontology and prerequisite links but the policy inputs do not show their use at this step. No test isolates the learner estimate or skill definitions.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00147",
+      "title": "An Adaptive Intelligent Tutoring System Powered by Generative AI",
+      "scope": "access",
+      "source": "https://research.uaeu.ac.ae/en/publications/an-adaptive-intelligent-tutoring-system-powered-by-generative-ai/",
+      "publication": "https://doi.org/10.1109/educon62633.2025.11016362",
+      "answer": {
+        "decision": "unresolved",
+        "where": "Abstract.",
+        "reason": "Check whether response time or declining engagement actually changes the next prompt. The proposed GPT tutor combines agents, prompts and interaction monitoring. The abstract describes tests with simulated students. Include if the paper specifies how the system chooses feedback from a learner state, even in a design or simulation. Exclude if it only identifies fatigue or describes personalization as a goal.",
+        "assessment": "Do not count simulated proficiency groups as student assessments.",
+        "gaps": "The original paper has not yet been checked in full. Look in the adaptation algorithm or prompt examples for a change in hints, difficulty or pacing following a specific learner cue. Verify that the cue is available before the response is generated.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00165",
+      "title": "Exploring a Coherent Talent Development Model for Computer-Related Vocational Education under the Emerging Engineering Education Initiative",
+      "scope": "access",
+      "source": "https://dl.acm.org/doi/pdf/10.1145/3797552.3797686",
+      "publication": "https://doi.org/10.1145/3797552.3797686",
+      "answer": {
+        "decision": "unresolved",
+        "where": "Abstract.",
+        "reason": "The record combines a curriculum graph, multi-agent objective formulation and a pathway recommender. It could describe either a specific student recommendation or a curriculum planning framework. Include if a recommender uses constraints to choose a pathway or the system specifies an educational support action. Exclude a general architecture for institutional coordination or credit transfer without a defined educational choice.",
+        "assessment": "Check the publication date and task. Course redundancy is a curriculum measure. Find a scored learner task before counting competency outcomes.",
+        "gaps": "The original paper has not yet been checked in full. Find the optimization variables, graph traversal rule and one pathway output. Which learner, course or competency constraints enter the choice? Who chooses the sequence?",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00198",
+      "title": "A Human-Centric AI Tutoring System: Integrating Explainability and Personalization for Improved Learning Outcomes",
+      "scope": "access",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11281019",
+      "publication": "https://doi.org/10.1109/asiancon66527.2025.11281019",
+      "answer": {
+        "decision": "unresolved",
+        "where": "Abstract. ",
+        "reason": "The indexed abstract connects a weighted learner vector with an instructional planning policy and mentions training on EdNet and simulation in Unity. It also reports post-test improvement. Include if a learner feature enters a defined choice of a task, hint or explanation. Exclude if the vector only predicts performance and no educational action follows.",
+        "assessment": "Do not code the reported 30% gain as human learning without checking the participants, comparator, instrument and timing.",
+        "gaps": "The original paper has not yet been checked in full. Find the state, action and reward definitions. Check what the policy selects and whether the post-test used real participants, predictions from logs or simulated agents.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00236",
+      "title": "One Size doesn't Fit All: A Personalized Conversational Tutoring Agent for Mathematics Instruction",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2502.12633v2",
+      "publication": "https://doi.org/10.1145/3701716.3717527",
+      "worksheet_pdf_sha256": "afd9009c8fc73d30b08995844818cc3f0372cbfddb30661a30b86124339e92c5",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 3-7, Sections 3.1-3.3 and 5, equations 1-2, Tables 1-3 and Figs. 4-5.",
+        "reason": "The tutor infers a learning style from a simulated mathematics student profile, constructs a teaching strategy and uses the conversation to generate a response.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "single",
+        "actor": "The PACE mathematics tutor.",
+        "action": "Generate the next tutoring reply for the current problem and simulated student.",
+        "trace": "The profile informs the style estimate and then the strategy. The tutor combines this strategy with a Socratic prompt and dialogue history. The problems used to build the dataset do not show live retrieval during tutoring.",
+        "assessment": "Of 1,410 simulated dialogues, 150 were held out for testing. The mean across reference-based metrics was 34.55 with PACE and 32.65 without student simulation. GPT-4 also ranked responses against profiles. No learner completed a knowledge assessment.",
+        "gaps": "The comparison removes both style inference and strategy construction. These serve the same personalization function. It does not isolate a profile variable or show that the inferred style is accurate. The separate Socratic prompt comparison changes teaching technique.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Mean reference-based response score was 34.55 with PACE and 32.65 without student simulation.",
+            "location": "PDF p. 6, Table 1 and Section 5.2.",
+            "basis": "Both versions generate tutoring replies. The change removes the style simulation and its teaching strategy together. The endpoint concerns response quality in simulation."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "GPT-4 ranked reply personalization and consistency with the simulated persona. PACE ranked favorably against other models, including for unseen personas.",
+            "location": "PDF pp. 6-7, Sections 5.3-5.4, Table 3 and Figs. 4-5.",
+            "basis": "The judge compares replies with persona attributes and preferences. These ratings test profile fit. They do not measure prediction accuracy."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00238",
+      "title": "FACET: Teacher-Centred LLM-Based Multi-Agent Systems-Towards Personalized Educational Worksheets",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2508.11401v5",
+      "publication": "https://doi.org/10.48550/arxiv.2508.11401",
+      "worksheet_pdf_sha256": "603b0aca2562fa2b64cf11280e76cf23972160f8220517c241bef19809320fa0",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 4-7, Fig. 2 and Table 1. See Appendix B teacher prompt and Appendix C, Tables 2 and 5, pp. 10-12.",
+        "reason": "The teacher agent uses learner proficiency and motivation to adapt the difficulty, sequence and guidance in a mathematics worksheet.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "The FACET teacher agent.",
+        "action": "Choose the level of cognitive demand for the worksheet tasks.",
+        "trace": "The learner agent supplies a simulated profile. The teacher prompt specifies three levels from reproduction to generalization. The teacher selects tasks against current proficiency and adjusts guidance for motivation. A separate agent evaluates the worksheet.",
+        "assessment": "Five teachers judged the worksheets for four profiles. Mean suitability was 5.05 out of 6. The evaluator agent also rated the materials over ten iterations per profile. No pupils took a test.",
+        "gaps": "The methods mention a conventional worksheet. Table 1 reports two groups of judges for personalized outputs and supplies no paired result with profiles disabled. The agent means in the table differ from the prose. The structure rating does not verify each task against its designated cognitive level.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "fit"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "human",
+            "measure": "Teachers rated profile suitability at 4.8, 4.9, 5.1 and 5.4 across four profiles, averaging 5.05 on the reported six-point scale.",
+            "location": "PDF pp. 5-7, teacher evaluation and Table 1. Appendix C, Table 5.",
+            "basis": "The criterion asks whether the generated tasks suit the supplied knowledge and motivation profile. No predicted student state was checked against observed performance."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Table 1 gives automated suitability scores of 6.0, 6.0, 6.0 and 5.9. The text reports 4.78. The two summaries do not reconcile.",
+            "location": "PDF pp. 6-7, agent evaluation and Table 1.",
+            "basis": "The evaluator agent judged fit over ten iterations per profile. These are automated ratings of worksheets, separate from the five teachers and from learner outcomes."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00281",
+      "title": "Using Generative AI and Multi-Agents to Provide Automatic Feedback",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2411.07407v1",
+      "publication": "https://doi.org/10.48550/arxiv.2411.07407",
+      "worksheet_pdf_sha256": "e4f76c03865b19303b1c4bdf15c11e6abf261493d6cbd9a1bb123781511f07b4",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 5–8, §§4.2–4.3, pp. 8–10, §5 and Table 1, prompt appendix p. 13.",
+        "reason": "One agent creates feedback from a science response and scoring criteria. A second checks the draft for unsupported praise and inference and can revise it.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "single",
+        "actor": "Feedback generation agent, followed by a validation agent",
+        "action": "Generate the initial feedback against the item rubric.",
+        "trace": "The generator receives the student answer, task and three scoring components. The validator applies quality rules to the draft. The response is task evidence. The system does not need a stored estimate of the student’s mastery to act.",
+        "assessment": "Two science education researchers rated feedback on 240 responses. Table 1 gives 37 versus 3 instances of excessive praise and 68 versus 17 of excessive inference for single-agent and multi-agent feedback. No student improvement test was reported.",
+        "gaps": "The comparison adds validation and rewriting. It does not vary the scoring rubric alone. The table pairs 68 with 27.20%, whereas 68 of 240 is 28.33%. Retain the source counts and check the denominator before quoting the percentage. A broader criterion that includes validation rules could count a downstream output-quality test.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00283",
+      "title": "MathVC: An LLM-Simulated Multi-Persona Virtual Classroom for Collaborative Mathematical Problem Solving",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2404.06711v3",
+      "publication": "https://doi.org/10.48550/arxiv.2404.06711",
+      "worksheet_pdf_sha256": "542fec742d9d676a5791f44b75f05b64d8d4351fdff7a95de2f48b092dc4db0a",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 5–8, Fig. 2 and Table 1, pp. 9–11, §4 and Table 3, pp. 22–24, prompt appendix.",
+        "reason": "The system uses dialogue history to select the next speaker and a simulated peer’s current understanding to choose a contribution to mathematical problem solving.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Dialogue Act Generator for the selected virtual peer",
+        "action": "Choose a dialogue act appropriate to the peer’s understanding and the collaborative problem-solving stage.",
+        "trace": "The planner selects a speaker from dialogue history. The persona module updates the simulated peer’s understanding. The act generator receives that profile, the history and the acts permitted for the current stage. A response generator then writes the message.",
+        "assessment": "Fourteen middle school participants completed the study. Table 3 gives a mean of 4.36 out of 5 for perceived constructive interaction with peers. The exit ratings and interviews concern participants’ experience.",
+        "gaps": "If choosing who speaks is the focal action, trace the speaker prompt separately. It does not document reading the entire simulated learner profile. The stage-specific act criteria and profile first appear together in the act generator. No direct test of that choice was identified.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00345",
+      "title": "Intelligent Tutoring System for Moral Philosophy",
+      "scope": "access",
+      "source": "https://ieeexplore.ieee.org/abstract/document/10051265",
+      "publication": "https://doi.org/10.1109/centcon56610.2022.10051265",
+      "answer": {
+        "decision": "unresolved",
+        "where": "Abstract.",
+        "reason": "The learner agent appears to use a profile for recommendations. A separate scaffolding agent examines a learning statement and offers reflective guidance. A sufficiently specific design can qualify. Include the design if at least one of the two educational choices is specified. Exclude if only names, intended responsibilities or future functions are given.",
+        "assessment": "Do not count a planned biological agent as an implemented mechanism. A content repository alone does not establish retrieval.",
+        "gaps": "The original paper has not yet been checked in full. Find one rule linking an element of the learner’s statement to a question, recommendation or item in the moral repository. Identify the actor and whether the rule was implemented.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00453",
+      "title": "Goal Ontology for Personalized Learning and Its Implementation in Child's Health Self-Management Support",
+      "scope": "focus",
+      "source": "https://pure.tudelft.nl/ws/portalfiles/portal/176408048/Goal_Ontology_for_Personalized_Learning_and_Its_Implementation_in_Childs_Health_Self-Management_Support.pdf",
+      "publication": "https://doi.org/10.1109/tlt.2023.3326892",
+      "worksheet_pdf_sha256": "3e0359b2685ca22e975df1ee3816c18ecc5027e733ae235a9faf1db5361ae9eb",
+      "answer": {
+        "decision": "include",
+        "where": "IEEE Transactions on Learning Technologies 17 (2024). Delft repository PDF pp. 12-16, printed pp. 912-916. See automated selection and Figs. 7-8, then Section IV.C.1 and IV.C.3.",
+        "reason": "After the child and clinician choose an objective, PAL activates prerequisite goals and selects eligible activities using the device and location recorded for that child.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "The automated objective and task selector in PAL.",
+        "action": "Select the relevant tasks and prerequisites for the chosen learning goal.",
+        "trace": "PAL follows the goal hierarchy and applies ontology rules for membership, prerequisites and task links. It looks up candidate tasks, filters them by the child profile and offers the lowest active difficulty. The people choose the initial goal. Progress is updated in a later operation.",
+        "assessment": "Both cycles set personal goals. Fourteen children received generic content and ten received activities filtered by goal. The authors report no significant questionnaire difference. Self-reported completion and use of the dashboard provide no scored learning comparison.",
+        "gaps": "One nurse commented on the clarity and coverage of goals on p. 915. This is a qualitative appraisal of the objectives. No reference set or systematic check of selected tasks or ontology links is given. ",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "input",
+            "test": "no"
+          },
+          "O": {
+            "role": "input",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00456",
+      "title": "Research on Personalized Cognitive Graph Based on Large Language Models (LLM) for Education",
+      "scope": "access",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11328431",
+      "publication": "https://doi.org/10.1109/fie63693.2025.11328431",
+      "answer": {
+        "decision": "unresolved",
+        "where": "Indexed abstract, IEEE FIE. Original full text still needed.",
+        "reason": "A learner cognitive graph and a data-collection agent are described. The critical uncertainty is how the graph produces an educational action. Prediction and intervention are different steps. Include if the system chooses a concrete teaching action or carries out a specified educational support decision such as selecting a diagnostic probe. Exclude generic prediction, extraction or data collection without such a choice.",
+        "assessment": "Score graph accuracy separately from support delivered to a learner. A bias check on extraction does not establish a teaching effect.",
+        "gaps": "The original paper has not yet been checked in full. Check the graph update procedure, the reinforcement-learning action space and intervention examples. Trace an observed event to a graph state and then to a selected intervention.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00500",
+      "title": "The Collaborative Intelligent Mathematics Tutoring Agent Platform",
+      "scope": "access",
+      "source": "https://ieeexplore.ieee.org/abstract/document/10807452",
+      "publication": "https://doi.org/10.1109/ica63002.2024.00041",
+      "answer": {
+        "decision": "unresolved",
+        "where": "abstract",
+        "reason": "The mathematics homework platform offers explanatory videos, assessment and personalized tutoring. The abstract leaves open who chooses the video or next task. Include if the system selects material or support from the problem or learner response. Exclude if it only hosts videos, collects answers or supplies a fixed workflow.",
+        "assessment": "Check whether testing refers to platform performance, student experience or an identifiable scored learner task.",
+        "gaps": "The original paper has not yet been checked in full. Inspect the homework workflow and examples. Does an error or question trigger a particular resource, hint or assessment, or does the learner choose from a static menu?",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00504",
+      "title": "Breaking out of the Lab: Mitigating Mind Wandering with Gaze-Based Attention-Aware Technology in Classrooms",
+      "scope": "focus",
+      "source": "https://par.nsf.gov/servlets/purl/10284389",
+      "publication": "https://doi.org/10.1145/3411764.3445269",
+      "worksheet_pdf_sha256": "e2cd01e3b13acb32c0384969b82720da414cc8d3cda6881f7484ad324e844c73",
+      "answer": {
+        "decision": "include",
+        "where": "PDF pp. 6–8 and 12–17, especially §§7.1–7.2, Table 1 and Fig. 8.",
+        "reason": "Guru uses a gaze-based estimate of mind wandering to decide when to intervene in a biology lesson.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "single",
+        "actor": "Guru intervention trigger",
+        "action": "Decide whether to intervene now during the tutoring session.",
+        "trace": "The detector produces a probability from gaze. A rule applies the probability and constraints on the timing of interventions. The active control feeds simulated probabilities to that same rule. The third arm receives no intervention.",
+        "assessment": "Study 2 randomized 184 pupils, 107 live, 41 simulated and 36 without intervention. There was no overall condition effect on immediate scores. A three-week retention advantage concerned low prior knowledge and sessions with one intervention. Analysis was by session and excluded zero-trigger sessions in the live group.",
+        "gaps": "Use the live versus simulated contrast to classify the input change. The comparison with no intervention changes access. Exposure groups were formed after assignment. A delayed subgroup result cannot establish an overall randomized benefit.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "representation",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "In the pilot with 24 undergraduates, intervention count correlated with a self-report of mind wandering (rho .48).",
+            "location": "PDF p. 13, end of §6",
+            "basis": "This checks whether the number of triggers tracks reported wandering at session level. It does not validate the accuracy of each trigger."
+          },
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "isolated",
+            "endpoint": "learner",
+            "measure": "Live versus simulated probabilities, immediate posttest and three-week retention. The authors report a delayed condition by pretest interaction (p = .009).",
+            "location": "PDF pp. 13–17, §7.1.1, §7.2.2, Fig. 8",
+            "basis": "The timing rule and eye tracking were retained. Only the signal source changed in the intended contrast. The learner outcomes were recorded after the decisions."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00511",
+      "title": "Adaptive Multi-Agent Tutoring AI for Multimodal Mathematics Conversational Learning",
+      "scope": "access",
+      "source": "https://hdl.handle.net/10468/18365",
+      "publication": "https://doi.org/10.1145/3746274.3760396",
+      "answer": {
+        "decision": "unresolved",
+        "where": "abstract",
+        "reason": "The repository abstract links observed mathematics difficulties to learning records and suggestions for videos or practice. It describes five specialized agents and a ninth-grade evaluation. Include if a named actor selects the next task or video using the difficulty or problem. Exclude if personalization is only a general claim and the system only presents user-requested content without selection.",
+        "assessment": "Confirm the Vietnam sample, score instrument, timing and comparator. The accepted manuscript was listed but the repository file could not be retrieved here.",
+        "gaps": "The original paper has not yet been checked in full. Open the accepted manuscript listed in Cork as 2025_ACMMM_AIQAM_MATH.pdf. Trace a failed step from the Verifier to a specific assignment by Practice or Tutor. Identify whether the choice reads a stored state or the latest question.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00569",
+      "title": "A Holistic Approach to Academic Advising Through Fuzzy Logic, Semantic Web Technologies, and Expert Reasoning in Engineering Education",
+      "scope": "access",
+      "source": "https://www.cispee2025.ips.pt/files/ATAS_CISPEE.pdf#page=51",
+      "publication": "https://doi.org/10.1109/cispee64787.2025.11123993",
+      "answer": {
+        "decision": "unresolved",
+        "where": "abstract",
+        "reason": "EDUC8EU appears to match academic interests and skills to pathway or career advice with fuzzy reasoning. The key distinction is a learner-specific recommendation versus a general career lookup. Include a defined educational advising decision. Classify general advising as a support function unless a specified instructional task is shown. Exclude a static directory or a generic labour-market matching tool.",
+        "assessment": "Confidence, satisfaction and perceived alignment do not constitute a knowledge assessment. The conference booklet on p. 51 provides an abstract only.",
+        "gaps": "The original paper has not yet been checked in full. Check a fuzzy rule, example student profile and resulting ranked courses or pathways. Determine whether the system consults ESCO or O*NET during selection or only during design.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00622",
+      "title": "Generative Students: Using LLM-Simulated Student Profiles to Support Question Item Evaluation",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2405.11591v1",
+      "publication": "https://doi.org/10.1145/3657604.3662031",
+      "worksheet_pdf_sha256": "793139b5dc2cc9cb5851aaa58023561f40495195ceaf83620ce1439101b40fc5",
+      "answer": {
+        "decision": "include",
+        "where": "Learning @ Scale 2024, PDF pp. 4–5, Fig. 2 and §4.1, pp. 7–10, §§5.3–7 and Tables 4–5 and 8.",
+        "reason": "The simulator uses a pupil profile and a set of usability rules to predict an answer. The instructor uses predicted answers to revise quiz items.",
+        "task": "support",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "GPT-4 acting as a simulated student",
+        "action": "Choose a quiz option under specified knowledge and confusion assumptions.",
+        "trace": "The model receives the question and a profile specifying which usability rules are mastered, confused or unknown. The named rules describe the content that the profile represents. The teacher decides how to revise items later.",
+        "assessment": "The technical study compares 45 simulated profiles with data from 100 students. A separate classroom study assigned two quiz forms to 147 and 133 students. The revised items were easier on average. Scores on different questions do not establish learning gains.",
+        "gaps": "Treat the confusion pair as a learner input. No intervention on that pair was assigned to the 280 students. Count the classroom score separately if assessed item performance is eligible. Under a learning-gain criterion it would fall outside.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "isolated",
+            "endpoint": "technical",
+            "measure": "Changing only the confused pair changes the selected distractor on Q15.",
+            "location": "PDF p. 7, §5.3.1",
+            "basis": "A matched example holds mastered rules fixed. It illustrates a response change in simulation and gives no average effect on learners."
+          },
+          {
+            "category": "L",
+            "test": "representation",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "The correlation between simulated and observed item means was .72.",
+            "location": "PDF pp. 8–9, §6, Tables 4–5",
+            "basis": "Agreement across item averages does not validate the diagnosis of an individual student."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00702",
+      "title": "Teaching and learning with children: Impact of reciprocal peer learning with a social robot on children's learning and emotive engagement",
+      "scope": "focus",
+      "source": "https://dspace.mit.edu/server/api/core/bitstreams/e13c29ed-09eb-4f3a-afce-11c0d4b9d331/content",
+      "publication": "https://doi.org/10.1016/j.compedu.2020.103836",
+      "worksheet_pdf_sha256": "776d49dd5b11814a5ad004cda8ee4d2ec7f659cd36ca4b7dc1726d0824d53f2e",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 8–10, §4 and Table 1, pp. 11–13, Fig. 5, Tables 2–3 and Fig. 6. The MIT cover adds one page.",
+        "reason": "The robot uses the child’s progress in a vocabulary game to decide whether to tutor the child or to take the role of a learner.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "single",
+        "actor": "Active role-switching policy in the peer robot",
+        "action": "Choose the tutor or tutee role on the next turn.",
+        "trace": "The state records turns, previous tutor-role occurrences and the number of objects the child correctly found. The peer policy selects a role. Fixed tutor and fixed tutee conditions restrict the set of available roles.",
+        "assessment": "The analysis includes 59 children. Peer, tutor and tutee means were 7.37, 6.00 and 4.63 immediately, and 6.05, 5.10 and 4.74 after three weeks. Eleven words were tested. The paper distinguishes pairwise results from an ordered trend.",
+        "gaps": "Record a delayed assessment and a broader policy contrast. Fixed roles change both the teaching opportunities and the use of state information. No direct test of the learner estimate is established by these scores. An ordered trend does not establish a significant difference between each pair.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00806",
+      "title": "Multi-Agent Collaborative Intervention System Based on Reinforcement Learning Dynamic Path Planning in Lifelong Education",
+      "scope": "access",
+      "source": "https://openalex.org/W4417072840",
+      "publication": "https://doi.org/10.1145/3768421.3768475",
+      "answer": {
+        "decision": "unresolved",
+        "where": " abstract",
+        "reason": "MACIS models learners and educational factors as interacting agents. The abstract describes simulated path planning and a reduction in average learning time. Include if a policy maps a learner state to a defined learning resource, order or intervention. Exclude a generic optimization exercise that never specifies an educational action.",
+        "assessment": "Classify the reported time reduction as simulation evidence unless a separate classroom evaluation is reported.",
+        "gaps": "The original paper has not yet been checked in full. Find the optimization objective, simulated learner state and the actual action chosen at each step. Look for an example in which changing knowledge or pace changes a recommended activity.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "R00837",
+      "title": "LLM-Assisted Personalized Experimental Teaching System for Computer Network",
+      "scope": "access",
+      "source": "https://openalex.org/W7155645226",
+      "publication": "https://doi.org/10.1145/3802607.3802636",
+      "answer": {
+        "decision": "unresolved",
+        "where": "abstract",
+        "reason": "The indexed abstract connects quiz and homework performance to estimated weaknesses at individual OSI layers and generation of laboratory exercises of varying difficulty. Include if the documented design links a weakness to selection or generation of a lab. Exclude if the model only reports weaknesses and leaves the instructional choice entirely to a person.",
+        "assessment": "Inspect the two-class comparison for numbers assessed, assignment method, assessment conditions, scores and timing. Separate enthusiasm and teaching workload from demonstrated skill.",
+        "gaps": "The original paper has not yet been checked in full. Check the Stuformer output and the input to the exercise generator. Verify how a low estimate for an OSI layer changes the topic or difficulty and whether the generator or an instructor chooses it.",
+        "access": "partial",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S008",
+      "title": "GraphMASAL: A Graph-based Multi-Agent System for Adaptive Learning",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2511.11035v1",
+      "publication": "https://doi.org/10.48550/arXiv.2511.11035",
+      "worksheet_pdf_sha256": "d3489369b7fde16d33184297aba65235918bc4f743b310cd33ea8ae46114c301",
+      "answer": {
+        "decision": "include",
+        "where": "GraphMASAL, arXiv:2511.11035v1. PDF pp. 3-4, Fig. 1 and §3.3, p. 6 Algorithm 2, pp. 7-8 Tables 1-3.",
+        "reason": "The tutor diagnoses errors and plans a route from mastered concepts to weak concepts in physics.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "separate",
+        "actor": "Planning Agent, MSMS planner",
+        "action": "Choose prerequisite paths covering the student's weak concepts.",
+        "trace": "Diagnosis updates mastery. Algorithm 2 takes graph G and the mastered and weak concept sets S and W. The retrieval tool searches and reranks items separately. Figure 1 shows later synthesis by the tutor.",
+        "assessment": "Fifteen simulated profiles generated 15 attempts each. The reference planner received full metadata. Three physics educators rated 50 diagnosis and plan pairs. Correlation with ratings was .65 for diagnosis and .68 for planning.",
+        "gaps": "The retrieval tool is available to the system. Algorithm 2 does not list retrieved items among its inputs. The earlier graph update creates the diagnosis. Planning is the first explicit choice using the resulting state and prerequisites. The diagnosis F1 concerns concept diagnosis against a richer reference. Under a broader definition this could test a mastery estimate. The bi-encoder comparison changes retrieval and optimization together. I would keep both qualifications separate from the graph-only path comparison.",
+        "roles": {
+          "R": {
+            "role": "elsewhere",
+            "test": "no"
+          },
+          "G": {
+            "role": "input",
+            "test": "yes"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "fit"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "G",
+            "test": "comparison",
+            "link": "intermediate",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Diagnostic F1 .74 with graph and .63 without it.",
+            "location": "p. 7, Table 1",
+            "basis": "The graph contrast concerns diagnosis."
+          },
+          {
+            "category": "G",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Coverage .98 vs .78 and PathSim .857 vs .63 with and without the graph.",
+            "location": "p. 8, Table 2",
+            "basis": "The planned route is the output. Removing graph access affects several graph operations."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Proportion of weak concepts covered by MSMS .98.",
+            "location": "pp. 7-8, §4.2.3 and Table 2",
+            "basis": "Coverage measures fit to the supplied weak concept set."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S011",
+      "title": "Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2604.04237v1",
+      "publication": "https://doi.org/10.48550/arXiv.2604.04237",
+      "worksheet_pdf_sha256": "b8d36cb941e9a1f3f9c794367bc53cab01d4ddeab1c6b447ce0fd709cc3cf2ec",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 6–8, Eqs. 1–2, pp. 11–14, Fig. 1 and Table 2, pp. 19 and 23–24, Tables 4 and 8.",
+        "reason": "SmartTutor uses a simulated student's concept mastery and Python prerequisites to decide which concepts are available for tutoring. \nIt selects among eight teaching actions.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "SmartTutor prerequisite mask (constraint C1) before bandit selection",
+        "action": "Decide whether an action targeting a given concept is admissible.",
+        "trace": "The mask follows incoming prerequisite edges in a 27-concept graph. Every prerequisite must meet the specified mastery threshold in the current student state. The cognitive-demand floor (C3) imposes a separate restriction. The simulation updates mastery heuristically, although the formal account discusses Bayesian tracing.",
+        "assessment": "Each condition included 30 simulated sessions of 150 interactions across three profiles. No human learner assessment was conducted. Table 5 gives simulated mastery gains. The prerequisite violation rate was fixed at zero by convention and omitted from aggregate scoring.",
+        "gaps": "Code the threshold as an operational mastery criterion. The separate demand floor regulates the sequence of actions. Removing it changes a policy constraint and does not directly test the prerequisite threshold. A comparison of permitted concepts against an external reference is absent.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "input",
+            "test": "yes"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "G",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "isolated",
+            "endpoint": "technical",
+            "measure": "Removing C1 raised the reward-hacking index from 0.102 to 0.240 and the fraction of windows below the demand floor from 0.058 to 0.604. Pedagogical appropriateness remained 1.000.",
+            "location": "PDF pp. 13–14 and 23–24, Table 8",
+            "basis": "The contrast disables prerequisite masking while retaining C3 and the reward weights. These measures summarize later behavior. They cannot establish whether the original mask admitted the right concepts."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S024",
+      "title": "A Theory of Adaptive Scaffolding for LLM-Based Pedagogical Agents",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2508.01503v2",
+      "publication": "https://doi.org/10.1609/aaai.v40i3.37154",
+      "worksheet_pdf_sha256": "d5a1b0c94a786a27931c150f79b0d6fd63bde145fb07289266e1a9e78caa4069",
+      "answer": {
+        "decision": "include",
+        "where": "arXiv:2508.01503v2, PDF pp. 3–4, sections 4.1–4.2 and Fig. 2, pp. 4–6, sections 5.1–5.2 and Tables 1–2.",
+        "reason": "Inquizzitor grades a student's formative response and uses the resulting mastery evidence and rubric to decide which gap to address in feedback.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Inquizzitor adaptive decision module",
+        "action": "Choose personalized feedback and a next step after a formative assessment.",
+        "trace": "The assessment module applies the rubric to a response and stores its score and justification. The adaptive module reads this evidence with curriculum and rubric information. It then generates feedback. The authors kept course material in context. The hierarchy used by the evaluation judge is separate from the feedback agent.",
+        "assessment": "The study involved 104 students, 282 formative assessments and 288 conversations containing 3,413 agent utterances. The evaluation concerns scoring agreement and the content of feedback. The marks provide a benchmark and input to guidance. The study gives no subsequent test showing what students learned from that guidance.",
+        "gaps": "Keep the criterion check on feedback distinct from the earlier scoring test. The initial-guidance judgment is evidence of fit to assessed mastery. It supplies no independent check that the learner estimate is accurate. Prompt changes for scoring do not vary how the feedback module uses mastery.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "fit"
+          },
+          "C": {
+            "role": "input",
+            "test": "yes"
+          }
+        },
+        "measures": [
+          {
+            "category": "C",
+            "test": "output",
+            "link": "intermediate",
+            "change": "none",
+            "endpoint": "human",
+            "measure": "For 50 held-out responses per assessment, the final prompt variants yielded micro-F1 scores of 72%, 78% and 86% on FA2, FA3 and FA4.",
+            "location": "PDF pp. 4–5, section 5.1 and Table 1",
+            "basis": "Human scores establish a rubric-based reference for grading. The adaptive module receives that grade before it selects a response."
+          },
+          {
+            "category": "C",
+            "test": "output",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "The share of utterances offering explicit next steps linked to rubric gaps was 28.59%, 21.18% and 18.36% across FA2–FA4.",
+            "location": "PDF pp. 5–6, section 5.2 and Table 2, GS column",
+            "basis": "A model judge evaluated the actual guidance against the goal-setting criterion. A sample was checked against human judgments. This is a criterion-based output assessment."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Initial guidance was judged appropriate for the student's assessed level in 59.26%, 65.88% and 62.20% of cases across FA2–FA4.",
+            "location": "PDF pp. 5–6, section 5.2 and Table 2, ZPD column",
+            "basis": "The model judged initial scaffolding using assessment evidence. The supplied mastery estimate remained fixed, so the measure concerns fit."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S031",
+      "title": "BEAGLE: Behavior-Enforced Agent for Grounded Learner Emulation",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2602.13280v2",
+      "publication": "https://doi.org/10.48550/arXiv.2602.13280",
+      "worksheet_pdf_sha256": "b974e1df350b09f3e234f48517a0b185a8a97daba5ccc4fe5f9d1f2c4b785ad1",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 3–5, Fig. 2 and Eqs. 1–2, pp. 7–9, Table 2 and Fig. 11, pp. 21 and 23–27, Appendices B.2 and C.",
+        "reason": "BEAGLE simulates a novice programmer. Its Strategist converts estimates of concept mastery, behavioral state and execution feedback into an intended next step.",
+        "task": "support",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Strategist in the simulated learner agent",
+        "action": "Select the next goal, mindset and directive for the simulated programming task.",
+        "trace": "The controller estimates mastery for each knowledge component. Blocked concepts and partial knowledge restrict which ideas the learner can use. The Strategist receives these constraints in the shared context and chooses a directive in Eq. 1. The Executor then receives the directive and constraints to produce code and speech in Eq. 2.",
+        "assessment": "The ablation uses 50 simulations with a 30-step limit. Human programming traces provide reference behavior. Human observers judge whether traces look authentic. Neither is a test of a human learner's knowledge after instruction.",
+        "gaps": "The recurrence statistic concerns errors in generated code across a run. It would count as closer evidence for executing a simulated error if execution were selected. The Strategist already receives the concept constraints, so its earlier directive is the relevant decision. The paper gives no independent score for the directive.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Error recurrence was 86.2% with the full agent and 90.2% without Bayesian knowledge tracing. Behavioral divergence was 0.31 and 0.26, respectively.",
+            "location": "PDF pp. 7–8 and 31, Table 2 and Eq. 24",
+            "basis": "Equation 24 averages the fraction of encountered error types repeated within each run. \nThe task is retained and knowledge tracing varies. \nThe outcome follows code execution and gives no score for the planning directive."
+          },
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "isolated",
+            "endpoint": "technical",
+            "measure": "In the illustrated run the agent used the mathematics library when available and wrote inaccurate approximations when access to that knowledge was blocked.",
+            "location": "PDF pp. 9 and 21, Fig. 11 and Appendix B.2",
+            "basis": "The deliberate knowledge restriction applies to both actors. The example shows generated code, without a direct measure of planning or a frequency estimate."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S032",
+      "title": "DentEval: Fine-tuning-Free Expert-Aligned Assessment in Dental Education via LLM Agents",
+      "scope": "focus",
+      "source": "https://doi.org/10.1007/978-3-032-04971-1_14",
+      "publication": "https://doi.org/10.1007/978-3-032-04971-1_14",
+      "worksheet_pdf_sha256": "c53cd1c3c1b4a8f40eda59e9f0653cb739ccf8a0ee5888ea4fb4e23166650903",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 3-8, §§2.1-2.2 and 3.1-3.4, Eqs. 2-3, Tables 1 and 3.",
+        "reason": "The system scores dental assignments using handbook evidence, examples and a predefined marking rubric.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Evaluation agent in Eq. 3",
+        "action": "Assign a rubric score to each student response using evidence-derived reference answers.",
+        "trace": "Search retrieves handbook chunks and rechecks sufficiency. A dental academic agent constructs sample answers from the evidence. The scoring agent first combines those answers with the rubric and student answer. Voting follows individual scores.",
+        "assessment": "For each of two questions, six answers served as examples and 22 as test cases. The set combines student answers and responses simulated by academics. The endpoint is grading agreement.",
+        "gaps": "Only the retrieval-only and zero-shot rows can support a retrieval contrast. The full model also changes reference generation and role prompts. The text describes a combined RAG and SAG condition but the table labels it SAG.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "yes"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "yes"
+          }
+        },
+        "measures": [
+          {
+            "category": "R",
+            "test": "fidelity",
+            "link": "intermediate",
+            "change": "none",
+            "endpoint": "human",
+            "measure": "Academic reviewers confirmed factual consistency of the reference summaries.",
+            "location": "p. 4, §2.1, sufficiency check",
+            "basis": "Qualitative review precedes the grading decision. Reviewer counts and agreement are absent."
+          },
+          {
+            "category": "R",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Question 1 accuracy 54.5% with SR-RAG vs 9.1% zero-shot. Question 2 accuracy 68.2% vs 50.0%.",
+            "location": "p. 8, Table 3",
+            "basis": "The grading task remains. Retrieval includes search, summary and sufficiency checking. Table 3 abbreviates this row as RAG for question 2."
+          },
+          {
+            "category": "C",
+            "test": "output",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Full-model accuracy 68.2% on each question. Rank correlations .7447 and .9259.",
+            "location": "pp. 6-8, Tables 1 and 3",
+            "basis": "The scoring benchmark uses academic rubric marks. It evaluates alignment with those marks."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S038",
+      "title": "LLM-powered Multi-agent Framework for Goal-oriented Learning in Intelligent Tutoring System",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2501.15749v1",
+      "publication": "https://doi.org/10.1145/3701716.3715244",
+      "worksheet_pdf_sha256": "47ebcc98844c0cfc22cc793c68caa6ce0fdab6af94a0d1109c017ea2409a89bd",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 3-5, §§4.1-4.3, pp. 6-8 Table 1, Figs. 4-6.",
+        "reason": "GenMentor compares job requirements with a learner's skills, schedules study sessions and prepares personalized materials.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Content Creator during goal-oriented exploration",
+        "action": "Organize retrieved session information into a document outline for the learner.",
+        "trace": "The skill identifier maps job goals to required skills. The scheduler uses gaps and the learner profile. The content creator then searches by session title and organizes the findings using the profile, gap, path and session. Drafting and simulated feedback follow.",
+        "assessment": "The automated study used 200 resume and job combinations. On GPT-4o the final document received 4.17 for personalization versus 3.85 without refinement. Twenty employees rated the deployed system. The paper reports preferences and perceived usefulness.",
+        "gaps": "The search results appear in the prose but are implicit in the outline equation. If the requirement is explicit integration of retrieved passages, use section drafting. Both choices precede refinement. The no-refinement version removes both simulated feedback and revision. I would record this as a mixed stage. The profile match score of 4.1/5 in Fig. 6 is self-reported rather than a check of mastery against an independent assessment.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "fit"
+          },
+          "C": {
+            "role": "input",
+            "test": "yes"
+          }
+        },
+        "measures": [
+          {
+            "category": "C",
+            "test": "output",
+            "link": "intermediate",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "GPT-4o skill recall .67, precision .63 and goal alignment 4.28.",
+            "location": "p. 6, Table 1 and §5.2.2",
+            "basis": "The reference is the set of job requirements. This evaluates the skill list before content creation."
+          },
+          {
+            "category": "C",
+            "test": "comparison",
+            "link": "intermediate",
+            "change": "isolated",
+            "endpoint": "technical",
+            "measure": "Goal alignment 4.28 with reasoning tracks vs 4.05 without them.",
+            "location": "p. 6, Table 1",
+            "basis": "The variant omits track-based guidance in the skill mapping step."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "downstream",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Personalization ratings 4.17 for GPT-4o and 4.12 for Llama.",
+            "location": "pp. 6-7, Fig. 4",
+            "basis": "The evaluator judges final content against the supplied profile. These are fit scores."
+          },
+          {
+            "category": "C",
+            "test": "output",
+            "link": "downstream",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Final-document goal relevance is rated separately on a five-point scale.",
+            "location": "pp. 6-7, §5.2.4 and Fig. 4",
+            "basis": "The figure evaluates the finished document against the goal. It does not evaluate the initial outline."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S077",
+      "title": "OnlineMate: An LLM-Based Multi-Agent Companion System for Cognitive Support in Online Learning",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2509.14803v4",
+      "publication": "https://doi.org/10.48550/arXiv.2509.14803",
+      "worksheet_pdf_sha256": "3220b549301632bb6cad901015e6e8160e3ec88fe1ab364ae0ec653fff96163d",
+      "answer": {
+        "decision": "include",
+        "where": "arXiv:2509.14803v4, PDF pp. 2–5, sections 3.1–3.2 and 4.1–4.3, Figs. 1 and 3, pp. 5–8, sections 5.1–5.2 and Tables 1–2.",
+        "reason": "A discussion agent uses relevant course knowledge, inferred learner needs and a cognitive target to choose a response to a student's contribution.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "OnlineMate agent selected to speak",
+        "action": "Formulate an intervention that addresses the student's current understanding and encourages deeper reasoning.",
+        "trace": "The controller selects a speaker from context and persona. The speaker refines a hypothesis about the learner and infers a Bloom level. At response generation the agent receives this hypothesis, cognitive guidance and material retrieved from the course graph. The retrieval operation and the graph structure concern the same knowledge source.",
+        "assessment": "Across 20 simulated classroom sessions, model ratings of student contributions and human ratings of dialogues were reported. A separate ten-week classroom study enrolled 87 student volunteers and four teaching assistants. Observers rated discussion behavior. There was no separate test of subject knowledge and the human comparison changed the discussion partner.",
+        "gaps": "The speaker-selection rule does not document use of all four categories. The simulation changes cognitive guidance. The paper gives insufficient detail to separate the effect of estimating the learner's level from prompting for deeper reasoning. There is no independent validation of those estimates.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "input",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "unclear",
+            "endpoint": "technical",
+            "measure": "The model rated simulated student contributions at 5.20 out of 6 with cognitive scaffolding and 4.40 without it.",
+            "location": "PDF pp. 5–6, sections 4.3 and 5.1, Table 1",
+            "basis": "Both versions respond to simulated students. The comparison measures their subsequent contributions. The role of each part of the cognitive guidance procedure is unspecified."
+          },
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "unclear",
+            "endpoint": "human",
+            "measure": "Expert ratings of the simulated dialogues averaged 2.47 with cognitive scaffolding and 2.39 without it on a 0–3 scale.",
+            "location": "PDF p. 6, Table 1, Human Evaluation",
+            "basis": "Experts rated whole interactions, including participation and listening. These ratings do not assess a particular intervention against an independent learner profile."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S080",
+      "title": "Hierarchical Pedagogical Oversight: A Multi-Agent Adversarial Framework for Reliable AI Tutoring",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2512.22496v1",
+      "publication": "https://doi.org/10.48550/arXiv.2512.22496",
+      "worksheet_pdf_sha256": "8d6ae53dd9598579cf1a452e37c528a719f229573a154c902e270d4d496bd7e4",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 1-2, §§2-3, Tables 1-2 and p. 3 Appendices A-B.",
+        "reason": "The evaluator uses a learner dialogue and a proposed mathematics tutor response to judge error identification and guidance quality.",
+        "task": "support",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Lead Evaluator following the critics, Judge and Stress Analyst",
+        "action": "Assign mistake-identification and guidance-quality labels to the tutor reply.",
+        "trace": "Specialists derive the concept, engagement and understanding trajectory. Critics debate the response using that briefing. The Lead Evaluator receives the synthesis and applies explicit label definitions. Learner information reaches the decision through the debate.",
+        "assessment": "On 1,214 MRBench dialogues the full system reached macro F1 .845. Removing the briefing lowered it to .762. Removing the debate moderator lowered it to .803.",
+        "gaps": "The briefing combines conceptual analysis, engagement and understanding. Removing all three cannot isolate the learner estimate. The published evaluator prompt receives a summary, so direct access to every briefing field is uncertain. Record the removal of the briefing as a mixed stage in the notes. It removes concept analysis, engagement and understanding together. I would not credit a separate learner-model comparison.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "yes"
+          }
+        },
+        "measures": [
+          {
+            "category": "C",
+            "test": "output",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Mistake identification F1 .86, guidance F1 .83 and macro F1 .845.",
+            "location": "p. 2, Table 1 and p. 3, Appendix B",
+            "basis": "The labels are scored against benchmark judgments under explicit guidance categories."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S086",
+      "title": "Design and Implementation of the Multi-Agent System in Education",
+      "scope": "focus",
+      "source": "https://doi.org/10.18844/wjet.v13i4.6264",
+      "publication": "https://doi.org/10.18844/wjet.v13i4.6264",
+      "worksheet_pdf_sha256": "92f03b148fd27816603e17aad82e0acf6bcc870c29cb31e1919bb46e953b3ee3",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 11-16, printed pp. 785-790, §3.11, Figs. 3-4 and Table 10.",
+        "reason": "A university library recommender uses student and book information to suggest reading material.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Recommender agent, J48 classifier branch",
+        "action": "Predict interest in each candidate book and form the candidate list.",
+        "trace": "Student characteristics and book identifiers appear together in the learning file. The classifier produces candidates before the borrowing-frequency filter and union with the similarity lists. The union receives lists rather than raw profiles.",
+        "assessment": "Table 10 gives classifier sensitivity .79, specificity .89 and G .98. The database contains information on 4,660 students. The evaluation sample and split are unspecified.",
+        "gaps": "The classifier predicts borrowing at the candidate stage. Its scores do not validate the final list. Table 10 does not clearly define the statistic G. The paper does not assess reading or learning. I would credit the candidate decision once. The same borrowing labels give no independent check of the accuracy of the stored student profile. If the recommender serves only library circulation, classify the purpose as support.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "yes"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "no"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "R",
+            "test": "output",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Sensitivity .79 and specificity .89 for candidate predictions.",
+            "location": "p. 789, Figs. 3-4 and Table 10",
+            "basis": "The classifier supplies the candidate list. No ranked-list metric follows the union."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S126",
+      "title": "A Multi-Agent Collaborative Framework for Personalized Teaching: Dynamic Cognitive Modeling and Iterative Optimization Approach",
+      "scope": "focus",
+      "source": "https://dl.acm.org/doi/pdf/10.1145/3797552.3797712",
+      "publication": "https://doi.org/10.1145/3797552.3797712",
+      "worksheet_pdf_sha256": "a1c342e8a6a973cc2a765ff9d12af3d47b2398893f26e55994a53f895f0b71fd",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 3-7, §§3.2-3.4, 4.1-4.4 and Tables 1-2.",
+        "reason": "EduAdaptor adjusts algebra lessons using skill profiles. Low plan scores can trigger prerequisite review and a new lesson structure.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "separate",
+        "actor": "Evaluator Agent using 8DEA, followed by the IDOA optimizer",
+        "action": "Score the lesson plan against eight dimensions using the supplied profile and interaction history.",
+        "trace": "The resource agent ranks by topic, popularity and recency. The evaluator explicitly reads the plan, profile, history, test set and criteria. The optimizer then reads scores, two graphs and candidate plans. A shared dictionary does not show that one actor reads all four forms.",
+        "assessment": "Table 2 uses one profile and intermediate algebra problems. The classroom and tutoring descriptions refer to 30 and five students respectively. The paper gives no task scores, test specification or retention interval to verify the reported learner gains.",
+        "gaps": "The suggestion treats the evaluator as the earliest named step with explicit profile and criterion inputs. A later plan may embed retrieved material. The paper does not specify which resource or graph links reach the evaluator. The 8DEA versus CIDPP comparison changes the evaluation method, with totals of 93.0 and 87.9. It does not isolate a particular competency criterion. Under a broader task definition the plan itself is the output and the graph comparison is closer to that task.",
+        "roles": {
+          "R": {
+            "role": "elsewhere",
+            "test": "no"
+          },
+          "G": {
+            "role": "elsewhere",
+            "test": "yes"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "fit"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "G",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Removing the skill graph changed total score from 93.0 to 89.1 and targetedness from 90.7 to 72.3.",
+            "location": "pp. 6-7, §4.3 and Table 2",
+            "basis": "The graphs support plan construction and revision. The outcome is a score for completed plans."
+          },
+          {
+            "category": "G",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Removing the dialogue graph changed the total from 93.0 to 89.3.",
+            "location": "p. 7, Table 2",
+            "basis": "The second graph provides prior teaching steps for backtracking."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "intermediate",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Targetedness 90.7 with full system, 72.3 without the skill graph.",
+            "location": "pp. 6-7, Table 2",
+            "basis": "The rated plan is an input to the evaluator. The rating measures its fit to a supplied profile. It does not check the evaluator’s score against an external reference."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S127",
+      "title": "Design and Implementation of Multi-Agent Learning Algorithms for Adaptive Knowledge Construction",
+      "scope": "focus",
+      "source": "https://dl.acm.org/doi/pdf/10.1145/3761843.3764067",
+      "publication": "https://doi.org/10.1145/3761843.3764067",
+      "worksheet_pdf_sha256": "09368de45cd864c6a322f31ac5b26ac3e1f8a2ad2e1c5128d04203d05e7a54a1",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 3-5, §§2.2, 3.1-3.2, 4.1-4.3, Eq. 4 and Tables 1-2.",
+        "reason": "The system uses test and progress data to adapt a software engineering learning path.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Knowledge Construction Agent before the Learning Path Agent",
+        "action": "Align the existing graph with the learner state and update concept relations.",
+        "trace": "The Learner Modeling Agent derives a profile. The Knowledge Construction Agent aligns it with the graph and updates prior graph G(t-1). The path agent then uses the resulting relationships and learner information.",
+        "assessment": "The record covers 312 students, 120 in the adaptive group and 192 in the rule-based group. The study reports prediction, graph quality, path adaptability and efficiency. The results omit a separate assessed knowledge gain.",
+        "gaps": "The prose identifies learner-dependent graph updates, but Eq. 4 displays a graph union without an explicit state term. If the update is purely structural, the later path decision is the first joint use. Resource extraction builds the graph and does not specify retrieval for instruction. Goals lack an operational rule.",
+        "roles": {
+          "R": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "G": {
+            "role": "both",
+            "test": "yes"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "yes"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "L",
+            "test": "representation",
+            "link": "intermediate",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Knowledge-state prediction accuracy 91.2% vs 84.5%.",
+            "location": "p. 5, Tables 1-2",
+            "basis": "The learner estimate precedes the update. The reference label and split are unspecified."
+          },
+          {
+            "category": "G",
+            "test": "representation",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Graph quality 93.5% vs 80.8%.",
+            "location": "p. 5, Tables 1-2",
+            "basis": "The graph is the output. The measure combines accuracy, update speed and alignment without a scoring formula."
+          },
+          {
+            "category": "L",
+            "test": "fit",
+            "link": "downstream",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Learning path adaptability 89.7% vs 72.3%.",
+            "location": "p. 5, Tables 1-2",
+            "basis": "The later path is rated for responsiveness. Both graph updating and adaptation differ between groups."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S134",
+      "title": "Leveraging RAG with ACP & MCP for Adaptive Intelligent Tutoring",
+      "scope": "focus",
+      "source": "https://www.mdpi.com/2076-3417/15/21/11443",
+      "publication": "https://doi.org/10.3390/app152111443",
+      "worksheet_pdf_sha256": "10e3b342ee437cc295c939acc96b515ad1693d87128b5f96b1e7c292a2b24c94",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 9-11, Eq. 1, pp. 15-18, §§4.1-4.4 and Tables 3-4.",
+        "reason": "Course agents combine learning objectives, previous errors and course passages to select evidence for laboratory guidance.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Course agent performing context-aware re-ranking",
+        "action": "Reorder the 50 retrieved passages using the current session snapshot.",
+        "trace": "The router forwards session information. Dense search selects candidates. The re-ranker compares each candidate with session goals and recent mistakes. A later tutor adjusts the explanation and hint level. The laboratory and protocol examples illustrate this sequence.",
+        "assessment": "The benchmark uses 240 annotated question-answer pairs across two courses. Thirty-six students and 12 instructors rated outputs. Citation fidelity and appropriateness concern the final answers. The study does not report a scored learning comparison.",
+        "gaps": "Table 3 repeats the Recall@1 heading. Check MRR in the original table. Adding a single ranking term changed two sources of information. The learner row is marked unclear because recent errors never vary separately from learning objectives. For the strict input-specific count, credit retrieval only.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "yes"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "input",
+            "test": "unclear"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "R",
+            "test": "output",
+            "link": "same_action",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "MCP Recall@1 .64, MRR .73 and nDCG@10 .84.",
+            "location": "pp. 15-16, Table 3",
+            "basis": "The labels identify relevant chunks. This checks the selected evidence."
+          },
+          {
+            "category": "R",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "module",
+            "endpoint": "technical",
+            "measure": "Dense retrieval A vs MCP re-ranking C increased Recall@1 from .42 to .64 and MRR from .52 to .73.",
+            "location": "pp. 15-16, §4.2 and Table 3",
+            "basis": "The full re-ranking module adds instructor tags, age and MCP relevance."
+          },
+          {
+            "category": "R",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "isolated",
+            "endpoint": "technical",
+            "measure": "Heuristic B vs context C increased Recall@1 from .53 to .64 and MRR from .61 to .73.",
+            "location": "p. 11, Eq. 1 and pp. 15-16, Table 3",
+            "basis": "Both rankers include similarity, tag and age. Only the additional relevance term is specified as changing."
+          },
+          {
+            "category": "L",
+            "test": "comparison",
+            "link": "same_action",
+            "change": "joint",
+            "endpoint": "technical",
+            "measure": "B vs C, MRR .61 vs .73 with the learner-context term.",
+            "location": "pp. 11 and 15-16, Eq. 1 and Table 3",
+            "basis": "Keep the joint contrast visible. It tests the ranking term. The learner-specific contribution remains undetermined because objectives changed too. Do not count this as an isolated learner-model comparison."
+          },
+          {
+            "category": "R",
+            "test": "fidelity",
+            "link": "downstream",
+            "change": "none",
+            "endpoint": "technical",
+            "measure": "Supported factual statements increased from .68 to .86.",
+            "location": "p. 16, §4.3",
+            "basis": "The citation check assesses subsequent generated answers against passages."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S140",
+      "title": "Dynamic Assessment with AI (Agentic RAG) and Iterative Feedback: A Model for the Digital Transformation of Higher Education in the Global EdTech Ecosystem",
+      "scope": "focus",
+      "source": "https://www.mdpi.com/1999-4893/18/11/712/pdf",
+      "publication": "https://doi.org/10.3390/a18110712",
+      "worksheet_pdf_sha256": "a75463f40717ea406ddf7f70b91b9e51242375475b7479f911b6340a17117b73",
+      "answer": {
+        "decision": "include",
+        "where": "pp. 8–10, sections 3.1–3.3 and Fig. 2, pp. 14–15, Algorithms 1–2, pp. 16–20, Tables 3–5 and Fig. 7.",
+        "reason": "The programming feedback system uses the student's submission, diagnostic results, grading criteria and retrieved course material to select specific corrections.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Agentic retrieval and generation feedback engine",
+        "action": "Draft corrective feedback about the submitted concurrent program.",
+        "trace": "The controller plans rubric sections, retrieves evidence and runs checks. At G1 the engine uses the submission, diagnostics, rubric and retrieved evidence together. The verifier may request a revision. The individual progress predictions appear in a later optional modeling step. Algorithm 1 gives no return path into the next feedback prompt.",
+        "assessment": "All 35 students received scores on six successive assignments. Mean scores rose from 58.4 to 91.2 out of 100. Automated checks produced the scores. Tasks changed across iterations and all students received feedback. No separate delayed or transfer score is given.",
+        "gaps": "The feedback quality ratings cover accuracy, relevance, clarity and actionability. Inter-rater agreement of 0.78 concerns those ratings. \nNeither that agreement nor the presence of evidence IDs shows which retrieved passage or grading criterion informed a particular correction. The optional forecasting analysis deserves a separate decision if off-line learner prediction is in scope.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S144",
+      "title": "How to Build an Adaptive AI Tutor for Any Course Using Knowledge Graph-Enhanced Retrieval-Augmented Generation (KG-RAG)",
+      "scope": "focus",
+      "source": "https://arxiv.org/pdf/2311.17696v7",
+      "publication": "https://doi.org/10.48550/arXiv.2311.17696",
+      "worksheet_pdf_sha256": "cdd67c829b3bd6bfee622d51e2ee28a31fbcb1f309f3fbb18015200dd1345492",
+      "answer": {
+        "decision": "include",
+        "where": "arXiv:2311.17696v7, PDF pp. 2–3, Eqs. 2–4 and Figs. 4–5, pp. 4–5, Tables I–III.",
+        "reason": "The tutor uses the meaning of a finance question and connections among concepts in the course notes to select supporting material before answering.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Knowledge-guided retrieval module",
+        "action": "Expand the initial set of relevant passages by following links from the five most similar nodes.",
+        "trace": "Figure 5 ranks nodes by similarity to the query, follows edges from the selected nodes and joins the associated text. DeepSeek then writes the answer. Expert inspection of triples precedes retrieval. The proposed reuse of previous answers on p. 5 is a cost-saving option.",
+        "assessment": "After three hours of study and a 45-minute tutoring session, 76 students randomly allocated in groups of 38 took a ten-point finance quiz. Mean scores were 6.37 with graph-assisted retrieval and 4.71 with standard retrieval. Test-time AI access is unspecified. No follow-up or transfer test is reported.",
+        "gaps": "Keep retrieval as a common input and code the contrast under graph use. The authors report no passage-level reference set or retrieval accuracy for the selected step. Table I gives illustrative answers. Table II concerns perceptions. Neither validates the selected passages.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "no"
+          },
+          "G": {
+            "role": "input",
+            "test": "yes"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "C": {
+            "role": "inactive",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "G",
+            "test": "comparison",
+            "link": "downstream",
+            "change": "module",
+            "endpoint": "learner",
+            "measure": "The graph-assisted group scored 1.66 more points on average. The authors report Cohen's d = 0.86.",
+            "location": "PDF pp. 4–5, section IV.C and Table III",
+            "basis": "Both groups used a question-answering tutor. Graph traversal and context expansion are introduced together. The subsequent quiz measures performance after tutoring and cannot identify the accuracy of the retrieved passages."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    },
+    {
+      "record": "S156",
+      "title": "A multi-agent RAG system for generating SCORM courses from enterprise documents",
+      "scope": "focus",
+      "source": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1834985/full",
+      "publication": "https://doi.org/10.3389/frai.2026.1834985",
+      "worksheet_pdf_sha256": "935071cf23f704b7a9aa61a924fbceb16949912e36d2912c089f67f3d2d9518e",
+      "answer": {
+        "decision": "include",
+        "where": "Frontiers in Artificial Intelligence 9 (2026), 1834985, PDF pp. 3–5, sections 2.3–2.4 and Figs. 3–4, pp. 6 and 8–11, sections 3.1 and 3.3–3.4 and Table 1.",
+        "reason": "The system creates a training course from organizational documents. Once the course structure is approved, each lesson's objectives guide a search for material to teach.",
+        "task": "instruction",
+        "stage": "implemented",
+        "step": "shared",
+        "actor": "Lesson processing and retrieval pipeline",
+        "action": "Select candidate source passages using search queries derived from the lesson objectives and title.",
+        "trace": "The Architect derives objectives in the demonstration, which used no user-supplied goals. The lesson processor turns each approved title and its objectives into three to five queries. Each retrieves 50 candidate chunks. The reranker uses the title to retain 20. The workflow software is not an educational knowledge graph.",
+        "assessment": "The demonstration produced four modules and 16 lessons from three enterprise documents. The authors tested search separately on a labor-law corpus. No human learner completed a reported assessment. Displayed quizzes and a passing threshold describe the package.",
+        "gaps": "The retrieval comparison uses a different corpus and a known source for each generated query. It gives no direct measure of how the lesson objectives influence passage selection, whether a lesson covers those objectives, or whether the lesson is accurate.",
+        "roles": {
+          "R": {
+            "role": "input",
+            "test": "yes"
+          },
+          "G": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "O": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "L": {
+            "role": "inactive",
+            "test": "no"
+          },
+          "C": {
+            "role": "input",
+            "test": "no"
+          }
+        },
+        "measures": [
+          {
+            "category": "R",
+            "test": "comparison",
+            "link": "other_task",
+            "change": "isolated",
+            "endpoint": "technical",
+            "measure": "On 231 model-generated queries over 1,965 passages, recall at 15 rose from 0.503 to 0.817 and mean reciprocal rank from 0.388 to 0.684 when search was limited to the known source document.",
+            "location": "PDF pp. 8–9 and 11, sections 3.3–3.4 and Table 1",
+            "basis": "Only the search scope varied in the retrieval benchmark. The authors do not establish that the lesson processor knows the relevant document in advance."
+          }
+        ],
+        "access": "full",
+        "used": true,
+        "confirmed": true
+      }
+    }
+  ]
+}

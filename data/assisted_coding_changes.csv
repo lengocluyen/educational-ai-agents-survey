@@ -1,0 +1,5 @@
+﻿study_id,field,action,proposed,selected,test,pages,reason
+S135,ontology_semantic_web,alternative,0,4,none,8-10,"Section 3.3.1 defines entity classes, attributes and typed relations as semantic triples. Cypher templates use these types and constrain relation directions. This qualifies if the review counts a formal semantic schema embedded in a graph."
+S145,ontology_semantic_web,alternative,0,4,none,"5, 12",Section 3.1.3 describes a subject-specific schema used to annotate the text. The system also groups related entity types into broader categories. Entity extraction scores do not separately test this ontology.
+S147,ontology_semantic_web,alternative,0,4,none,"5-6, 8, 10",The system applies configured entity and relation types to extract and store course concepts and prerequisite links. Page 8 identifies this configuration as the domain ontology. The tests concern graph extraction.
+S154,learner_model,alternative,0,3,,"4-5, 7",The study planner represents the learner’s perceived level as a variable alongside the goal and time available. The paper gives limited evidence about how the prototype obtains or updates that level.

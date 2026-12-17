@@ -1,0 +1,4 @@
+cluster	red	green	blue
+1	0	119	187
+2	204	102	34
+3	0	153	136

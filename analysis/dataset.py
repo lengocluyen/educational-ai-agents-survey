@@ -71,7 +71,16 @@ class Survey:
         self.audit = indexed(read_csv(path / "secondary_audit.csv"), "secondary audit",
                              expected=self.ids)
         self.levels = {s: r["grounding_levels"] for s, r in self.review.items()}
-        self.status = {s: r["human_verification_status"] for s, r in self.review.items()}
+        # Baseline provenance fixes the historical subsets independently of later checks.
+        self.status = {s: r["baseline_extraction_status"] for s, r in self.review.items()}
+        self.assisted = {s for s, r in self.review.items()
+                         if r["human_verification_status"] == "assisted_source_check_six_fields"}
+        self.versions = indexed(read_csv(path.parent / "methodology" / "source_versions.csv"),
+                                "source versions", expected=self.ids)
+        self.flagged_sources = {s for s, r in self.versions.items()
+                                if r["exclude_repository_sensitivity"] == "yes"}
+        if self.ids - self.assisted != {"S167", "S168", "S169"}:
+            raise ValueError("Check coverage of the six assisted fields")
         for sid in self.ids:
             lev = self.levels[sid]
             if set(lev) != set(MECHANISMS) or any(
@@ -166,8 +175,10 @@ class Survey:
         return {
             "overall": self.ids,
             "excluding_explicit_preprints": self.ids - self.preprints,
+            "excluding_flagged_source_copies": self.ids - self.flagged_sources,
+            "without_uncertain_mechanisms": {s for s in self.ids if None not in self.levels[s].values()},
             "one_paper_per_family": self.ids - repeats,
             "original_papers": original,
-            "original_excluding_preexisting_pending": original - (pending - self.changed_levels),
-            "original_excluding_pending_grounding_updates": original - pending,
+            "original_excluding_four_initial_queries": original - (pending - self.changed_levels),
+            "original_excluding_22_flagged_at_baseline": original - pending,
         }

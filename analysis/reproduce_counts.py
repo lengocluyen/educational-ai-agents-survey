@@ -6,6 +6,7 @@ See analysis/README.md for how to generate both outputs in a separate folder.
 import argparse
 from collections import Counter
 from pathlib import Path
+from selection_figure import selection_counts
 
 from dataset import (CODES, CRITERIA, DATA, FEATURES, HERE, MECHANISMS, NEW,
                      PENDING, TESTS, Survey, read_csv, write_csv)
@@ -15,7 +16,32 @@ from network import check_or_build
 FIELDS = ("group", "category", "n", "denominator", "percentage", "note")
 
 
-def compute(d):
+def check_review_coverage(data, path):
+    """Count only the records covered by the original forms."""
+    # Historical review totals include the later exclusion S165. The
+    # portfolio and second MetaTutor article entered after those forms.
+    form_ids = data.assisted | {"S165"}
+    conditions = [r for r in data.conditions if r["study_id"] in form_ids]
+    volumes = {
+        "purpose": (len(form_ids), len(form_ids)),
+        "condition": (len(conditions), len({r["study_id"] for r in conditions})),
+        "appraisal": (len(data.appraisals.keys() & form_ids),) * 2,
+        "workflow": (len(data.work.keys() & form_ids),) * 2,
+    }
+    rows = read_csv(path)
+    if len(rows) != len(volumes) or {r["category"] for r in rows} != set(volumes):
+        raise ValueError("Check second review categories")
+    for r in rows:
+        counts = tuple(int(r[k]) for k in ("records", "papers"))
+        decisions = [int(r[k]) for k in ("accepted", "changed", "on_hold")]
+        if counts != volumes[r["category"]] or sum(decisions) != counts[0]:
+            raise ValueError("Review totals differ for " + r["category"])
+        if min(decisions) < 0 or not 0 <= int(r["follow_up_flags"]) <= counts[0]:
+            raise ValueError("Invalid review counts for " + r["category"])
+    print("Verified second review coverage for", sum(n for n, _ in volumes.values()), "records.")
+
+
+def compute(d, folder=DATA):
     result = []
     ids = d.ids
 
@@ -34,17 +60,54 @@ def compute(d):
             n = len({r["study_id"] for r in rows if r[field] == value})
             add(group, value, n, denominator, "Papers counted once per category. Categories overlap.")
 
+    # Report absolute numbers: records, reports and included papers are different units.
+    flow = selection_counts(folder)
+    disposition = flow["counts"]
+    first = (
+        ("identified", flow["exports"] + flow["manual"]),
+        ("database_entries", flow["exports"]), ("manual", flow["manual"]),
+        ("duplicates", flow["duplicates"]), ("screened", flow["screened"]),
+        ("removed_or_merged", flow["screened_out"] + flow["merged"]),
+        ("screened_out", flow["screened_out"]), ("merged", flow["merged"]),
+        ("selected", flow["selected"]), ("no_usable_full_text", disposition["no_usable_full_text"]),
+        ("assessed", flow["assessed"]), ("excluded", disposition["excluded"]),
+        ("linked_versions", disposition["linked_version"]), ("unresolved", disposition["unresolved"]),
+        ("included", disposition["included"]))
+    oa = flow["oa_counts"]
+    other = (
+        ("openalex_records", flow["oa"]), ("outside_scope", oa["screened_out"]),
+        ("related_versions", oa["linked_version"]),
+        ("after_screening", flow["eligible"] + oa["unavailable"]),
+        ("unavailable", oa["unavailable"]), ("assessed", flow["eligible"]),
+        ("overlap", flow["overlap"]), ("new_openalex", flow["new_oa"]),
+        ("known_paper", flow["known"]), ("included", flow["new_oa"] + flow["known"]))
+    for group, values in (("original", first), ("additional", other), ("survey", [("included", flow["total"])])):
+        for field, value in values:
+            add("selection:" + group, field, value, "", "Figure 1. Counts by stage and source.")
     papers = d.papers.values()
     context = d.context.values()
     review = d.review.values()
-    count("publication_year", (r["citation_year"] for r in papers))
+    full = read_csv(folder / "expanded_papers.csv")
+    totals = next(r for r in read_csv(folder / "expanded_counts.csv") if r["sample"]=="full")
+    assert len(full)==int(totals["papers"])==len({r["record"] for r in full})
+    count("publication_year", (r["citation_year"] for r in full))
+    count("reference_publication_year", (r["citation_year"] for r in papers))
+    for base, fields in [("papers",("technical","active","tested","scores","R","G","O","L","C")),
+                         ("technical",("multi",)),
+                         ("multi",("decision","none_anywhere","partial_anywhere","complete_anywhere")),
+                         ("decision",("anywhere","on_decision","complete_decision","varied","decision_and_scores")),
+                         ("scores",("active_scores","component","policy","single","delayed"))]:
+        for field in fields:
+            add("survey",field,int(totals[field]),int(totals[base]),"Denominator: "+base)
     count("publication_status_as_recorded", (r["publication_status_as_recorded"] for r in papers))
     count("primary_design", (r["design"] for r in review))
-    count("extraction_status", d.status.values())
+    count("baseline_extraction_status", d.status.values())
+    add("coverage", "assisted_six_fields", len(d.assisted),
+        note="Current papers covered by the first form. S165 was excluded later. The author worksheet covers the changes to S050 and S117 and nine items for S167.")
     original = d.samples()["original_papers"]
     add("coverage", "original", len(original))
     add("coverage", "additional", sum(status == NEW for status in d.status.values()))
-    add("coverage", "original_grounding_update_pending",
+    add("coverage", "original_grounding_flagged_at_baseline",
         sum(status == PENDING for status in d.status.values()), len(original))
     add("coverage", "related_papers", sum(len(m) for m in d.families.values()))
     add("coverage", "distinct_related_families", len(d.families), "",
@@ -107,6 +170,15 @@ def compute(d):
         count("reported_assessment_records:" + field, (r[field] for r in assessed))
     n = len({r["study_id"] for r in assessed if r["transfer_result_reported"] == "yes"})
     add("assessment:transfer", "reported_separate_result", n, denominator)
+    # Section 4.2 counts confirmed purpose assignments, including papers
+    # with further purposes beyond those named in each combination.
+    add("purpose_overlap", "multiple", sum(len(r["purpose_groups"]) > 1 for r in d.purposes.values()),
+        note="Two or more recorded purposes.")
+    for keys in (("instruction", "assessment"), ("instruction", "assessment", "teaching"),
+                 ("teaching", "assessment"), ("sequencing", "instruction")):
+        subset = set.intersection(*(d.purpose[k] for k in keys))
+        add("purpose_overlap", "+".join(keys), len(subset),
+            note="Includes papers with additional purposes.")
     for name, members in d.purpose.items():
         group = "purpose:" + name
         add(group, "all", len(members))
@@ -165,6 +237,19 @@ def compute(d):
     for name in CODES:
         group = {sid for sid, row in d.context.items() if row["multi_agent_coordination"]["value"] == name}
         test_summary("technical_by_coordination:" + name, group)
+    def n_active(s):
+        return sum(level in (4,5) for level in d.levels[s].values())
+    for name, group in [("two", {s for s in d.technical if n_active(s)==2}),
+                        ("three_or_more", {s for s in d.technical if n_active(s)>=3})]:
+        test_summary("technical_by_number:" + name, group)
+    multi = {s for s in d.technical if n_active(s)>=2}
+    varied_all = {s for s in multi if all(d.tests[s, m]=="comparison"
+                  for m in MECHANISMS if s in d.operational[m])}
+    add("technical", "all_varied_separately", len(varied_all), len(multi))
+    assessed = d.outcome["human_learning"]
+    add("assessment_overlap", "any_test", len(assessed & d.any_test),len(assessed))
+    add("assessment_overlap", "any_use", len(assessed & d.any_use),len(assessed))
+    add("assessment_overlap", "technical", len(assessed & d.technical),len(assessed))
     overall = summary(d, ids)
     add("overall", "operational", overall["any_4_or_5"])
     add("overall", "direct", overall["any_5"])
@@ -185,7 +270,9 @@ def main():
     if args.output and any(p.resolve() == args.output.resolve() for p in args.data.iterdir()):
         parser.error("Choose an output path different from the source files.")
     data = Survey(args.data)
-    rows = compute(data)
+    if args.data.resolve() == DATA.resolve():
+        check_review_coverage(data, HERE.parent / "methodology" / "assisted_review_coverage.csv")
+    rows = compute(data,args.data)
     folder = args.network_output or args.network or args.data.parent / "visualization"
     check_or_build(data, folder, write=bool(args.network_output))
     if args.output:

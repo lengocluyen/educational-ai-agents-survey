@@ -1,67 +1,72 @@
-# Reproducing the survey
+# Reproducing the current results
 
-Run these commands from the root of the data repository with Python 3.9 or later. The scripts use the standard library and run offline.
+Run from the root of Online Resource 2. Python 3.9 or later suffices for the counts.
 
-```sh
+~~~sh
+python analysis/reconcile.py
+python methodology/triage/triage.py --package . --files methodology/triage
 python analysis/reproduce_counts.py
+python analysis/check_coding_sensitivity.py
 python analysis/derive.py data --output grounding_results.json
-```
+~~~
 
-The first command validates the paper identifiers, levels, purpose assignments, test classifications, assessment and workflow records, then compares the recalculated counts with `analysis/manuscript_counts.csv`. It also verifies node membership and all cross-dimension links in `visualization/`. The second command writes the detailed comparisons with contributing paper IDs.
+The reconciliation script checks the selection table for Figure 1 and the coding tables. Use `python analysis/reconcile.py --write` to regenerate both the selection and coding tables. The priority script reproduces the four reading groups from coded indicators for 899 records. The [priority queue](../data/priority_queue.csv) adds the subsequent decisions to these groups.
 
-To generate fresh files without using the supplied counts, nodes or links as inputs, run
+In [expanded_counts.csv](../data/expanded_counts.csv), `full` covers the 233 survey papers, `reference` covers the 168 papers with detailed coding and `reassessed` covers the remaining 65. The sample keys `excluding_targeted_routes` and `sensitivity_204` describe the omission checks in Appendix B. The first omits the five title checks and 19 OpenAlex additions. The second omits the 29 papers whose eligibility was checked on form 8.
+
+The [task and decision sensitivity analysis](../data/input_sensitivity.csv) uses the detailed subset. Its `full` rows refer to all 168 papers in that subset.
+
+The [manuscript counts](manuscript_counts.csv) use `selection:original`, `selection:additional` and `selection:survey` for the two branches and total in Figure 1. The `survey` and `publication_year` rows cover all 233 papers. The `reference_publication_year` rows and other detailed breakdowns use the 168 papers or the eligible groups within them. Use [expanded_inputs.csv](../data/expanded_inputs.csv) for coverage by input at a common decision. The scripts derive.py and check_coding_sensitivity.py use the detailed subset.
+
+### Earlier records and checks
+
+The files under methodology/baseline preserve earlier coding decisions. The following commands reproduce the checks at the time of each exercise. Use `selection_figure.py` for the consolidated selection counts and `reconcile.py` for the current agent decisions and comparisons.
+
+~~~sh
+python analysis/check_selection.py
+python analysis/check_decision_evidence.py
+python analysis/check_action_evidence.py
+python analysis/check_assisted_actions.py
+python analysis/check_early_exclusion_screen.py
+python analysis/check_abstract_triage.py
+python analysis/check_focal_actions.py
+python analysis/check_expanded.py
+python analysis/check_author_source.py
+~~~
+
+### Figure 13 and the companion map
+
+Open [age_final_vosviewer.json](../visualization/age/age_final_vosviewer.json) in VOSviewer for the complete Architecture–Grounding–Evaluation (AGE) network. The [companion network](../visualization/pge/pge_final_vosviewer.json) groups papers by educational purpose in place of architecture. Both use the same 168 papers.
+
+Recalculate both networks with the following command.
 
 ```sh
-python analysis/reproduce_counts.py --output reproduced/counts.csv --network-output reproduced/visualization
-python analysis/derive.py data --output reproduced/grounding_results.json
+python analysis/vos_build.py --output vosviewer
 ```
 
-These commands replace files at the specified destinations. Use `--data PATH` on the first script and a positional folder on the second to select another data directory with the same schema.
+The `architecture` and `purpose` output folders contain the map and network inputs, dimension colours and a list of the papers in each node and link. The figures use the **Papers** weight. A paper contributes once per pair of categories across dimensions. The AGE network has 17 nodes and 95 links. Of these, 86 represent at least five papers and appear in Figure 13. The purpose network has 17 nodes and 91 links, of which 75 meet the same display threshold.
 
-## Reading the results
+For architecture, we count each feature coded `yes`, including proposed designs. For grounding, we count use or a direct test (levels 4 and 5). For example, 89 papers describe retrieval in the architecture and 80 meet the grounding criterion for resource retrieval. The five outcome types can overlap. A link means that the same papers describe both categories. It gives no information about which mechanisms were tested.
 
-Each count row gives the numerator, denominator and percentage to one decimal place. The percentage is blank when there is no denominator or it is zero. Categories can overlap. A count of assessment findings includes assisted products and null results.
+The [outcome file](../visualization/age/age_outcomes.csv) identifies the papers reporting each combination of feature, mechanism and outcome. The last column identifies those that also tested that mechanism directly (level 5). A direct test can occur in a different experiment in the same paper. To reproduce the example in Section 4.6, filter for `multi_agent_coordination` and `learner_model`. Of the 33 papers in this pair, 26 reported technical outcomes and seven of those tested the learner model directly. Four reported knowledge or skill results and none of these four directly tested the model.
 
-| Question | Count group or JSON path |
-| --- | --- |
-| What evidence and procedures are documented? | `coverage`, `extraction_status`, `primary_design`, `architecture:*`, `grounding:*` |
-| Which papers contribute to each technical comparison? | `overall → with_technical_output → target_of_direct_evaluation` |
-| Which tests address which mechanisms? | `technical_tests:*` in the CSV and `overall → with_technical_output → by_mechanism_and_test_type` in JSON |
-| Do technical evaluations cover all mechanisms used together? | `overall → with_technical_output → two_or_more_types_at_4_or_5` |
-| Which papers use both retrieval and a graph? | `overall → all_papers → retrieval_and_graph`. Select `with_technical_output` for the technical subset. |
-| How do technical comparisons vary across overlapping purposes or coordination categories? | `by_purpose` and `by_multi_agent_coordination` |
-| Which criteria are documented? | `criterion_type`, `criterion_type_among_documented`, `criterion_type:*` |
-| How were conditions counted? | `assessment:*` counts distinct papers within each category. `reported_assessment_records:*` counts findings with reported results. One paper can have several conditions. |
-| Which papers have workflow evidence? | `teacher_workflow_*` groups and `data/teacher_workflow.json` |
-| Which papers were omitted in each sensitivity analysis? | `sensitivity → [sample] → excluded_ids` |
+We used VOSviewer 1.6.21 to position the AGE nodes using the complete network and rotated the layout to keep all labels visible. The group assignments correspond to the three AGE dimensions. We saved the coordinates in `age_layout.csv`. The purpose map uses the original positions in `network_layout.csv` from version 1.0.1. The updated paper counts and link strengths determine the weights in that map. Interpret the counts using the node and link records.
 
-### Units and coverage
+The printed map in Figure 13 uses slate blue for architecture, brown for grounding and dark green for evaluation. Labels A, G and E identify the dimensions. The interactive VOSviewer files retain their original blue, orange and teal palette. In the companion map, blue indicates educational purpose. Both maps use grey links. For print, we kept the VOSviewer layout and placed the labels beside outlined circles. The area of each circle is proportional to the number of papers in the category. The number inside is the exact count from the [node records](../visualization/age/nodes.csv). To display the original network, run the following command from the generated `architecture` folder, replacing the path to the VOSviewer JAR with the local path. Set the weight to **Papers** if needed.
 
-Each mechanism has one recorded level per paper. Levels 4 and 5 indicate use or direct testing. Only level 5 counts as direct testing. Unclear levels remain unresolved. The technical outcome code applies to the whole paper. The test-type analysis uses only technical papers because the mechanism audit covers all their operational pairs. Extra audit rows for other papers are checked for consistency and excluded from those technical counts.
+```sh
+java -jar "/path/to/VOSviewer.jar" -map age_items.txt -network age_network.txt -skip_clustering -cluster_colors dimension_colors.txt -min_line_strength 5 -max_n_lines 200 -max_label_length 90 -scale 1.75 -label_size_variation 0.65 -colored_lines false
+```
 
-Each paper–mechanism pair has one test category. A paper can contribute to several test categories when it has multiple mechanisms. The `none` category in the pair table means that a specific mechanism had no direct test. A different mechanism in the same paper may have a direct test. In the multiple-mechanism comparison, `all`, `partial` and `none` are mutually exclusive paper counts. The `comparison` category requires a component comparison. Other direct tests can concern outputs, representation or fidelity.
+For the companion map use the `purpose` folder, `pge_items.txt` and `pge_network.txt`, with scale 1.46 and label size variation 0.65. Both maps retain the complete link list. Set the minimum link strength to 1 to display all links.
 
-### Sensitivity analyses
+### Figure 1 and quantitative figures
 
-All analyses keep the current codes for retained papers. Each starts from the full set and uses one of the following restrictions.
+The [selection table](../data/selection_flow.csv) gives the final disposition of each report selected for full-text review from the original collection. The [search account](../methodology/search_strategy.md) explains the record links, additional sources and limits of the retrieval evidence. Run `python analysis/selection_figure.py --check` to verify this table or `python analysis/selection_figure.py --write` to regenerate it. The script uses the source ledgers and the [supplementary evidence](../methodology/selection_evidence.csv) for five archived exclusions.
 
-* `excluding_explicit_preprints` removes only papers marked `explicit_preprint` in the supplied bibliographic records.
-* `one_paper_per_family` retains the smallest numerical paper ID in each named family and all papers without family codes. ID order serves as a reproducible tie-breaker. It has no chronological meaning.
-* `original_papers` removes records with the new AI extraction status.
-* `original_excluding_preexisting_pending` also removes original papers marked pending for which no level changed in the current mechanism audit.
-* `original_excluding_pending_grounding_updates` removes all original papers with pending grounding updates as well as all new records.
+Figure 2 uses `citation_year` for the 233 papers in the [survey dataset](../data/expanded_papers.csv). Figure 8 describes the 150 papers reporting technical outcomes. Figure 9 covers the 74 technical papers with multiple active categories and compares the detailed subset under several selection rules. Figures 3, 7, 10 and 12 use the detailed subset.
 
-These checks change sample membership. They do not provide independent validation of coding or establish participant independence.
-
-### Online network
-
-The node positions and colours in `network_layout.csv` are fixed at the coordinates of the earlier VOSviewer map (repository version 1.0.1). Recalculation changes node memberships and link weights only. The coordinates carry no quantitative interpretation for this corpus. Each node represents an educational purpose, a grounding mechanism at level 4 or 5, or a coded outcome. An edge connects nodes from different dimensions when they share at least one paper. The edge weight is the size of that intersection, with each paper counted once. All positive links are retained. The console also reports the number shared by at least five papers.
-
-### Selection and figures
-
-Run python analysis/check_selection.py to check the screening joins, query positions, selection routes, source version records and classifications of the component comparisons.
-
-For the publication, grounding, mechanism, assessment and purpose figures, install ReportLab and run the following commands. The manuscript graphics were created with ReportLab 5.0.1 and the fonts distributed with it.
+The commands below generate and verify Figures 1, 2, 3, 7, 8, 9, 10 and 12 with ReportLab and its bundled fonts. The lighter blue bar in Figure 2 identifies the partial year. Figures 7 and 10 use hatching or lighter shading for uncertain or missing information.
 
 ~~~sh
 python -m pip install reportlab==5.0.1
@@ -69,4 +74,4 @@ python analysis/make_figures.py --output figures
 python analysis/make_figures.py --output figures --check
 ~~~
 
-The other scripts use only Python's standard library.
+The selection table can be checked or rebuilt with the Python standard library alone.

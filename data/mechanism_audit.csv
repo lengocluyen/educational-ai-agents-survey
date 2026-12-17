@@ -1,4 +1,4 @@
-study_id,mechanism,old_level,level,test_type,pdf_pages,evidence
+﻿study_id,mechanism,old_level,level,test_type,pdf_pages,evidence
 S001,document_retrieval,4,4,none,3-6,"The nursing benchmark scores final answers after retrieval, reflection and voting. No separate passage or source-use measure."
 S003,document_retrieval,4,4,none,5-10,Textbooks and question banks inform the assistant. Course marks and response examples concern the combined system.
 S004,document_retrieval,4,4,none,3-5,Indexed course passages feed responses. Usage logs provide no relevance judgments.
@@ -7,8 +7,8 @@ S004,learner_model,U,4,none,3-5,The implementation tracks mastery across 48 topi
 S004,competency_outcome,U,4,none,3-5,A pass threshold determines advancement in structured challenges. The results describe use without testing that rule.
 S007,learner_model,U,4,none,3-7,"Simulated students use role profiles that change with experience, including study habits. Memory comparisons do not isolate the profile."
 S008,document_retrieval,4,4,none,"3,5,7-8",Matched retrieval settings in the planner comparison. The simplified pipeline changes several operations.
-S008,knowledge_graph,5,5,comparison,"3,5,7-8",Removing the graph lowers diagnostic F1 from 0.74 to 0.63 in simulation. The reference uses the system's own planner.
-S008,learner_model,U,4,none,"3,5,7-8",The planner reads updated mastery and misconception states of simulated learners. The graph comparison also changes domain knowledge.
+S008,knowledge_graph,5,5,comparison,"3, 7-8","For simulated profiles, diagnostic F1 was 0.74 with the graph and 0.63 without it. Plan coverage was 0.98 and 0.78, respectively. The diagnostic reference uses the system's own planner."
+S008,learner_model,U,4,none,"3,5,7-8",The planner uses mastery and misconception states. The path coverage score checks the supplied targets in simulation. The focused analysis credits this fit. The survey counts the change in access to the graph.
 S010,document_retrieval,4,4,none,"6-11,14-15,19",Similarity search supplies clinical material. Question-answer tests and patient ratings combine retrieval with other tools.
 S011,knowledge_graph,4,5,comparison,"6-8,19-24",Table 8 disables prerequisite enforcement in simulation. The safety index changes from 0.102 to 0.240. The test targets use of graph constraints.
 S011,learner_model,U,4,none,"6-8,19-24",The simulator updates mastery estimates for each concept. The constraint tests do not validate those estimates.
@@ -21,20 +21,20 @@ S019,learner_model,4,4,none,3-9,"Mastery estimates control support. Simulated ma
 S019,competency_outcome,4,4,none,3-9,Skill thresholds guide progression. The study assesses hint constraints and cost for a package of rules.
 S020,document_retrieval,4,4,none,4-11,"Course examples and objectives are retrieved. The study evaluates generated items and their validation, without scoring the retrieved set."
 S020,competency_outcome,4,5,output,4-11,Experts check the validator's judgments of item alignment with explicit concept targets in Figure 3.
-S024,learner_model,4,4,none,3-5,Prior scores guide feedback. Scoring accuracy does not establish the accuracy of the evolving mastery estimate.
-S024,competency_outcome,5,5,output,3-5,Held-out rubric scores are compared with human reference marks. Prompts are varied during development.
+S024,learner_model,4,4,none,3-5,Scores guide the initial feedback. The first-turn judgment in Table 2 assesses fit to the supplied evidence of knowledge. The focused analysis counts this fit separately from the accuracy of the learner estimate.
+S024,competency_outcome,5,5,output,3-6,Table 1 compares scores with human marks. In Table 2 a language model rates feedback on whether students receive a next step tied to gaps in the rubric. The authors checked samples of judge ratings.
 S025,competency_outcome,3,5,output,"7-13,21","Scoring uses three rubric indicators. The study measures repeated-score reliability on synthetic responses, with no external benchmark for correctness."
 S026,document_retrieval,4,4,none,3-6,Template and graph queries supply movement examples. Retrieval time is reported without a test of relevance or the effect of selection.
 S026,knowledge_graph,4,4,none,3-6,The graph relates movement errors to corrections. Recognition accuracy concerns the full analysis pipeline.
 S026,learner_model,4,4,none,3-6,Ability estimates select training stages. The comparisons measure supported movement without validating the ability estimates.
 S026,competency_outcome,4,4,none,3-6,Stage thresholds determine training tasks. The study compares complete training conditions.
 S027,document_retrieval,4,5,output,"4,6-10","Table 2 defines success as retrieving at least one relevant document. Success was reported in all 1,980 simulated chat scenarios."
-S027,learner_model,4,4,none,"4,6-10","Mastery estimates guide feedback. An aggregate rating combines appropriateness, timing and pedagogy without testing the estimates separately."
+S027,learner_model,4,4,none,"4,6-10","The aggregate feedback rating includes appropriateness, timing and pedagogy. The separate learner-state match analysis in Figures 9 and 10 concerns feedback in Tutor mode. It is included as a test of fit in the focused analysis. The profile accuracy and quiz selection rule remain untested."
 S027,competency_outcome,4,5,output,"4,6-10","Model judgments assess quiz alignment with the specified knowledge components and objectives across 6,600 items."
 S028,competency_outcome,4,4,none,3-7,Success criteria guide checkpoint feedback. The pilot measures execution and task boundaries without checking checkpoint grades against a reference.
 S031,learner_model,5,5,comparison,3-9,Table 2 removes Bayesian knowledge tracing and compares simulated behaviors. The endpoint concerns simulation fidelity.
 S031,competency_outcome,4,4,none,3-9,Knowledge components define mastery variables. The tracing comparison does not assess the choice of components.
-S032,document_retrieval,5,5,comparison,3-8,Retrieval alone is compared with the baseline prompt on two dental questions. The endpoint is grading accuracy.
+S032,document_retrieval,5,5,comparison,3-8,"The self-refining retrieval module includes retrieval, summarization and checks of evidence sufficiency. The comparison with a zero-shot prompt tests the whole module."
 S032,competency_outcome,5,5,output,3-8,Agent marks based on explicit criteria are compared with reference scores. The rubric itself is held fixed.
 S033,document_retrieval,4,5,output,2-5,Table I reports course material retrieval accuracy of 88% versus a course average of 65%. The benchmark labels are poorly specified.
 S034,document_retrieval,4,5,output,4-8,Content matching has reported precision of 0.78. Precision at five for the hybrid selection of educational elements is 0.82 versus 0.63 for manual design. Neither isolates the graph query.
@@ -42,8 +42,8 @@ S034,knowledge_graph,4,4,none,4-8,The graph links course concepts to teaching ma
 S034,ontology_semantic_web,4,4,none,4-8,The ontology structures the query. No comparison changes or validates its formal categories.
 S037,document_retrieval,4,4,none,4-12,Teaching examples support suggestions. Experts compare outputs from the complete system with an alternative chatbot.
 S038,document_retrieval,4,4,none,3-8,"Online resources inform instruction. Ratings concern plans and materials, with no relevance test of the search results."
-S038,learner_model,4,4,none,3-8,Profiles guide personalization. Ratings of fit do not compare inferred learner states with observed mastery.
-S038,competency_outcome,4,5,representation,3-8,Goal-to-skill mapping is checked against job requirements using model-rated precision and recall. The study also varies track guidance.
+S038,learner_model,4,4,none,3-8,Profiles guide personalization. The focused analysis includes the separate rating of personalization in Figure 4. The rating does not compare the profile with independently observed mastery.
+S038,competency_outcome,4,5,comparison,"4-7, 10","Table 1 compares goal-to-skill mapping with and without reasoning guidance. The rating of the finished material follows the outline, as shown in Fig. 4."
 S040,learner_model,U,5,representation,3-8,Generated dialogue is classified against the assigned student language ability and personality. The reference is a simulated profile.
 S044,learner_model,5,5,comparison,3-6,Removing the state update changes the fidelity of simulated errors. The model also predicts item responses against historical data.
 S045,document_retrieval,4,4,none,"15-17,19,23-26",The prototype records retrieval time and illustrates a conflict flag. The ranked relevance experiment appears in the proposed protocol.
@@ -51,6 +51,7 @@ S045,learner_model,4,4,none,"15-17,19,23-26",Simulated mastery trajectories illu
 S045,competency_outcome,4,4,none,"15-17,19,23-26",Bloom categories and thresholds inform scaffolding. Timing and example traces do not verify their application.
 S046,document_retrieval,4,4,none,"6-9,19-26",The prototype obtains curriculum records. Expert impressions of the system do not measure relevance of the retrieved records.
 S046,competency_outcome,4,4,none,"6-9,19-26",National indicators guide the prompt. Expert comments concern general fit with the curriculum without checking specific indicator assignments.
+S050,learner_model,,5,representation,"3, 5",A logistic model estimates academic risk. The study reports 86% identification of at-risk students. Reference labels are poorly documented. The percentage is distinct from the combined accuracy for warnings and recommendations.
 S052,competency_outcome,5,5,output,3-7,Automated reflection scores under four criteria are compared with human scores using error and agreement measures.
 S054,document_retrieval,4,4,none,3-5,The evaluation module queries style rules. Aggregate planning accuracy does not assess the relevance of the rules returned.
 S054,knowledge_graph,4,4,none,3-5,A rule graph supports reasoning. Reported knowledge-base updates are not linked to a check of the graph relations.
@@ -70,7 +71,7 @@ S072,document_retrieval,4,4,none,"4-8,11","The agent uses scientific databases a
 S076,competency_outcome,5,5,output,"4-6,8-10",The evaluator applies pedagogical criteria. Expert judgments provide a reference for its teaching verdicts in simulated dialogues.
 S077,document_retrieval,4,4,none,3-9,A context manager retrieves course knowledge. The ablation concerns the cognitive component.
 S077,knowledge_graph,4,4,none,3-9,"Course graph queries support discussion, with no test of graph relations or graph removal."
-S077,learner_model,5,5,comparison,3-9,Removing the cognitive component changes model-rated contributions in simulated discussion. The classroom comparison uses the whole system.
+S077,learner_model,5,5,comparison,3-9,Both versions respond in simulation. The cognitive scaffolding comparison measures subsequent simulated contributions. The classroom study compares the agent with human facilitators.
 S077,competency_outcome,4,4,none,3-9,Bloom levels guide discussion. The cognitive ablation does not vary these criteria.
 S078,document_retrieval,4,4,none,4-7,The system retrieves theory from books. Teacher intervention comparisons do not vary retrieval.
 S078,learner_model,5,5,representation,4-7,The authors compare simulated ego-state transitions under different teacher responses with theoretical expectations. There is no human reference.
@@ -89,7 +90,7 @@ S088,knowledge_graph,4,4,none,"11-14,19-20,27-28",A prerequisite graph informs t
 S088,ontology_semantic_web,4,4,none,"11-14,19-20,27-28",The ontology structures curriculum information. The demonstrations do not test its semantics.
 S088,learner_model,4,4,none,"11-14,19-20,27-28","Mastery updates inform escalation. The anomaly scenario tests handling of a signal, without assessing prediction accuracy."
 S088,competency_outcome,4,4,none,"11-14,19-20,27-28",Competency requirements inform adaptation. The scenarios do not evaluate assignments to competencies.
-S089,learner_model,4,4,none,3-6,Code features inform a profile of current knowledge. The study does not assess inferred knowledge against learner performance outside the script.
+S089,learner_model,4,4,none,3-6,Code features inform a profile of current knowledge. The study does not assess inferred knowledge against learner performance outside the script. The script provides observations and the scoring rules define proficiency. The profile is the result. No previous profile is documented as an input.
 S089,competency_outcome,4,5,output,3-6,The authors check concept scores on 103 scripts against researcher scores during development. They reuse scripts for correction.
 S090,document_retrieval,4,4,none,"5-6,8-13","Course retrieval supports teaching. The comparisons vary slide inputs and classroom interaction, without measuring search quality."
 S092,document_retrieval,4,4,none,2-4,Course resources support coding assistance. The reported cache hit rate measures reuse of prepared responses.
@@ -113,10 +114,10 @@ S114,document_retrieval,4,4,none,"4-14,16-21",The system selects conceptual path
 S114,knowledge_graph,4,4,none,"4-14,16-21",Dependency links guide generation. Iteration comparisons do not isolate graph use or validate the links.
 S114,competency_outcome,4,4,none,"4-14,16-21",Target concepts guide question generation. Counting concepts and reasoning steps does not measure alignment with intended targets.
 S115,competency_outcome,5,5,output,"3-9,12-14",Rubric-based material reviews by models are compared with human ratings. Role changes also alter the production process.
-S117,document_retrieval,4,5,output,2-6,Figure 6 documents topic coverage of the selected problems in simulation. The distribution describes diversity without demonstrating relevance or a policy effect.
-S117,knowledge_graph,4,4,none,2-6,Prerequisites constrain selection. No graph-specific result or count of prerequisite errors is supplied.
-S117,learner_model,4,4,none,2-6,Mastery states guide hints and task selection. Reported gains are internal changes. A calibration protocol lacks corresponding results.
-S117,competency_outcome,4,4,none,2-6,Skill thresholds guide support. Simulated task results do not validate the proficiency criteria.
+S117,document_retrieval,4,5,output,3-7,"Figure 6 and Table 2 show the topics of selected tasks. This measures coverage, with hints and attempts also changing."
+S117,knowledge_graph,4,4,none,3-7,Prerequisites constrain selection. No graph-specific result or count of prerequisite errors is supplied.
+S117,learner_model,,5,representation,3-7,"Published Table 2 reports expected calibration error against simulated responses. Selection, hints and attempts differ simultaneously."
+S117,competency_outcome,4,4,none,3-7,Skill thresholds guide support. Simulated task results do not validate the proficiency criteria.
 S119,competency_outcome,5,5,output,5-10,Exact agreement with reference marks assesses reflection scoring. The architecture comparison also changes the division of criteria.
 S120,document_retrieval,4,4,none,5-12,The planner selects learning content. Cognitive load tests do not measure selection quality.
 S120,ontology_semantic_web,4,4,none,5-12,Learning activities follow an ontology. No test validates its classes or isolates their use.
@@ -140,6 +141,7 @@ S134,learner_model,,4,none,"10-11, 15-16",Mastery and prior errors enter a combi
 S134,competency_outcome,,4,none,"10-11, 15-16",Learning objectives enter the context. Their contribution is not isolated.
 S135,document_retrieval,,4,none,"11, 15-16","All four conditions use vector retrieval. Although the paper calls the result retrieval accuracy, Section 4.1 defines accuracy by agreement of generated answers with reference answers. Adding the graph is counted under the graph mechanism only."
 S135,knowledge_graph,,5,comparison,"11, 15-16","With the agent retained, Table 3 compares the presence and absence of the graph channel on answer accuracy. The contrast estimates the effect of adding graph access, including its lookup operation."
+S135,ontology_semantic_web,,4,none,8-10,"Section 3.3.1 defines entity classes, attributes and typed relations as semantic triples. Cypher templates use these types and constrain relation directions. This qualifies if the review counts a formal semantic schema embedded in a graph."
 S136,document_retrieval,,4,none,"11-12, 21-24",The agent retrieves course passages. Agreement with instructor marks evaluates scoring and does not measure passage relevance.
 S136,competency_outcome,,5,output,"15-18, 21-24","An instructor graded the same submissions using the same rubric. Agreement measures the scoring procedure, without varying the rubric."
 S137,document_retrieval,,4,none,"9, 13",The pilot reports user opinions without relevance labels for the returned resources.
@@ -158,8 +160,10 @@ S144,document_retrieval,,4,none,3-5,Table III compares two retrieval configurati
 S144,knowledge_graph,,5,comparison,3-5,Table III compares two retrieval configurations. Graph expansion is the change of interest. Both use document retrieval. No passage relevance comparison holds the graph constant.
 S145,document_retrieval,,5,fidelity,5-11,Table 2 evaluates entity extraction. Section 5.2 compares generated answers with retrieved passages. The system comparison changes several steps.
 S145,knowledge_graph,,5,representation,5-11,Table 2 evaluates entity extraction. Section 5.2 compares generated answers with retrieved passages. The system comparison changes several steps.
+S145,ontology_semantic_web,,4,none,"5, 12",Section 3.1.3 describes a subject-specific schema used to annotate the text. The system also groups related entity types into broader categories. Entity extraction scores do not separately test this ontology.
 S147,document_retrieval,,4,none,5-15,Table 1 measures entity and relation extraction. The multimodal and text pipelines also differ in inputs. No separate passage test was identified.
 S147,knowledge_graph,,5,representation,5-15,Table 1 measures entity and relation extraction. The multimodal and text pipelines also differ in inputs. No separate passage test was identified.
+S147,ontology_semantic_web,,4,none,"5-6, 8, 10",The system applies configured entity and relation types to extract and store course concepts and prerequisite links. Page 8 identifies this configuration as the domain ontology. The tests concern graph extraction.
 S148,document_retrieval,,4,none,3-7,The classification target is the routing decision. No judgment of passage relevance was reported.
 S149,document_retrieval,,5,representation,"Methods and Results, Tables 1-2",The embedding pilot compares cosine similarity on matched pairs. The main answer comparison also involves validation.
 S150,document_retrieval,,4,none,1-2,The ratings concern responses. No separate passage metric was identified.
@@ -183,3 +187,10 @@ S163,competency_outcome,,4,none,"6-7, 12-13, 20-24",CEFR levels guide the query 
 S164,document_retrieval,,5,comparison,17-18,Figure 4 compares the language model alone with retrieval on the same questions. Factual accuracy rose from 0.72 to 0.88. The full tutor also changes the prompt and scored 0.94.
 S164,learner_model,,4,none,"9-11, 17-18",The full tutor combines learner information with several prompt changes. Its comparison with the retrieval baseline does not isolate the profile.
 S164,competency_outcome,,4,none,"12, 15-16",The guided prompt includes syllabus objectives. Table 2 reports results by difficulty without separate guided and unguided results or a test of objectives alone.
+S167,document_retrieval,,5,output,"4-6, 10","Selection logs give the proportion of GPT-4 recommendations that repeat an exercise the learner had solved. This assesses the selected exercises, not a change to the retriever alone."
+S167,knowledge_graph,,4,none,"4-6, 8-10",Concept links identify related questions. No test isolates these links.
+S167,learner_model,,4,none,"4-6, 8-10",The adaptive mode updates skill estimates. No calibration measure is reported.
+S167,competency_outcome,,4,none,"4-6, 8-10",Unit tests and skill levels guide practice. No test targets the underlying criteria.
+S168,document_retrieval,,4,none,Section 1.5.3,The fine-tuned model extracts relevant documents from a folder of records for each event. No measure evaluates document selection. The focused check leaves retrieval of external teaching material uncertain.
+S168,learner_model,,5,representation,"Section 1.5.3, Fig. 1.3",The author compares mean confidence in inferred causes of learning obstacles with instructor estimates for the same categories. The comparison does not establish accuracy for individual events. The model selects records for an event and infers possible causes of difficulty. These inferred causes are the result. No earlier learner estimate is supplied.
+S068,document_retrieval,0,4,none,3-4,Sections III.C-D. BECAT selects an item from the available bank. Response prediction does not assess item selection. Retrieval-augmented prompting is a distinct proposal.

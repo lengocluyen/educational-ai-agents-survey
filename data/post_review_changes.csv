@@ -1,0 +1,7 @@
+﻿study_id,field,first_review_value,analysis_value,evidence,author_status
+S050,technical_output,no,yes,PDF pp. 3 and 5. Advance identification of at-risk students.,confirmed_in_assisted_review
+S050,learner_model,4,5,The reported 86% identification rate tests a risk estimate. Definition of reference group unclear.,confirmed_in_assisted_review
+S117,learner_model,4,5,"Published Table 2, PDF p. 7. Calibration against simulated learner responses.",confirmed_in_assisted_review
+S167,eligibility and nine coding items,outside both forms,included,"Known-study check. The author form covers selection, assessment, design, outcomes, purpose and five grounding codes.",confirmed_in_assisted_review
+S168,eligibility and subsequent extraction,unavailable,included,NR027. Eligibility was confirmed from the full article. A reviewer accepted the five proposed coding items after a full-text check. See methodology/two_paper_review.csv.,assisted_follow_up_five_items
+S169,eligibility and subsequent extraction,unavailable,included,NR033. Eligibility was confirmed from the full article. A reviewer accepted the six proposed coding items after a full-text check. See methodology/two_paper_review.csv.,assisted_follow_up_six_items

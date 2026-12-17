@@ -133,7 +133,7 @@ def derive(d):
             s: {"technical_output": s in d.technical,
                 "assessment_findings": d.review[s]["assessment_findings"],
                 "multi_agent_coordination": d.context[s]["multi_agent_coordination"]["value"],
-                "extraction_status": d.status[s], "criterion_type": d.audit[s]["criterion_type"],
+                "baseline_extraction_status": d.status[s], "six_fields_checked": s in d.assisted, "criterion_type": d.audit[s]["criterion_type"],
                 "purpose_groups": d.purposes[s]["purpose_groups"],
                 "levels": d.levels[s]} for s in sorted(d.ids)
         },

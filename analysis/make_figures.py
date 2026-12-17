@@ -1,4 +1,4 @@
-"""Reproduce the five quantitative survey figures from paper-level records.
+"""Reproduce the selection flow and seven quantitative survey figures.
 
 Run python analysis/make_figures.py from the repository root. Inputs default
 to data/ beside analysis/. Outputs default to figures/ in the working directory.
@@ -18,12 +18,14 @@ from reportlab.lib.colors import HexColor
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
+from selection_figure import paper_flow
+from comparison_figures import comparison_figures
 
 HERE = Path(__file__).resolve().parent
 WIDTH = 370.6  # Final single-column width in PDF points.
-INK, MUTED, GRID = "#192E40", "#455965", "#CDD7DE"
-BLUE = "#20577F"
-GREY = "#A5BAC7"
+INK, MUTED, GRID = "#202326", "#43474B", "#DADCDD"
+BLUE, LIGHT_BLUE = "#3C5874", "#9DADBD"
+EVALUATED, UNSPECIFIED = "#456658", "#BEC4C1"
 REG, BOLD = "Vera", "VeraBold"
 fonts = Path(reportlab.__file__).parent / "fonts"
 for face, file in [(REG, "Vera.ttf"), (BOLD, "VeraBd.ttf")]:
@@ -80,12 +82,12 @@ COLS = [
     ("teacher_workflow", "Teacher\nworkflow", 41),
 ]
 KEYS = [
-    ("Directly tested", "#16496E"),
-    ("Used without a direct test", "#74ACC8"),
-    ("Explicitly represented", "#9ECDE1"),
-    ("Mention or design guidance", "#D5E9F2"),
-    ("Unclear", "#EDBA5C"),
-    ("Undocumented", "#E8E9EB"),
+    ("Directly tested", "#573523"),
+    ("Used without a direct test", "#8A5438"),
+    ("Explicitly represented", "#C59978"),
+    ("Mention or design guidance", "#E7CCB4"),
+    ("Unclear", "#FFFFFF"),
+    ("Undocumented", "#EDECE9"),
 ]
 
 
@@ -108,7 +110,11 @@ def read_data(folder):
     purposes = by_id(records("educational_purposes.json")["records"])
     if not reviews or reviews.keys() != papers.keys() or reviews.keys() != purposes.keys():
         raise ValueError("Paper, extraction and purpose identifiers must match")
-    years = Counter(int(row["citation_year"]) for row in papers.values())
+    full = rows("expanded_papers.csv")
+    if (len({r["record"] for r in full}) != len(full)
+            or {r["record"] for r in full if r["cohort"] == "detailed"} != papers.keys()):
+        raise ValueError("Check survey identifiers and detailed subset")
+    years = Counter(int(row["citation_year"]) for row in full)
     if not all(2019 <= year <= 2026 for year in years):
         raise ValueError("Publication year outside survey period")
     depth = {}
@@ -140,10 +146,21 @@ def read_data(folder):
         tests[pair] = kind
     if tests.keys() != used.keys():
         raise ValueError(f"Missing test classifications for {used.keys() - tests.keys()}")
+    # The full survey records use and direct tests. Test types are coded
+    # separately in the detailed subset.
+    codes = {"competency_outcome": "C", "document_retrieval": "R", "learner_model": "L",
+             "knowledge_graph": "G", "ontology_semantic_web": "O"}
     mechanisms = {}
+    technical = [r for r in full if r["technical"] == "yes"]
     for key in MECHANISMS:
-        group = [kind for (_, name), kind in tests.items() if name == key]
-        mechanisms[key] = (len(group), len(group) - group.count("none"), group.count("comparison"))
+        active = {r["record"] for r in technical if codes[key] in r["active"].split("|")}
+        direct = {r["record"] for r in technical if codes[key] in r["tested"].split("|")}
+        if (not direct <= active
+                or active & papers.keys() != {sid for sid, name in used if name == key}
+                or direct & papers.keys() != {sid for (sid, name), kind in tests.items()
+                                               if name == key and kind != "none"}):
+            raise ValueError(f"Check survey and subset grounding tests for {key}")
+        mechanisms[key] = len(active), len(direct)
 
     findings = [r for r in records("assessment_conditions.json")["records"]
                 if r["result_reported"] == "yes"]
@@ -206,7 +223,7 @@ class Chart:
         step = (right - left) / ticks[-1]
         for n in ticks:
             x = left + step * n
-            self.line(x, top, x, bottom, "#92A8B5" if n == 0 else GRID)
+            self.line(x, top, x, bottom, "#797D80" if n == 0 else GRID)
             self.label(x, top - 7, n, 8, color=MUTED, align="center")
         return step
 
@@ -217,7 +234,7 @@ class Chart:
 
 
 def publication_years(years):
-    g = Chart(166, "Number and share of included papers by publication year")
+    g = Chart(166, "Survey papers by year of the cited version")
     total = sum(years.values())
     left, right, base = 22, WIDTH - 2, 145
     columns = range(2019, 2027)
@@ -235,7 +252,7 @@ def publication_years(years):
         n = years[year]
         h = n * step
         if n:
-            g.box(x - width * 0.32, base - h/2, width * 0.64, h, BLUE)
+            g.box(x - width * 0.32, base - h/2, width * 0.64, h, LIGHT_BLUE if year == 2026 else BLUE)
         g.box(x - width*0.47, base - h - 12, 0.94*width, 21, "#FFFFFF")
         g.label(x, base - h - 17.8, n, 9.3, True, INK, "center")
         g.label(x, base - h - 7, f"({100 * n / total:.1f}%)", 8.95, False, INK, "center")
@@ -245,36 +262,33 @@ def publication_years(years):
 
 def grounding(values):
     g = Chart(177, "Direct tests of mechanisms in papers reporting technical outcomes")
-    dark, mid, light = "#16496E", "#71ABC8", "#DDE5EB"
-    for x, color, label in [(1, dark, "Controlled comparison"),
-                            (130, mid, "Other direct test"),
-                            (236, light, "Used without a direct test")]:
+    dark, light = "#2F5146", "#D6DFDB"
+    for x, color, label in [(1, dark, "Directly tested"),
+                            (118, light, "Used without a direct test")]:
         g.box(x, 7, 9, 8, color)
         g.label(x+13, 7, label, 8.2)
-    g.line(0, 18, WIDTH, 18, "#AABAC4")
-    x0, x1 = 118, 254
+    g.line(0, 18, WIDTH, 18, "#888B8B")
+    x0, x1 = 118, 295
     g.label(1, 34, "Grounding mechanism", 8.2, True)
     g.label((x0+x1)/2, 27, "Number of papers", 8.1, True, align="center")
-    g.label(285, 34, "Tested /\nused", 8.1, True, align="center")
-    g.label(339, 34, "Controlled\ncomparisons", 8.1, True, align="center")
+    g.label(339, 34, "Tested / used", 8.1, True, align="center")
     maximum = max(row[0] for row in values.values())
     tick = 10 if maximum <= 70 else 20
     ticks = list(range(0, tick * max(1, math.ceil(maximum/tick)) + 1, tick))
     step = g.axis(x0, x1, ticks, 44, 174)
     for i, (key, name) in enumerate(MECHANISMS.items()):
         y = 57 + 26*i
-        total, direct, comparison = values[key]
+        total, direct = values[key]
         g.label(1, y, name, 8.1)
         x = x0
-        for n, color in [(comparison, dark), (direct - comparison, mid), (total - direct, light)]:
+        for n, color in [(direct, dark), (total - direct, light)]:
             if n:
                 w = n * step
                 g.box(x, y, w, 14.5, color)
                 if x > x0:
                     g.line(x, y-7.25, x, y+7.25, "#FFFFFF", 0.6)
                 x += w
-        g.label(285, y, f"{direct} / {total}", 8.4, True, INK, "center")
-        g.label(339, y, comparison, 8.5, True, dark, "center")
+        g.label(339, y, f"{direct} / {total}", 8.4, True, INK, "center")
     return g.finish()
 
 
@@ -283,21 +297,21 @@ def assessments(values, n_papers):
     x0, x1 = 153, 351
     g.label(1, 7, "Assessment condition", 8.5, True)
     g.label((x0+x1)/2, 7, "Number of papers", 8.5, True, align="center")
-    g.line(0, 17, WIDTH, 17, "#AABAC4")
+    g.line(0, 17, WIDTH, 17, "#888B8B")
     ticks = list(range(0, 5 * max(1, math.ceil(max(values.values())/5)) + 1, 5))
     step = g.axis(x0, x1, ticks, 34, 275)
     y = 28
     for j, (group, field, rows) in enumerate(CONDITIONS):
         if j:
             g.line(0, y-9, WIDTH, y-9)
-        g.label(1, y, group, 8.3, True)
+        g.label(1, y, group, 8.3, True, "#324F44")
         for code, label in rows:
             y += 14.5
             n = values[field, code]
             g.label(9, y, label, 8.1)
             w = n*step
             if n:
-                g.box(x0, y, w, 9, GREY if code in {"not_reported","unclear","unspecified"} else BLUE)
+                g.box(x0, y, w, 9, UNSPECIFIED if code in {"not_reported","unclear","unspecified"} else EVALUATED)
             label_width = pdfmetrics.stringWidth(str(n), BOLD, 8.25)
             g.box(x0+w+2, y, label_width + 4, 9.5, "#FFFFFF")
             g.label(x0+w+4, y, n, 8.25, True)
@@ -305,22 +319,35 @@ def assessments(values, n_papers):
     return g.finish()
 
 
+def hatch(g, x, y, width, height):
+    """Mark uncertain cases independently of the ordered shades used for levels."""
+    for offset in range(2, math.ceil(width + height), 3):
+        x0, x1 = max(0, offset - height), min(width, offset)
+        if x1 > x0:
+            g.line(x + x0, y + height / 2 - offset + x0,
+                   x + x1, y + height / 2 - offset + x1, "#545657", .6)
+    for edge in (y - height / 2, y + height / 2):
+        g.line(x, edge, x + width, edge, "#727577", .42)
+
+
 def draw_depth(g, depth, top, total):
     """Draw the highest documented level for each paper."""
     positions = [(0, 0), (135, 0), (260, 0), (0, 14), (135, 14), (260, 14)]
     for (text, color), (x, offset) in zip(KEYS, positions):
         g.box(x, top + offset, 9, 8.5, color)
+        if text == "Unclear":
+            hatch(g, x, top + offset, 9, 8.5)
         g.label(x + 13, top + offset, text, 8.05)
     g.line(0, top + 25, WIDTH, top + 25)
     g.label(0, top + 36, "Mechanism", 8.2, True, MUTED)
     g.label(WIDTH, top + 36, "Documentation range", 8.2, True, MUTED, "right")
     for j, (key, name) in enumerate(MECHANISMS.items()):
         row = depth[key]
-        y = top + 63 + 37.8*j
+        y = top + 63 + 40*j
         g.label(0, y - 14, name.replace("\n", " "), 8.6, True)
         documented = sum(row[:4])
         pct = f"{100 * documented / total:.1f}\u2013{100 * (documented + row[4]) / total:.1f}%"
-        g.label(WIDTH, y - 14, pct, 8.55, True, BLUE, "right")
+        g.label(WIDTH, y - 14, pct, 8.55, True, "#65412F", "right")
         x = 0
         tiny = []
         for k, ((_, color), n) in enumerate(zip(KEYS, row)):
@@ -328,10 +355,15 @@ def draw_depth(g, depth, top, total):
                 continue
             w = WIDTH * n / total
             g.box(x, y, w, 13.3, color)
+            if k == 4:
+                hatch(g, x, y, w, 13.3)
             if x:
                 g.line(x, y - 6.65, x, y + 6.65, "#FFFFFF", 0.55)
-            if w >= pdfmetrics.stringWidth(str(n), BOLD, 8) + 2.2:
-                g.label(x + w/2, y, n, 8, True, "#FFFFFF" if k == 0 else "#091827", "center")
+            label_width = pdfmetrics.stringWidth(str(n), BOLD, 8)
+            if w >= label_width + (7 if k == 4 else 2.2):
+                if k == 4:
+                    g.box(x + (w - label_width)/2 - 1.5, y, label_width + 3, 10, "#FFFFFF")
+                g.label(x + w/2, y, n, 8, True, "#FFFFFF" if k < 2 else "#000000", "center")
             else:
                 tiny.append((x + w/2, n))
             x += w
@@ -349,12 +381,19 @@ def draw_depth(g, depth, top, total):
 
 
 def shade(v):
-    start, end = (241, 246, 249), (17, 69, 106)
-    return "#" + "".join(f"{round(a + (b - a) * v):02x}" for a, b in zip(start, end))
+    """Use one sequential scale for the legend and the within-purpose percentages."""
+    stops = ("#F8FAF8", "#CBDAD2", "#93AEA0", "#58796C", "#203F35")
+    i = min(int(v * 4), 3)
+    left, right = (bytes.fromhex(c[1:]) for c in stops[i:i+2])
+    return "#" + "".join(f"{round(a + (b-a) * (4*v-i)):02x}" for a, b in zip(left, right))
 
 
 def fg(v):
-    return "#FFFFFF" if v >= 0.695 else "#000000"
+    """Select the more legible text colour using relative luminance."""
+    rgb = [n / 255 for n in bytes.fromhex(shade(v)[1:])]
+    linear = [n / 12.92 if n <= .04045 else ((n + .055) / 1.055)**2.4 for n in rgb]
+    lum = sum(k * n for k, n in zip((.2126, .7152, .0722), linear))
+    return "#FFFFFF" if lum < .179 else "#000000"
 
 
 def draw_outcomes(g, matrix, top):
@@ -370,7 +409,7 @@ def draw_outcomes(g, matrix, top):
     for _, head, w in COLS:
         g.label(x + w/2, top + 27, head, 8.0, False, INK, "center")
         x += w
-    g.line(0, top + 40, WIDTH, top + 40, "#92A8B5", 0.55)
+    g.line(0, top + 40, WIDTH, top + 40, "#797D80", 0.55)
     for i, (key, name) in enumerate(PURPOSES):
         y = top + 53.5 + i*25.8
         g.label(0.1, y, name, 8.05)
@@ -383,26 +422,28 @@ def draw_outcomes(g, matrix, top):
             if field:
                 g.box(x + 0.8, y, w - 1.6, 24.3, shade(rate))
             g.label(x + w/2, y, f"{n} ({grounded})", 8.1, not field,
-                    fg(rate) if field else BLUE, "center")
+                    fg(rate) if field else INK, "center")
             x += w
         if i < len(PURPOSES) - 1:
-            g.line(0, y + 12.9, left + COLS[0][2], y + 12.9, "#D8E1E6", 0.4)
-    g.line(0, top + 222, WIDTH, top + 222, "#92A8B5", 0.55)
+            g.line(0, y + 12.9, left + COLS[0][2], y + 12.9, GRID, 0.4)
+    g.line(0, top + 222, WIDTH, top + 222, "#797D80", 0.55)
 
 
 def evidence_figures(data):
     years, levels, mech, assess, n_assessed, matrix = read_data(data)
-    total = sum(years.values())
-    depth = Chart(243, f"Documentation of grounding mechanisms in {total} papers")
+    total = sum(next(iter(levels.values())))
+    depth = Chart(253, f"Documentation of grounding mechanisms in {total} papers")
     draw_depth(depth, levels, 7, total)
     heatmap = Chart(234, f"Reported outcomes by educational purpose in {total} papers")
     draw_outcomes(heatmap, matrix, 9)
     return {
+        **comparison_figures(data, Chart),
+        "Figure_1_selection.pdf": paper_flow(data, Chart),
         "Figure_2_publication_years.pdf": publication_years(years),
-        "Figure_6_grounding_depth.pdf": depth.finish(),
-        "Figure_7_grounding_tests.pdf": grounding(mech),
-        "Figure_8_assessment_conditions.pdf": assessments(assess, n_assessed),
-        "Figure_10_purpose_outcomes.pdf": heatmap.finish(),
+        "Figure_7_grounding_depth.pdf": depth.finish(),
+        "Figure_8_grounding_tests.pdf": grounding(mech),
+        "Figure_10_assessment_conditions.pdf": assessments(assess, n_assessed),
+        "Figure_12_purpose_outcomes.pdf": heatmap.finish(),
     }
 
 

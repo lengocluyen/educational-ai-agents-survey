@@ -1,6 +1,6 @@
 {
   "unit": "One included paper. Purpose groups overlap; uncertain additional assignments are excluded from counts.",
-  "verification_status": "AI-assisted classification and targeted source-page review. Separate author verification is pending.",
+  "verification_status": "The second form covered purposes and objective types for S001-S166, including the subsequently excluded S165. The third covered S167. On the fourth form a reviewer checked the purposes and the use of educational objectives for S168 and S169. The form grouped purposes with design and covered the objectives for S169 within grounding.",
   "source_page_convention": "PDF page positions, including any cover page, or section and table locators for HTML.",
   "group_rules": {
     "instruction": {
@@ -1643,18 +1643,42 @@
       "uncertain_additional_groups_excluded": {}
     },
     {
-      "study_id": "S165",
-      "purpose_groups": [
-        "teaching"
-      ],
-      "uncertain_additional_groups_excluded": {}
-    },
-    {
       "study_id": "S166",
       "purpose_groups": [
         "instruction"
       ],
       "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S167",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "sequencing"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S168",
+      "purpose_groups": [
+        "assessment",
+        "teaching"
+      ],
+      "uncertain_additional_groups_excluded": {}
+    },
+    {
+      "study_id": "S169",
+      "purpose_groups": [
+        "instruction",
+        "assessment",
+        "reflection"
+      ],
+      "uncertain_additional_groups_excluded": {},
+      "grouping_basis": {
+        "instruction": "Study support for learning about circulation.",
+        "assessment": "Agents give feedback on how accurately learners use each strategy.",
+        "reflection": "Learners monitor their understanding and progress towards goals."
+      }
     }
   ],
   "source_evidence_reference": "architecture_context.json: intended_educational_purpose (value, note, pages), joined by study_id; review_extraction.json: implemented_mechanism and grounding_actually_used.",
