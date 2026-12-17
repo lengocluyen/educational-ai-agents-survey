@@ -103,6 +103,9 @@ def alternatives(papers, evidence):
                   if e.get("assessment_boundary")}
     process = {s for s, r in boundaries.items() if r["classification"] == "process"}
     assessed = {s for s, r in boundaries.items() if r["classification"] == "assessed"}
+    require(boundaries["R00987"]["classification"] == "descriptive_recall"
+            and "R00987" in learners - policies and "S134" not in learners,
+            "Recall and debugging outcomes")
     require(process == {"S077", "S134"} and process.isdisjoint(learners)
             and assessed == {"S160"} and assessed <= learners - policies
             and all(b["same_component_and_outcome"] == "no" and b["source_location"]
@@ -116,11 +119,12 @@ def alternatives(papers, evidence):
         "Learner component comparisons": (len(components), len(learners)),
         "Count discussion and debugging": (len(components), len(learners | process)),
         "Exclude assisted diagnostic exercise": (len(components), len(learners - assessed)),
+        "Exclude descriptive character recall": (len(components), len(learners - {"R00987"})),
         "Require the same opportunity to initiate help": (len(policies - {"S096"}), len(learners)),
         "Treat SeisTutor as one module": (len(components | {"R00128"}), len(learners)),
         "Require a specified alternative estimator": (len(components - {"R00054"}), len(learners)),
     }
-    require(list(rows.values()) == [(16, 53), (18, 53), (17, 53), (5, 53), (4, 53), (3, 62), (3, 64), (3, 61), (11, 62), (4, 62), (2, 62)],
+    require(list(rows.values()) == [(16, 54), (18, 54), (17, 54), (5, 54), (4, 54), (3, 63), (3, 65), (3, 62), (3, 62), (11, 63), (4, 63), (2, 63)],
             "Appendix B alternatives")
     return rows
 
@@ -144,7 +148,7 @@ def source_versions(papers, evidence):
     require({s for s, e in evidence.items() if "alternative_copy" in e.get("source", {})}
             == {"S050", "S117"}, "Source-copy comparison")
     primary = coverage(False)
-    require(len(primary) == 85 and primary == coverage(True), "Source versions")
+    require(len(primary) == 86 and primary == coverage(True), "Source versions")
     checks = {s for s, e in evidence.items() if e.get("decision", {}).get("source_check") == "yes"}
     common = {s for s, r in papers.items() if r["common"] == "yes"}
     tested = {s for s in common if papers[s]["action_tests"] != "-"}
@@ -157,7 +161,7 @@ def focused(papers, evidence, folder):
     """Compare the same papers under one different criterion at a time."""
     base = {i for i, r in papers.items() if r["focused_check"]=="no"}
     subset = {i for i, r in papers.items() if r["separate_code_check"]=="no"}
-    require(len(base)==248 and len(subset)==255, "focused and follow-up samples")
+    require(len(base)==255 and len(subset)==262, "focused and follow-up samples")
     common = {i for i, x in papers.items() if x["common"] == "yes"}
     require({"S024","R00441","S045","R00486"} <= common, "profile and design examples")
     def profile(ids, broad):
@@ -169,15 +173,15 @@ def focused(papers, evidence, folder):
         all_inputs = ids - {i for i, k in pairs - tests}
         return (len(touched), len(all_inputs), len(ids), sum(k=="L" for i,k in tests),
                 sum(k=="L" for i,k in pairs), len(tests), len(pairs))
-    require(profile(base & common,False)==(14, 2, 49, 2, 30, 16, 122) and
-            profile(base & common,True)==(14, 3, 49, 3, 30, 17, 122), "profile sensitivity without focused title screen")
-    require(profile(common,False)==(16, 2, 53, 3, 32, 19, 133)
-            and profile(common,True)==(16, 3, 53, 4, 32, 20, 133), "learner input coverage")
-    require(profile(subset & common,False)==(16, 2, 52, 3, 31, 19, 130) and
-            profile(subset & common,True)==(16, 3, 52, 4, 31, 20, 130), "separately confirmed codes")
+    require(profile(base & common,False)==(14, 2, 50, 2, 31, 16, 125) and
+            profile(base & common,True)==(14, 3, 50, 3, 31, 17, 125), "profile sensitivity without focused title screen")
+    require(profile(common,False)==(16, 2, 54, 3, 33, 19, 136)
+            and profile(common,True)==(16, 3, 54, 4, 33, 20, 136), "learner input coverage")
+    require(profile(subset & common,False)==(16, 2, 53, 3, 32, 19, 133) and
+            profile(subset & common,True)==(16, 3, 53, 4, 32, 20, 133), "separately confirmed codes")
     cohort = read_csv(folder.parent / "methodology" / "screening.csv")
     samples = {r["sample"]:r for r in read_csv(folder/"survey_counts.csv")}
-    for label, route in (("without_reason_check","reason_check"), ("without_stratified_inclusions","stratified_sample"), ("without_hpo",None)):
+    for label, route in (("without_reason_check","reason_check"), ("without_stratified_inclusions","stratified_sample"), ("without_title_cues","title_cues"), ("without_hpo",None)):
         omit = {r["report"] for r in cohort if r["decision"]=="included" and r["route"]==route} if route else {"S080"}
         subset_ids = set(papers) - omit
         traced = subset_ids & common
@@ -191,11 +195,11 @@ def focused(papers, evidence, folder):
     alternatives = read_csv(folder.parent / "methodology" / "eligibility_sensitivity.csv")
     require(not set(papers) & {r["study_id"] for r in alternatives}, "sensitivity-only records")
     core = common - {"R00566"}
-    require(profile(core,False)==(15, 2, 52, 2, 31, 17, 129)
+    require(profile(core,False)==(15, 2, 53, 2, 32, 17, 132)
             and sum(papers[i]["action_comparisons"]!="-" for i in core)==4,
             "Omission of the adaptive mathematics assessment")
     print("Omit R00566", len(core), "decisions,", profile(core,False)[0], "tested, 4 varied")
-    expected = {"R01216": (259, 53, 16, 5)}
+    expected = {"R01216": (266, 54, 16, 5)}
     require(len(alternatives)==1 and {r["study_id"] for r in alternatives}==set(expected), "alternative eligibility cases")
     for candidate in alternatives:
         sample = list(papers.values()) + [candidate]
@@ -223,7 +227,7 @@ def focused(papers, evidence, folder):
         restricted = shared - {"S045","R00486","S027","R01025"}
         if group == "Survey":
             require((len(restricted),sum(papers[i]["action_tests"]!="-" for i in restricted),
-                     sum(papers[i]["action_comparisons"]!="-" for i in restricted)) == (49, 15, 5),
+                     sum(papers[i]["action_comparisons"]!="-" for i in restricted)) == (50, 15, 5),
                     "illustrative exclusions")
         print("Omit four illustrative design cases", len(restricted),
               "tested", sum(papers[i]["action_tests"]!="-" for i in restricted),

@@ -13773,7 +13773,7 @@
       "source_location": "PDF p. 17, case study 2",
       "measure": "Debugging under different forms of help",
       "classification": "process",
-      "rationale": "The example gives repair success with different hints, but the article gives insufficient information to distinguish an attainment assessment from an illustration during practice.",
+      "rationale": "The paper gives two success percentages for a debugging example. It does not identify the number of learners or repair attempts in either condition, or how successful independent repairs were counted. We treated this as assisted practice.",
       "same_component_and_outcome": "no",
       "comparison_basis": "The technical comparison concerns retrieval. The practice example compares hints with complete repairs."
     }
@@ -16689,6 +16689,13 @@
       "purpose_evidence": "Author mixed-reality learning activities and support contextual inquiry.",
       "workflow_pages": "6-7",
       "workflow_evidence": "The manual task preceded AI use. Mean times were 19.1 and 12.2 minutes."
+    },
+    "review_authorship": "Ngọc Luyện Lê coauthored MRGEN. The survey applied the same eligibility and coding criteria as for other papers.",
+    "verification_scope": {
+      "check": 2,
+      "educational_purpose": "PDF pp. 3-6",
+      "teacher_workflow": "PDF pp. 6-7",
+      "result": "The reviewer checked the original source and confirmed the purpose, objective, time measure, results and limitations. The form displayed suggested codes."
     }
   },
   {
@@ -25116,6 +25123,13 @@
       "knowledge_or_skill_outcome": "Recall of characters in illustrated stories",
       "conditions_or_analysis": "The authors report 28 of 30 characters recalled for personalized stories and 10 of 30 for conventional stories. The sample size and timing of recall are unclear.",
       "rationale": "Format and personalization changed together. The authors did not compare the same storytelling system with two profile rules."
+    },
+    "assessment_boundary": {
+      "source_location": "Section 5.2",
+      "measure": "Number of characters recalled out of 30",
+      "classification": "descriptive_recall",
+      "rationale": "The task, count of remembered characters and denominator are explicit. The report does not give the number of children, the elicitation procedure, scoring rules or test timing. The counts describe recall only.",
+      "same_component_and_outcome": "no"
     }
   },
   {
@@ -25929,5 +25943,293 @@
       "source": "https://xingyezn.cn/img/papers/sim_stu/paper.pdf",
       "source_check": "no"
     }
+  },
+  {
+    "study_id": "R00556",
+    "selection": {
+      "eligibility_reason": "The grammar tutor uses the learner’s utterance to choose a correction, prompt practice in English or supply an example when asked. The inquiry tutor also relates feedback to prior exploration.",
+      "eligibility_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4",
+      "original_report": "R00556"
+    },
+    "source": {
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000664",
+      "source_location": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4",
+      "eligibility_date": "2026-05-07",
+      "eligibility_reference": "https://www.sciencedirect.com/science/article/pii/S2666920X26000664",
+      "eligibility_basis": "First available online 7 May 2026, journal article p. 1.",
+      "analysis_form": "author_full_text",
+      "analysis_version_date": "2026-06"
+    },
+    "architecture": {
+      "notes": "The prompts specify the present perfect tense and when to give examples, request a reformulation or correct an error. Prior dialogue guides feedback. No separate estimate of mastery is documented."
+    },
+    "educational_purpose": {
+      "notes": "The grammar tutor uses the learner’s utterance to choose a correction, prompt practice in English or supply an example when asked. The inquiry tutor also relates feedback to prior exploration."
+    },
+    "interpretation": {
+      "design": "Thirty-seven college and postgraduate students were randomized to one of two grammar tutors. Three observations from the inquiry group were excluded, leaving 17 students per group.",
+      "findings": "Adjusted immediate grammar scores did not differ significantly for basic (p=.162) or advanced knowledge (p=.885). The adjusted motivation difference was also nonsignificant (p=.349).",
+      "limitations": "The tests repeated the same items in one session, the three exclusions affected one group, and baseline knowledge differed. The study did not assess retention.",
+      "grounding": "The prompts specify the present perfect tense and when to give examples, request a reformulation or correct an error. Prior dialogue guides feedback. No separate estimate of mastery is documented."
+    },
+    "notes": "Both tutors addressed the same grammar objective and offered feedback. The teaching sequence differed, but neither a named grounding operation nor access to adaptive help was varied separately.",
+    "appraisal": {
+      "setting": {
+        "value": "Higher education, English as a second language.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "human_sample": {
+        "value": "Thirty-seven college and postgraduate students were randomized to one of two grammar tutors. Three observations from the inquiry group were excluded, leaving 17 students per group.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "intervention": {
+        "value": "The experimental tutor used the five phases of inquiry-based teaching.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "comparator": {
+        "value": "A conventional tutor used the same model and platform.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "knowledge_skill_measure": {
+        "value": "Basic and advanced present perfect grammar tests.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "ai_during_assessment": {
+        "value": "Not reported.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "timing": {
+        "value": "Identical pretest and immediate posttest within a session of about 40 minutes.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "principal_finding": {
+        "value": "Adjusted immediate grammar scores did not differ significantly for basic (p=.162) or advanced knowledge (p=.885). The adjusted motivation difference was also nonsignificant (p=.349).",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "comparator_suitability": {
+        "value": "Both tutors addressed the same grammar objective and offered feedback. The teaching sequence differed, but neither a named grounding operation nor access to adaptive help was varied separately.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "baseline_differences": {
+        "value": "The inquiry group had higher mean scores before instruction. The authors adjusted for pretest scores.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "outcome_validity": {
+        "value": "Three teachers reviewed the materials. Repeated items allow practice effects.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "assessment_independence": {
+        "value": "The authors did not describe scoring independence or AI access during testing.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "attrition": {
+        "value": "Three participants were removed from the inquiry group using an outlier rule.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "reporting_completeness": {
+        "value": "Table 4 gives adjusted means and p values and notes unequal variance on the basic test.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      },
+      "causal_interpretation": {
+        "value": "The tests repeated the same items in one session, the three exclusions affected one group, and baseline knowledge differed. The study did not assess retention.",
+        "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4"
+      }
+    },
+    "learner_contrast": {
+      "source_pdf_pages": "Sections 3.1-3.3 and 4.1-4.2, Tables 2 and 4",
+      "knowledge_or_skill_outcome": "Basic and advanced present perfect grammar tests.",
+      "conditions_or_analysis": "Adjusted immediate grammar scores did not differ significantly for basic (p=.162) or advanced knowledge (p=.885). The adjusted motivation difference was also nonsignificant (p=.349).",
+      "rationale": "Both tutors addressed the same grammar objective and offered feedback. The teaching sequence differed, but neither a named grounding operation nor access to adaptive help was varied separately."
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check."
+  },
+  {
+    "study_id": "R00776",
+    "selection": {
+      "eligibility_reason": "The writing tutor classifies the writing stage from the request and draft. It selects vocabulary support during preparation or assesses the draft against a rubric during writing and revision.",
+      "eligibility_pages": "Published pp. 1419-1420, 1437-1444, Tables 3-4, 15-16 and Figs. 23, 27-30, 33"
+    },
+    "source": {
+      "source_url": "https://aclanthology.org/2026.aacl-long.66.pdf",
+      "source_location": "Published pp. 1419-1420, 1437-1444, Tables 3-4, 15-16 and Figs. 23, 27-30, 33",
+      "eligibility_date": "2025-07-20",
+      "eligibility_reference": "https://arxiv.org/abs/2507.15015v1",
+      "eligibility_basis": "arXiv 2507.15015v1 (EduThink4AI) posted 20 July 2025 and v3 (MetaCrit) posted 17 March 2026. The published version appeared in November 2026. The writing tutor was already in v1, section 3.2 and Fig. 3.",
+      "analysis_form": "proceedings_pdf",
+      "analysis_version_date": "2026-11-06"
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check.",
+    "architecture": {
+      "notes": "The tutor identifies the writing stage and selects vocabulary support or draft assessment. One multi-agent configuration adds a reasoning check."
+    },
+    "educational_purpose": {
+      "notes": "The writing tutor classifies the writing stage from the request and draft. It selects vocabulary support during preparation or assesses the draft against a rubric during writing and revision."
+    },
+    "interpretation": {
+      "design": "The authors tested reasoning and bias on benchmarks. In a separate study, 45 university students compared three writing assistants.",
+      "findings": "For critical thinking, students preferred the version with MetaCrit in 41.7% of responses, compared with 26.4% for the other multi-agent system and 31.9% for the single agent.",
+      "limitations": "Preferences do not measure writing gains. The study did not evaluate the fit of individual vocabulary explanations to learners or the accuracy of draft scores.",
+      "grounding": "The tutor supplies proficiency and learning goals in a profile. It uses WordNet entries to explain terms and an ETS rubric to score drafts at a later stage."
+    },
+    "notes": "Figures 23 and 27 specify the profile and lexical inputs. The authors use WordNet to look up selected terms, without specifying graph traversal or ontology-based inference. Figures 28 and 30 place rubric scores in a different branch. The reasoning benchmarks concern generic responses. The multi-agent conditions share the vocabulary and scoring modules. Comparing either with a single agent changes several functions at once. The sample size follows published Table 4. Earlier preprints report 42 participants.",
+    "decision": {
+      "actor": "Vocabulary Explainer",
+      "action": "Explain a selected term during preparation for writing",
+      "inputs": "R|L|C",
+      "rationale": "Figure 23 specifies a profile containing proficiency and a learning goal, prepended to later prompts. The Vocabulary Explainer combines this context with WordNet information on selected terms in Fig. 27. The separate scoring branch is not necessary for this link.",
+      "locator": "Published pp. 1419-1420, 1437-1444, Tables 3-4, 15-16 and Figs. 23, 27-30, 33",
+      "uncertainty": "Figure 23 specifies how the profile is supplied. Figure 27 shows the local template, without a complete logged prompt combining the profile and resource. Learning goals can also be absent.",
+      "sensitivity": "A requirement for an observed prompt with a populated goal, proficiency and WordNet entry would leave joint use unconfirmed.",
+      "source": "https://aclanthology.org/2026.aacl-long.66.pdf",
+      "source_check": "no"
+    }
+  },
+  {
+    "study_id": "R00863",
+    "selection": {
+      "eligibility_reason": "The simulated students use the lesson topic, teacher speech and assigned profiles to generate a response, clarification request or follow-up question. The presenter can decide when to call on them.",
+      "eligibility_pages": "Journal pp. 2-5, Sections 2-4.1 and Figs. 1-4"
+    },
+    "source": {
+      "source_url": "https://vbn.aau.dk/ws/files/799550057/1-s2.0-S2352711025002456-main.pdf",
+      "source_location": "Journal pp. 2-5, Sections 2-4.1 and Figs. 1-4",
+      "eligibility_date": "2025-07-31",
+      "eligibility_reference": "https://doi.org/10.1016/j.softx.2025.102278",
+      "eligibility_basis": "Published online 31 July 2025, article p. 1.",
+      "analysis_form": "published_article"
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check.",
+    "architecture": {
+      "notes": "Simulated students listen to the presenter, ask for clarification or answer a question. The presenter decides when a student can speak."
+    },
+    "educational_purpose": {
+      "notes": "The simulated students use the lesson topic, teacher speech and assigned profiles to generate a response, clarification request or follow-up question. The presenter can decide when to call on them."
+    },
+    "interpretation": {
+      "design": "Six students and tutors recruited by convenience each gave a presentation lasting about 15 minutes in a virtual classroom. They rated the experience after the session.",
+      "findings": "Five of six participants were willing to use the software again. Half rated the agents poorly on credibility and coherence.",
+      "limitations": "The study assessed user perceptions. It did not measure improvement in teaching skills or compare responses across profiles.",
+      "grounding": "Each student has a profile with four traits. The profile influences the probability of speaking and, together with the topic and the words of the presenter, guides the response."
+    },
+    "notes": "The profile combines extroversion, interest, intelligence and mood. It is an explicit representation of the simulated student used during the session, not a measure of the human presenter. A shared server handles speech recognition and synthesis. No exchange of roles or messages between the simulated students is established. The topic sets the context without specifying a learning criterion."
+  },
+  {
+    "study_id": "R00953",
+    "selection": {
+      "eligibility_reason": "Each tutor uses individual contributions to clarify and categorize ideas, give personal feedback and extend a group analysis according to a 14-step instructional protocol.",
+      "eligibility_pages": "Published pp. 200-207, sections 3-4, Figs. 1-3 and Table 1"
+    },
+    "source": {
+      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-13187-4_14.pdf",
+      "source_location": "Published pp. 200-207, sections 3-4, Figs. 1-3 and Table 1",
+      "eligibility_date": "2026-01-02",
+      "eligibility_reference": "https://doi.org/10.1007/978-3-032-13187-4_14",
+      "eligibility_basis": "Springer first online 2 January 2026.",
+      "analysis_form": "proceedings_pdf",
+      "analysis_version_date": "2026-01-02"
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check.",
+    "architecture": {
+      "notes": "Each tutor followed a 14-step prompt to elicit contributions, clarify their meaning, organize the discussion and give individual feedback."
+    },
+    "educational_purpose": {
+      "notes": "Each tutor uses individual contributions to clarify and categorize ideas, give personal feedback and extend a group analysis according to a 14-step instructional protocol."
+    },
+    "interpretation": {
+      "design": "Four undergraduates compared three language models as tutors for an academic literature review and a group analysis of strengths, weaknesses, opportunities and threats (SWOT).",
+      "findings": "The group rated feedback quality at 5 out of 5 for Claude, 3 for ChatGPT and 2 for Copilot. The transcripts documented skipped prompts and repeated instructions.",
+      "limitations": "The same small group judged all three tutors and used Claude last. The ratings concerned the tutors. The study did not assess students independently.",
+      "grounding": "The prompt specified the skill to develop. The tutor drew on contributions in the current discussion. Web search and plug-ins were disabled."
+    },
+    "notes": "Figure 2 links the instructional goal to feedback. The six focus-group criteria were for evaluation only. The prompt sequence is fixed. Individual turns do not establish an explicit learner model. The reported model version for ChatGPT is uncertain given the December 2024 sessions. Figure 3 shows equal compliance scores for ChatGPT and Claude despite the text ranking Claude first."
+  },
+  {
+    "study_id": "R00980",
+    "selection": {
+      "eligibility_reason": "Specialist agents revise biochemistry question stems and options against item-writing criteria. During optimization the system uses the fraction of criteria satisfied to select sequences of editing actions. It does not claim per-learner adaptation.",
+      "eligibility_pages": "Sections 2.1-3.2, Table 1 and Fig. 1"
+    },
+    "source": {
+      "source_url": "https://journals.sagepub.com/doi/10.3233/SHTI260635",
+      "source_location": "Sections 2.1-3.2, Table 1 and Fig. 1",
+      "eligibility_date": "2026-05-21",
+      "eligibility_reference": "https://pubmed.ncbi.nlm.nih.gov/42175303/",
+      "eligibility_basis": "Published in print and DOI registered on 21 May 2026 (Crossref and PubMed 42175303). Sage records online publication on 27 August 2026. The print publication meets the cutoff.",
+      "analysis_form": "published_article"
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check.",
+    "architecture": {
+      "notes": "Specialized agents revise multiple-choice question stems and answer options in separate stages."
+    },
+    "educational_purpose": {
+      "notes": "Specialist agents revise biochemistry question stems and options against item-writing criteria. During optimization the system uses the fraction of criteria satisfied to select sequences of editing actions. It does not claim per-learner adaptation."
+    },
+    "interpretation": {
+      "design": "The authors optimized the sequence of editing agents on 50 biochemistry questions. Six experts compared the versions produced by fixed and optimized sequences for 30 questions.",
+      "findings": "Experts preferred stems revised by the optimized sequence. They found no clear advantage for the answer options.",
+      "limitations": "The questions initially contained deliberate flaws. Several checks changed together. The evaluation did not measure what medical students learned.",
+      "grounding": "Each agent applies an item-writing criterion. The optimization procedure favors sequences that satisfy more criteria. It omits some checks and repeats others."
+    },
+    "notes": "The system selects an editing sequence during optimization. The paper does not establish a different sequence for each student or live selection based on individual learner responses. Ordered agents do not constitute a knowledge graph. A related article on Node-Sampling (10.3389/fcomp.2026.1758333) describes a potentially overlapping item set and is not counted separately."
+  },
+  {
+    "study_id": "R01166",
+    "selection": {
+      "eligibility_reason": "In a team leadership exercise, four agents use scenario state, professional roles and a clinical protocol to select how to respond to the team leader. The simulation also checks the sequence of interventions against the protocol.",
+      "eligibility_pages": "Methods, Figs. 1-3, Tables 1-5, Results and Discussion"
+    },
+    "source": {
+      "source_url": "https://link.springer.com/article/10.1186/s12909-025-08539-z",
+      "source_location": "Methods, Figs. 1-3, Tables 1-5, Results and Discussion",
+      "eligibility_date": "2026-01-05",
+      "eligibility_reference": "https://doi.org/10.1186/s12909-025-08539-z",
+      "eligibility_basis": "Published 5 January 2026 on the journal site.",
+      "analysis_form": "published_article"
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check.",
+    "architecture": {
+      "notes": "Four agents play clinical team members. They respond to instructions from the team leader. A shared log records actions and coordinates the order of responses."
+    },
+    "educational_purpose": {
+      "notes": "In a team leadership exercise, four agents use scenario state, professional roles and a clinical protocol to select how to respond to the team leader. The simulation also checks the sequence of interventions against the protocol."
+    },
+    "interpretation": {
+      "design": "One emergency medicine specialist led a simulated team in ten scenarios. Three physicians independently rated the transcripts using a protocol checklist.",
+      "findings": "The reported concordance among raters exceeded 0.754. Agreement with the reference varied across cases and was negative in one scenario.",
+      "limitations": "One specialist operated the system. Agreement about protocol adherence provides no estimate of gains in leadership skills.",
+      "grounding": "The agents use their roles, the state of the case and the resuscitation protocol to decide how to respond. The simulator checks the order of interventions."
+    },
+    "notes": "The scenario represents a simulated patient and staff. Recording the commands of the team leader does not establish a model of learner proficiency. The Results and Discussion specify a negative alpha for pVT2 despite a higher range in the abstract. Tables 1 to 5 assess simulation performance rather than training effects."
+  },
+  {
+    "study_id": "R01206",
+    "selection": {
+      "eligibility_reason": "The proposed virtual tutor offers a hint or simplifies the task when learners struggle and introduces harder tasks when they show mastery. The paper describes these choices separately from the current avatar prototype.",
+      "eligibility_pages": "Printed pp. 446 and 450-455, Sections 2, 4.1 and 5.1-5.2, Table 1 and Figs. 1-3",
+      "original_report": "R01206"
+    },
+    "source": {
+      "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-95-4423-3_27.pdf",
+      "source_location": "Printed pp. 446 and 450-455, Sections 2, 4.1 and 5.1-5.2, Table 1 and Figs. 1-3",
+      "eligibility_date": "2026-04-01",
+      "eligibility_reference": "https://link.springer.com/chapter/10.1007/978-981-95-4423-3_27",
+      "eligibility_basis": "Springer first online 1 April 2026.",
+      "analysis_form": "proceedings_pdf",
+      "analysis_version_date": "2026-04-01"
+    },
+    "verification_status": "Full-text eligibility and coding were AI-assisted. No separate author check.",
+    "architecture": {
+      "notes": "A speaking avatar guides learners as they manipulate virtual tags and objects in a simulation of the Omlox localization system."
+    },
+    "educational_purpose": {
+      "notes": "Learners practise localization tasks in virtual scenarios. The design specifies feedback after errors and selection of more difficult tasks after progress."
+    },
+    "interpretation": {
+      "design": "The authors describe a virtual reality prototype for training in indoor localization and propose adaptive tutoring functions.",
+      "findings": "The authors illustrate the avatar interface and localization environment. They report no test of the adaptation rules.",
+      "limitations": "The paper describes scripted interactions in the prototype. Evaluation with learners is planned.",
+      "grounding": "The design uses learner performance and location to guide practice. The tutor would offer a hint or simplify an activity after difficulty and introduce harder tasks after mastery."
+    },
+    "notes": "Sections 4.1 and 5.2 describe a proposed learner state tracking performance, engagement and progress. Mastery and difficulty condition the choice of the next task. The avatar and tracking environment in section 5.1 are implemented, but section 5.2 places dynamic difficulty adjustment in future work. The figures show no trace of a mastery estimate used during interaction. The learning goal is understanding localization. Omlox is a virtual tracking tool here, without evidence of ontology reasoning, a knowledge graph or document retrieval. No sample, comparison or measured result is reported."
   }
 ]

@@ -171,6 +171,7 @@ R00534,R00534,included,full_text,Mentigo: An Intelligent Agent for Mentoring Stu
 R00543,R00543,no_usable_full_text,abstract,AutoCSMap: A Multi-Agent Automated Framework for Computer Science Problem-Solving Roadmap Generation
 R00550,R00550,included,full_text,MathAgent: Leveraging a Mixture-of-Math-Agent Framework for Real-World Multimodal Mathematical Error Detection
 R00552,R00552,no_usable_full_text,abstract,Personalized Remote Piano Education via an AI-Empowered Teacher–Student Framework
+R00556,R00556,included,full_text,Designing large language model-based agents with 5E framework for ESL learners? grammar acquisition
 R00560,R00560,excluded,full_text,Automate Knowledge Concept Tagging on Math Questions with LLMs
 R00565,R00565,no_usable_full_text,abstract,AI-Simulated Expert Annotation for CASE-Aligned Knowledge Graph Construction in Education
 R00566,R00566,included,full_text,Adaptive mathematical competency assessment using graph neural networks and reinforcement learning
@@ -188,8 +189,12 @@ R00619,R00619,included,full_text,GPT-Powered Elicitation Interview Script Genera
 R00622,R00622,included,full_text,Generative Students: Using LLM-Simulated Student Profiles to Support Question Item Evaluation
 R00630,R00630,excluded,full_text,Human vs. AI: What makes students prefer to self-disclosure to AI teaching assistant? The effect of psychological safety and relationship norms
 R00635,R00635,included,full_text,LLMs Protégés: Tutoring LLMs with Knowledge Gaps Improves Student Learning Outcome
+R00649,R00649,no_usable_full_text,abstract,Transforming Education: A Modern AI-driven Approach for Enhancing Student Engagement in Higher Education
 R00653,R00653,included,full_text,"Optimizing GAI-assisted formative feedback: an experimental study on its effects on engagement, shared metacognition, and learning performance in online collaborative learning"
 R00655,R00655,included,full_text,LLM-as-a-tutor in EFL Writing Education: Focusing on Evaluation of Student-LLM Interaction
+R00657,R00657,no_usable_full_text,abstract,Rex to the rescue: Evaluating the effectiveness of real-time AI-driven stealth assessment and support for mathematical modeling in virtual science investigations
+R00659,R00659,no_usable_full_text,abstract,Design and Evaluation of a Photorealistic AI Virtual Peer in Elementary Collaborative Classroom
+R00660,R00660,no_usable_full_text,abstract,"Designing Multimodal Human?Computer Interaction for K?12 Learning: Research Design, System Architecture, and Field Evaluation of an AI Teaching Agent"
 R00678,R00678,no_usable_full_text,abstract,Leveraging LLM-based multi-agent simulations to boost participatory design education: An experimental exploration in residential area design
 R00688,R00688,included,full_text,The alignment of knowledge focus during teaching preparation and AI-powered learning-by-teaching and their effects on mathematics learning outcomes in the context of high-stakes state assessments
 R00689,R00689,no_usable_full_text,abstract,Development and application of an artificial intelligence agent-based case teaching model for health assessment: A quasi-experimental study
@@ -205,6 +210,7 @@ R00737,R00737,no_usable_full_text,abstract,Research and Application Demonstratio
 R00747,R00747,included,full_text,The cognitive mirror: a framework for AI-powered metacognition and self-regulated learning
 R00749,R00749,included,full_text,Building an Adaptive AI-Powered Higher Education Class for the Future of Engineering: A Case Study from NTUA
 R00754,R00754,included,full_text,Using Large Language Models for Robot-Assisted Therapeutic Role-Play: Factuality is not enough!
+R00776,R00776,included,full_text,EduThink4AI: Translating Educational Critical Thinking into Multi-Agent LLM Systems
 R00782,R00782,included,full_text,Chatbot Development as a Digital Learning Tool to Increase Students' Research Knowledge
 R00804,R00804,included,full_text,Integrating AI-Driven Wearable Metaverse Technologies into Ubiquitous Blended Learning: A Framework Based on Embodied Interaction and Multi-Agent Collaboration
 R00806,R00806,no_usable_full_text,abstract,Multi-Agent Collaborative Intervention System Based on Reinforcement Learning Dynamic Path Planning in Lifelong Education
@@ -213,6 +219,7 @@ R00829,R00829,no_usable_full_text,abstract,The ENGAGE study: evaluation of a con
 R00830,R00830,included,full_text,Mapping student-AI interaction dynamics in multi-agent learning environments: Supporting personalized learning and reducing performance gaps
 R00837,R00837,no_usable_full_text,abstract,LLM-Assisted Personalized Experimental Teaching System for Computer Network
 R00839,R00839,included,full_text,CodeEdu: A Multi-agent Collaborative Platform for Personalized Coding Education
+R00842,R00842,no_usable_full_text,abstract,A Voice-Orchestrated Multi-Agent Framework for University-Industry Graduate Co-Supervision
 R00845,R00845,no_usable_full_text,abstract,A multi-agent reinforcement learning approach to heterogeneous resource allocation in lifelong education
 R00846,R00846,included,full_text,SAGE: A Compositional Multi-Agent LLM Framework with Pedagogical Reasoning for Structured Collaborative Problem Solving
 R00847,R00847,no_usable_full_text,partial_preview,CurriculumGenesis: A neuro-symbolic multi-agent framework for degree programme curriculum generation
@@ -221,14 +228,20 @@ R00853,R00853,included,full_text,Cognitively Diverse Multiple-Choice Question Ge
 R00855,R00855,no_usable_full_text,metadata,InstructQA: Constructing a Chinese Classroom Dialogue Dataset via NLP and Cognitive Modeling with Optimized Learning Algorithms
 R00858,R00858,no_usable_full_text,abstract,Intelligent Soft Computing Agents for Personalized Learning Paths in Smart Classroom Systems
 R00862,R00862,included,full_text,Exploring Communication Strategies for Collaborative LLM Agents in Mathematical Problem-Solving
+R00863,R00863,included,full_text,SENEM-AI: Leveraging LLMs for student behavior simulation in virtual learning environments
 R00867,R00867,no_usable_full_text,abstract,NeuroQuest: A Multi-Agent AI Framework for Adaptive Learning Through Intelligent Knowledge Creation
 R00892,R00892,excluded,full_text,INTELLIGENT AGENTS FOR FEEDBACK IN UNIVERSITY PEDAGOGICAL PRACTICES
 R00949,R00949,included,full_text,Enhancing collaborative learning through AI-powered feedback systems
 R00951,R00951,no_usable_full_text,abstract,Digital mentor paradox: Transforming algorithmic anxiety into professional growth through AI-scaffolded pedagogical reasoning and identity
+R00953,R00953,included,full_text,Evaluating Large Language Models as Academic Tutors: A Human-AI Collaboration Approach for Structured Literature Review
 R00954,R00954,included,full_text,RoBERTa-Enhanced Actor-Critic Reinforcement Learning for Adaptive and Personalized ESL Instruction
+R00962,R00962,no_usable_full_text,abstract,CoE-Frame: A Modular Agent Framework for Multi-Step Diagnosis in Vocational Education
+R00977,R00977,no_usable_full_text,abstract,Exploring an Intelligent and Innovative Programming Teaching Model Based on Agent Programming Paradigm
+R00980,R00980,included,full_text,Agent-Based Improvement of Multiple-Choice Question Quality in Medical Education
 R00981,R00981,no_usable_full_text,abstract,"A ""Coach-Assistant"" Human-AI Collaborative Paradigm for AI-Empowered Integrated Circuit Design Education"
 R00982,R00982,no_usable_full_text,metadata,Design and Implementation of a Multimodal Intelligent Agent System for Vocational Education Policy Question Answering Based on MCP Protocol
 R00987,R00987,included,full_text,Enhancing Early Childhood Learning Through AI-Generated Personalized Stories with Image Integration
+R00988,R00988,no_usable_full_text,abstract,Design and Practice of a Multimodal Emotional Perception Teaching Intelligent Agent in Higher Vocational Colleges
 R00991,R00991,included,full_text,Designing adaptive feedback for hands-on learning in VR: Feedback intervention theory
 R00992,R00992,included,full_text,Beyond Answers: Pedagogical Design Rationale for Multi-Persona AI Tutors
 R00994,R00994,no_usable_full_text,abstract,An Optimization Framework for an Intelligent English Conversation Teaching Agent Based on ChatGLM and PPO Algorithm
@@ -239,12 +252,17 @@ R01002,R01002,no_usable_full_text,abstract,Deep Reinforcement Learning for Perso
 R01005,R01005,included,full_text,The Code Council: Orchestrating Heterogeneous Large Language Models for Robust Programming Scaffolding
 R01006,R01006,excluded,full_text,Transforming Learning: How AI Chatbots Revolutionize Personalized Student Support and Boost Performance
 R01007,R01007,no_usable_full_text,abstract,A Virtual Tutor Based on Integration of LLM with a Cognitive Architecture
+R01022,R01022,no_usable_full_text,abstract,Research on the Construction of the Agent-OPDE Instructional Model for Project-Based Deep Reading in Primary School Chinese Language Education
 R01025,R01025,included,full_text,Next-Gen orientation: supporting international students with generative AI NPCs in VR
 R01035,R01035,no_usable_full_text,abstract,Exploring Design Directions for AI Teaching Assistants in Virtual Science Labs
 R01037,R01037,included,full_text,SP-TeachLLM: An LLM-Driven Framework for Personalized and Adaptive Programming Education
 R01047,R01047,no_usable_full_text,abstract,Assessing Personalized Engineering Learning Experience with a Multi-Modal AI Tutoring Framework
 R01054,R01054,unresolved,full_text,An Intelligent Mathematics Problem-Solving Tutoring System Framework: A Conceptual of Merging of Fuzzy Neural Networks and Neuroscience Mechanistic
+R01166,R01166,included,full_text,Artificial intelligence based resuscitation simulation: a pilot study of a novel approach to team leadership training
+R01167,R01167,no_usable_full_text,abstract,An AI Coach Grounded in Digital Agency: Modeling Enhanced Competence for Rural Early Childhood Teachers
+R01170,R01170,no_usable_full_text,abstract,Personalized Coding Problem Generation Using Open-source Small Language Models
 R01181,R01181,included,full_text,Feed-O-Meter: Investigating AI-generated mentee personas as interactive agents for scaffolding design feedback practice
+R01206,R01206,included,full_text,Theory-Based Design of AI-Driven Virtual Training Systems
 R01208,R01208,no_usable_full_text,abstract,REAL-TIME AI FEEDBACK FOR PERFORMANCE STUDENTS
 R01209,R01209,excluded,full_text,"A Unified Ontological Approach for Modeling Domain Theory and Procedures: Applications, Issues and Prospects"
 R01216,R01216,excluded,full_text,DEVELOPMENT OF AN AI-BASED PLATFORM FOR RECOMMENDING PROGRAMMING INSTRUCTION PLANS

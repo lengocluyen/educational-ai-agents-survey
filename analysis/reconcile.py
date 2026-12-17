@@ -1,7 +1,7 @@
 """Verify Figure 1 against the screening evidence and the single paper-level survey.
 
 By default the script only reads public files. Use --write to refresh the
-428-row report index after changing the screening evidence.
+446-row report index after changing the screening evidence.
 """
 import argparse
 import csv
@@ -98,8 +98,22 @@ def selection_counts(data=DATA, write=False):
                     for i in remaining | missing), "Classification of records without a reason")
     require(Counter(records[i]["decision"] for i in missing) == {'screened_out': 81, 'excluded': 4, 'included': 13, 'no_usable_full_text': 12},
             "Outcomes of the 110 screening checks")
-    included = {i for i in missing if records[i]["decision"] == "included"}
+    # Reconstruct the post hoc title screen with original evidence for its 22 matches.
+    reviewed_titles = {i for i in remaining if records[i]["route"] == "title_cues"}
+    titles = {i for i in remaining if records[i]["evidence_basis"] == "title"} | reviewed_titles
+    patterns = ('\\b(agents?|tutor\\w*|adaptive|personali[sz]\\w*|virtual peer|simulat\\w*|automated|AI[- ](?:coach|teacher)|AI[- ]driven)\\b', '\\b(educat\\w*|teach\\w*|student\\w*|learners?|learning pathways?|classroom\\w*|curricul\\w*|train\\w*|university|assess\\w*|instruct\\w*|ESL|tutor\\w*|problem generation)\\b')
+    require(len(titles) == 301 and len(reviewed_titles) == 22 and
+            reviewed_titles == {i for i in titles if all(re.search(pattern, records[i]["title"], re.I)
+                                                       for pattern in patterns)}, "Title screen")
+    require(Counter(records[i]["decision"] for i in reviewed_titles) == {'included': 7, 'no_usable_full_text': 11, 'screened_out': 4}
+            and all(records[i]["screening_reason"] and records[i]["source_location"]
+                    and records[i]["source_reference"] for i in reviewed_titles), "Title decisions")
     evidence = index(json.loads((data / "evidence.json").read_text(encoding="utf-8-sig")), "study_id")
+    for i in reviewed_titles:
+        if records[i]["decision"] == "included":
+            require(records[i]["uncertainty"] == survey[i]["verification_status"] ==
+                    evidence[i]["verification_status"], f"Verification status for {i}")
+    included = {i for i in missing if records[i]["decision"] == "included"}
     for record in included:
         sid = records[record]["report"]
         require(sid in survey and sid in evidence and
@@ -172,7 +186,7 @@ def selection_counts(data=DATA, write=False):
             "Screening does not reconcile with the report count.")
     counts = Counter(r["decision"] for r in selected.values())
     assessed = len(selected) - counts["no_usable_full_text"]
-    require(counts == {'included': 238, 'no_usable_full_text': 126, 'excluded': 57, 'linked_version': 2, 'unresolved': 5},
+    require(counts == {'included': 245, 'no_usable_full_text': 137, 'excluded': 57, 'linked_version': 2, 'unresolved': 5},
             "Unexpected eligibility totals.")
     require({k for k, r in selected.items() if r["decision"] == "unresolved"}
             == {'R00494', 'R00388', 'R00367', 'R01054', 'R00735'}, "Check the unresolved papers.")
@@ -200,7 +214,7 @@ def selection_counts(data=DATA, write=False):
             "Check publication matches across search routes.")
     known = {k for k, r in survey.items() if r["doi"].lower() == "10.1016/j.caeai.2025.100526"}
     require(known == {"S167"} and not included & additional and not known & (included | additional)
-            and included | additional | known == survey.keys() and len(survey) == 258,
+            and included | additional | known == survey.keys() and len(survey) == 265,
             "The included identifiers do not match survey_coding.csv.")
 
     # Both omissions start from this same population. Source routes are used

@@ -389,7 +389,7 @@ def map_figure(d, kind):
     # Uniform transform of the two stored layouts. Label directions avoid nearby nodes.
     ox, oy, scale = (477, 317, 359) if architecture else (458, 361, 323)
     if architecture:
-        sides = "T B T B L B T B B R T L T B L L T".split()
+        sides = "T B T B L B T B B T T L T B L L T".split()
     else:
         sides = "R B T B B T T T R R L B R L B T B".split()
     a = WIDTH / 900.
@@ -417,14 +417,20 @@ def map_figure(d, kind):
         c.setLineWidth(1.25)
         c.circle(x, g.h-y, radius, stroke=1, fill=1)
         num = str(item["weights"]["Papers"])
-        size = min(7.85, 1.58 * radius / pdfmetrics.stringWidth(num, BOLD, 1))
+        # Small circles keep their area encoding. Their counts appear beside the labels.
+        if 1.58 * radius < pdfmetrics.stringWidth(num, BOLD, 8.15):
+            continue
+        size = 8.15
         g.label(x, y, num, size, True, color, "center")
     for item, side in zip(items, sides):
         x, y, radius = loc[item["id"]]
         label = item["label"]
-        size = 8.05
+        size = 8.25
         if not architecture and item["id"] == 13:
             label = "E: Technical\noutput"
+        count = str(item["weights"]["Papers"])
+        if 1.58 * radius < pdfmetrics.stringWidth(count, BOLD, 8.15):
+            label += " (" + count + ")"
         w = max(pdfmetrics.stringWidth(s, REG, size) for s in label.split("\n"))
         h = size * (1.12 + 1.15 * label.count("\n"))
         if side in ("L", "R"):

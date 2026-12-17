@@ -12,11 +12,11 @@ The [screening records](screening.csv) contain one row per database record after
 | --- | --- | --- |
 | Identification | 1,498 database entries and five recorded manual additions | 78 distinct OpenAlex records from two title searches |
 | Screening | 1,463 records after removal of 40 duplicates | 24 outside scope and two linked versions |
-| Selected for full-text review | 428 reports after screening out 1,030 records and merging five links | 52 reports |
-| Assessed for eligibility | 302 reports, with 126 lacking usable full text | 29 reports, with 23 unavailable |
-| Included | 238 papers after 57 exclusions, two linked versions and five unresolved decisions | 19 papers after accounting for ten overlaps, plus one known paper |
+| Selected for full-text review | 446 reports after screening out 1,012 records and merging five links | 52 reports |
+| Assessed for eligibility | 309 reports, with 137 lacking usable full text | 29 reports, with 23 unavailable |
+| Included | 245 papers after 57 exclusions, two linked versions and five unresolved decisions | 19 papers after accounting for ten overlaps, plus one known paper |
 
-The two routes contributed **258 papers**. Three unavailable reports (NR005, R00062 and R00692) also appear in the OpenAlex list. Unavailable totals are specific to each route.
+The two routes contributed **265 papers**. Three unavailable reports (NR005, R00062 and R00692) also appear in the OpenAlex list. Unavailable totals are specific to each route.
 
 Run `python analysis/reconcile.py` from the package root to check the record links, decisions, sampling strata, query positions, omission flags and included identifiers. The `--write` option rebuilds the report index from the screening records.
 
@@ -24,13 +24,13 @@ Run `python analysis/reconcile.py` from the package root to check the record lin
 
 The original collection combined an export of 1,147 records with 351 Scopus entries. The combined export identified Semantic Scholar in 508 entries, OpenAlex in 401, Crossref in 237 and HAL in 20. An entry could identify several sources. Complete source-specific queries, execution dates, database hit totals, limits, sorting and pagination were unavailable for these exports. The search expressions below preserve the concepts and recorded query variants.
 
-The 1,458 database records have identifiers R00001 to R01458. Among the selected reports, 428 database records refer to 423 reports. R00059, S018, S073, S090 and S113 each have two links. XH002 was matched using a title variant. No database link was established for S122, U005 or XH005 to XH007. The search summary records five manual additions, but their identities cannot be inferred from this numerical match.
+The 1,458 database records have identifiers R00001 to R01458. Among the selected reports, 446 database records refer to 441 reports. R00059, S018, S073, S090 and S113 each have two links. XH002 was matched using a title variant. No database link was established for S122, U005 or XH005 to XH007. The search summary records five manual additions, but their identities cannot be inferred from this numerical match.
 
 - `record` identifies the screening entry. `report` links to the report index and, for included papers, to `study_id`. The identifiers of unlinked reports serve as both keys. A `merged` row supplies an additional link to an existing report.
 - `decision` records the disposition used in Figure 1. `reason` and `evidence_basis` describe the decision, and `source_reference`, `source_location`, `source_sha256` and `access_evidence` identify available evidence. A blank entry means the information was unavailable or inapplicable. For X006 the record gives the title and exclusion reason, but no source link or file checksum. The `reference_id` and `related_record` columns preserve cross-references.
 - The screening_reason column preserves the initial label where it differs from the current assessment. Original reasons were unavailable for XH008 to XH011, XH013 and XH014. Current eligibility decisions rely on the source evidence, with original identifiers for R00053 (XH010) and R00175 (XH011) in reference_id. A pharmacy simulation selects questions and diagnoses from the case history, as a simulated trainee. The campus service selects policy facts for a user query. The same criteria apply to S031 and S079. An author checked the two full papers and confirmed the proposed classifications.
 
-We followed available DOI, publisher, repository and OpenAlex links. Individual retrieval attempts were incompletely recorded. The 126 reports without usable full text include a partial preview (U002). R00008 and R00565 each have one entry despite multiple checks. NR032 was excluded using language metadata. Of the assessed reports, R00037 and R00360 were linked to S010 and S035. The available texts of R00367, R00388, R00494, R00735 and R01054 left the role of the agent in selecting educational support unresolved.
+We followed available DOI, publisher, repository and OpenAlex links. Individual retrieval attempts were incompletely recorded. The 137 reports without usable full text include a partial preview (U002). R00008 and R00565 each have one entry despite multiple checks. NR032 was excluded using language metadata. Of the assessed reports, R00037 and R00360 were linked to S010 and S035. The available texts of R00367, R00388, R00494, R00735 and R01054 left the role of the agent in selecting educational support unresolved.
 
 ## Screening priorities and sensitivity analyses
 
@@ -38,7 +38,18 @@ We prioritized titles and abstracts using terms for educational contexts, agents
 
 Eight of the 70 sampled records met the eligibility criteria. Three came from the group with relevant terms in different sentences, three from the context-only group and two from records without abstracts but with educational and functional terms in their titles. We did not extrapolate these proportions to other records.
 
-Of the remaining 899 prioritized records, we examined 24 for adaptive support, 47 title-only priority B records and 16 priority B abstracts with missing reasons. We then reviewed the 110 remaining records without a specific screening reason. The other 702 records retained the original decisions.
+Of the remaining 899 prioritized records, we examined 24 for adaptive support, 47 title-only priority B records and 16 priority B abstracts with missing reasons. We then reviewed the 110 remaining records without a specific screening reason. Of the 702 records outside those checks, 301 had only a title as the basis for exclusion. The supplementary title filter below selected 22 of these. The other 680 records retained their original decisions.
+
+We applied a post hoc filter to the 301 titles. We matched both of the following regular expressions without regard to case. The first captures possible agent or adaptation terms. The second captures possible educational settings, users or tasks.
+
+~~~
+\b(agents?|tutor\w*|adaptive|personali[sz]\w*|virtual peer|simulat\w*|automated|AI[- ](?:coach|teacher)|AI[- ]driven)\b
+\b(educat\w*|teach\w*|student\w*|learners?|learning pathways?|classroom\w*|curricul\w*|train\w*|university|assess\w*|instruct\w*|ESL|tutor\w*|problem generation)\b
+~~~
+
+The 22 matches have route title_cues. The initial exclusion is preserved in screening_reason. We screened out three secondary studies and one retracted article, sought 18 full texts, included the seven we could assess and recorded 11 unavailable papers separately. An abstract did not determine eligibility for these 11. The filter was used to prioritize inspection and provides no estimate of the number of eligible papers among the other titles.
+
+For R00980, [PubMed](https://pubmed.ncbi.nlm.nih.gov/42175303/) and the [DOI record](https://api.crossref.org/works/10.3233/shti260635) identify the printed volume on 21 May 2026. We used the print date despite a later online date on the publisher site. For R00776, the writing tutor appeared in a July 2025 preprint and the March 2026 version. We counted it once and extracted results from the published version. The link between the versions is recorded in preprint_versions.csv.
 
 The 110 records have route reason_check. Of these, 37 originally had only title evidence and 73 had abstracts. We screened out 81, sought 29 full texts and obtained 17. Thirteen met the eligibility rule and four did not. Twelve lacked usable full texts, including the programming tutor R01001. Their eligibility remains undetermined. The source_reference, source_location and access_evidence fields record the sources examined. An empty checksum means that a local file digest was unavailable. In particular R00366, R00594 and R00846 were examined online. An author verified the eligibility and coding of all 13 included papers.
 
@@ -50,9 +61,9 @@ R00100 duplicates R00059 despite a letter/digit difference in the DOI. R00549 is
 
 The author excluded R01216 after reading the full article because the design left the selection of a particular activity insufficiently specified. The initial worksheet recorded a preview. The author subsequently confirmed full-text review. R00693 qualifies because the agent selects portfolio evidence and uses it to assess performance against rubric criteria.
 
-R00566 and S068 both use estimates of proficiency to select questions. The author confirmed eligibility and coding for R00566 after reading the full paper. Without R00566, 15 of 52 papers tested an input at the selected decision and four compared components. With it, these counts are 16 of 53 and five. The [alternative coding](eligibility_sensitivity.csv) considers only R01216 as a design sensitivity. R01002, R00689 and R00829 remain without a usable full text.
+R00566 and S068 both use estimates of proficiency to select questions. The author confirmed eligibility and coding for R00566 after reading the full paper. Without R00566, 15 of 53 papers tested an input at the selected decision and four compared components. With it, these counts are 16 of 54 and five. The [alternative coding](eligibility_sensitivity.csv) considers only R01216 as a design sensitivity. R01002, R00689 and R00829 remain without a usable full text.
 
-Each omission starts from the 258 papers. The [survey counts](../data/survey_counts.csv) give the sample sizes and principal findings. Omitting the eight inclusions from the stratified sample leaves 250 papers, 15 of 52 decisions with a test, five component comparisons at that step and four delayed assessments. Omitting the 13 papers identified during the check of missing reasons leaves 245 papers, 16 of 50 decisions with a test, five component comparisons at that step and five delayed assessments. Omitting R00053 and R00175 leaves 256 papers with unchanged decision-level results.
+Each omission starts from 265 papers. The [survey counts](../data/survey_counts.csv) report each sample separately. Removing the eight papers from the stratified sample leaves 257 papers with tests at 15 of 53 decisions, five component comparisons and four delayed assessments. Removing the 13 papers from the check of missing reasons leaves 252 papers with tests at 16 of 51 decisions. Removing the seven papers identified by the supplementary title filter leaves 258 papers with tests at 16 of 53 decisions. Both retain five comparisons and five delayed assessments. Removing R00053 and R00175 leaves 263 papers with unchanged decision-level results.
 
 ## Additional sources
 
@@ -62,7 +73,7 @@ On 15 December 2026 a known-study check identified [Na Nongkhai and colleagues](
 
 ## Separate instructional comparisons
 
-The [three searches](coverage_queries.json) and [38 result positions](coverage_screen.csv) concerned changes in instructional support within a tutor and measured learner outcomes. They allowed studies without agent terminology. The [five comparison studies](external_cases.csv) include three search matches and two other known papers. They met the functional and date requirements. The ADVENTURE check concerned a known system irrespective of its evaluation. The five instructional cases were selected specifically for a comparison and a measured learner outcome. We kept this outcome-selected set separate when estimating frequencies. We found no matches by title, DOI or source checksum to the survey papers. This check cannot establish participant independence. Counting all five as additional papers with scores gives 7 of 67 under the component rule and 16 of 67 under the policy rule. These calculations do not add cases to the 53 shared decisions.
+The [three searches](coverage_queries.json) and [38 result positions](coverage_screen.csv) concerned changes in instructional support within a tutor and measured learner outcomes. They allowed studies without agent terminology. The [five comparison studies](external_cases.csv) include three search matches and two other known papers. They met the functional and date requirements. The ADVENTURE check concerned a known system irrespective of its evaluation. The five instructional cases were selected specifically for a comparison and a measured learner outcome. We kept this outcome-selected set separate when estimating frequencies. We found no matches by title, DOI or source checksum to the survey papers. This check cannot establish participant independence. Counting all five as additional papers with scores gives 7 of 68 under the component rule and 16 of 68 under the policy rule. These calculations do not add cases to the 54 shared decisions.
 
 ## Search expressions for the original collection
 
