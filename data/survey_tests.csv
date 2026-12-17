@@ -147,8 +147,8 @@ S077,competency_outcome,4,none,yes,no,no,3-9,Bloom levels guide discussion. The 
 S078,document_retrieval,4,none,yes,no,no,4-7,The system retrieves theory from books. Teacher intervention comparisons do not vary retrieval.
 S078,learner_model,5,representation,yes,no,no,4-7,The authors compare simulated ego-state transitions under different teacher responses with theoretical expectations. There is no human reference.
 S079,document_retrieval,4,none,no,no,no,"5,8-9",A campus knowledge base supports responses. Accuracy combines task success and factual correctness without measuring search relevance.
-S080,learner_model,4,none,yes,no,no,1-3,A dialogue summary includes inferred learner states. Removing the summary also removes concept and interaction information.
-S080,competency_outcome,5,output,yes,yes,no,1-3,A benchmark compares classifications of tutor responses against pedagogical labels using macro F1.
+S080,learner_model,4,none,no,no,no,1-3,The debate uses a learner briefing. The final prompt leaves unclear which learner details reach the evaluator. Removing the briefing changes several functions.
+S080,competency_outcome,5,output,no,no,no,1-3,Macro F1 measures agreement with the reference labels for tutor responses. The paper does not establish a decision using both the criteria and the learner information.
 S082,learner_model,4,none,yes,no,no,6-9,Synthetic profiles inform planning. Illustrative paths do not test the profile estimates.
 S082,competency_outcome,4,none,yes,no,no,6-9,Thinking-skill levels and goals guide planning. The examples lack a check of the resulting level assignments.
 S083,competency_outcome,4,none,no,no,no,1-2,Specified instructions guide the dialogue. The transition metric concerns the dialogue stage without assessing an instructional objective.

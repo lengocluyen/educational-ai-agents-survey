@@ -2,15 +2,17 @@
 
 **Ngọc Luyện Lê · Marie-Hélène Abel · Bertrand Laforge**
 
-**Version 3.5.0**
+**Version 3.5.1**
 
 [Paper summaries](supplementary/paper_summaries.pdf) | [Figure 1](supplementary/Figure_1_selection.pdf) | [Survey data](data/survey_coding.csv) | [Evidence](data/evidence.json) | [Analysis code](analysis/README.md)
 
-[Online Resource 1 (PDF)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.5.0/ESM_1.pdf) | [Online Resource 2 (ZIP)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.5.0/ESM_2.zip)
+[Online Resource 1 (PDF)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.5.1/ESM_1.pdf) | [Online Resource 2 (ZIP)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.5.1/ESM_2.zip)
 
 The [survey dataset](data/survey_coding.csv) contains **265 papers** published or posted between 1 January 2019 and 30 June 2026. Each row describes one paper, its source, the educational purpose, the architecture, the grounding mechanisms and the evaluation. The five [instructional comparisons](methodology/external_cases.csv) form a separate outcome-selected set.
 
-Of 54 papers that specified a decision combining all active inputs, 16 tested the use of at least one input at that decision. Four examined changes in resource selection. A fifth illustrated the effect of changing simulated learner profiles. None of the five assessed learner performance under the same comparison.
+Among the 53 papers that specified how all active inputs informed a single decision, 32 tested at least one input somewhere in the system and **15 tested an input at that decision**. Four compared resource selection methods. A fifth illustrated how two simulated learner profiles led to different answers to the same question. None of these five assessed learner performance under the same comparison.
+
+The [sensitivity analysis](data/survey_counts.csv) examines whether the final evaluator in Hierarchical Pedagogical Oversight (S080) received learner information. The paper leaves this transfer unclear. The main analysis counts the test at the system level. Assuming the transfer occurred gives 16 of 54 papers in the row `with_inferred_hpo_transfer`. Both analyses include all 265 papers.
 
 The [coding guide](methodology/coding_guide.md) describes how the authors checked the classifications. The `verification_status` field records the scope of verification for each paper.
 

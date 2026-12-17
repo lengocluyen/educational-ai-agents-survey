@@ -1,4 +1,4 @@
-"""Reproduce the matched tasks in Appendix B and the single-rule alternatives.
+"""Reproduce the matched task check and the Appendix B sensitivity analyses.
 
 Run python analysis/check_sensitivity.py. Use survey_coding.csv, evidence.json and
 methodology/external_cases.csv. Paper identifiers link source judgments to the analysis. Each paper contributes once to paper totals.
@@ -72,7 +72,7 @@ def task_table(evidence):
     require(complete["checked"] == complete["coding"] | {"S024"},
             "Inquizzitor learner-profile alignment")
     require(rows == {"coding": (38, 28, 2, 13, 1), "checked": (38, 28, 4, 13, 2)},
-            "Appendix B task totals")
+            "Task totals in verification exercise 6")
     return rows
 
 
@@ -124,7 +124,7 @@ def alternatives(papers, evidence):
         "Treat SeisTutor as one module": (len(components | {"R00128"}), len(learners)),
         "Require a specified alternative estimator": (len(components - {"R00054"}), len(learners)),
     }
-    require(list(rows.values()) == [(16, 54), (18, 54), (17, 54), (5, 54), (4, 54), (3, 63), (3, 65), (3, 62), (3, 62), (11, 63), (4, 63), (2, 63)],
+    require(list(rows.values()) == [(15, 53), (17, 53), (16, 53), (5, 53), (4, 53), (3, 63), (3, 65), (3, 62), (3, 62), (11, 63), (4, 63), (2, 63)],
             "Appendix B alternatives")
     return rows
 
@@ -153,7 +153,7 @@ def source_versions(papers, evidence):
     common = {s for s, r in papers.items() if r["common"] == "yes"}
     tested = {s for s in common if papers[s]["action_tests"] != "-"}
     varied = {s for s in tested if papers[s]["action_comparisons"] != "-"}
-    require(len(checks & common) == 30 and len(tested & checks) == 14 and len(varied & checks) == 4,
+    require(len(checks & common) == 29 and len(tested & checks) == 13 and len(varied & checks) == 4,
             "Decision check coverage")
 
 
@@ -173,12 +173,12 @@ def focused(papers, evidence, folder):
         all_inputs = ids - {i for i, k in pairs - tests}
         return (len(touched), len(all_inputs), len(ids), sum(k=="L" for i,k in tests),
                 sum(k=="L" for i,k in pairs), len(tests), len(pairs))
-    require(profile(base & common,False)==(14, 2, 50, 2, 31, 16, 125) and
-            profile(base & common,True)==(14, 3, 50, 3, 31, 17, 125), "profile sensitivity without focused title screen")
-    require(profile(common,False)==(16, 2, 54, 3, 33, 19, 136)
-            and profile(common,True)==(16, 3, 54, 4, 33, 20, 136), "learner input coverage")
-    require(profile(subset & common,False)==(16, 2, 53, 3, 32, 19, 133) and
-            profile(subset & common,True)==(16, 3, 53, 4, 32, 20, 133), "separately confirmed codes")
+    require(profile(base & common,False)==(13, 2, 49, 2, 30, 15, 123) and
+            profile(base & common,True)==(13, 3, 49, 3, 30, 16, 123), "profile sensitivity without focused title screen")
+    require(profile(common,False)==(15, 2, 53, 3, 32, 18, 134)
+            and profile(common,True)==(15, 3, 53, 4, 32, 19, 134), "learner input coverage")
+    require(profile(subset & common,False)==(15, 2, 52, 3, 31, 18, 131) and
+            profile(subset & common,True)==(15, 3, 52, 4, 31, 19, 131), "separately confirmed codes")
     cohort = read_csv(folder.parent / "methodology" / "screening.csv")
     samples = {r["sample"]:r for r in read_csv(folder/"survey_counts.csv")}
     for label, route in (("without_reason_check","reason_check"), ("without_stratified_inclusions","stratified_sample"), ("without_title_cues","title_cues"), ("without_hpo",None)):
@@ -188,6 +188,12 @@ def focused(papers, evidence, folder):
         result = len(subset_ids), len(traced), profile(traced,False)[0], sum(papers[i]["action_comparisons"]!="-" for i in traced), sum(papers[i]["delayed"]=="yes" for i in subset_ids)
         require(result == tuple(int(samples[label][field]) for field in ("papers","decision","on_decision","varied","delayed")), label)
         print(label,"papers, decisions, tested, varied, delayed",result)
+    inferred = samples["with_inferred_hpo_transfer"]
+    fields = ("papers", "decision", "anywhere", "on_decision", "complete_decision", "varied")
+    require(tuple(int(inferred[k]) for k in fields) == (265, 54, 33, 16, 2, 5),
+            "Inferred transfer of learner information in HPO")
+    print("Assume learner information reaches the HPO evaluator",
+          f"{inferred['on_decision']}/{inferred['decision']} tested, {inferred['varied']} varied")
     changes = read_csv(folder/"independent_variation.csv")
     for label, records in (("All",changes),("Multiple",[r for r in changes if "|" in papers[r["study_id"]]["active"]])):
         count = [sum(r["separate_variation"]==k for r in records) for k in ("yes","no","unclear")]
@@ -195,11 +201,11 @@ def focused(papers, evidence, folder):
     alternatives = read_csv(folder.parent / "methodology" / "eligibility_sensitivity.csv")
     require(not set(papers) & {r["study_id"] for r in alternatives}, "sensitivity-only records")
     core = common - {"R00566"}
-    require(profile(core,False)==(15, 2, 53, 2, 32, 17, 132)
+    require(profile(core,False)==(14, 2, 52, 2, 31, 16, 130)
             and sum(papers[i]["action_comparisons"]!="-" for i in core)==4,
             "Omission of the adaptive mathematics assessment")
     print("Omit R00566", len(core), "decisions,", profile(core,False)[0], "tested, 4 varied")
-    expected = {"R01216": (266, 54, 16, 5)}
+    expected = {"R01216": (266, 53, 15, 5)}
     require(len(alternatives)==1 and {r["study_id"] for r in alternatives}==set(expected), "alternative eligibility cases")
     for candidate in alternatives:
         sample = list(papers.values()) + [candidate]
@@ -227,7 +233,7 @@ def focused(papers, evidence, folder):
         restricted = shared - {"S045","R00486","S027","R01025"}
         if group == "Survey":
             require((len(restricted),sum(papers[i]["action_tests"]!="-" for i in restricted),
-                     sum(papers[i]["action_comparisons"]!="-" for i in restricted)) == (50, 15, 5),
+                     sum(papers[i]["action_comparisons"]!="-" for i in restricted)) == (49, 14, 5),
                     "illustrative exclusions")
         print("Omit four illustrative design cases", len(restricted),
               "tested", sum(papers[i]["action_tests"]!="-" for i in restricted),

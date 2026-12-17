@@ -99,17 +99,29 @@ def checked_tables(folder):
     coverage('omit_uncertain_grounding', {s for s in multi if None not in d.levels[s].values()}, all_types)
     coverage('merge_graph_and_ontology', multi, all_types, True)
     totals, inputs = [], []
-    for name, ids in d.samples().items():
-        if name == 'without_uncertain_mechanisms':
-            continue
-        label = 'full' if name == 'overall' else name
-        sample = [records[s] for s in ids]
+
+    def tabulate(label, sample):
         totals.append(summary(label, sample))
         shared = [r for r in sample if r['common'] == 'yes']
         for k, m in cats.items():
             inputs.append(dict(sample=label, mechanism=m, **{
                 f: sum(k in r[f] for r in shared)
                 for f in ('active', 'tested', 'action_tests', 'action_comparisons')}))
+    for name, ids in d.samples().items():
+        if name == 'without_uncertain_mechanisms':
+            continue
+        label = 'full' if name == 'overall' else name
+        tabulate(label, [records[s] for s in ids])
+
+    # The alternative assumes that the debate conveys learner information
+    # to the evaluator. Macro F1 still tests only the classification criteria.
+    hpo = records['S080']
+    decision = d.evidence['S080']['decision']
+    if (hpo['common'], hpo['active'], hpo['tested'], decision['inputs']) != ('no', 'L|C', 'C', 'C'):
+        raise ValueError('Check HPO transfer and system-level test codes')
+    inferred = dict(hpo, common='yes', action_tests=decision['inputs'])
+    tabulate('with_inferred_hpo_transfer', [inferred if s == 'S080' else r for s, r in records.items()])
+
     headline = totals[0]
     for field in ('none', 'some', 'all'):
         key = dict(none='none_anywhere', some='partial_anywhere', all='complete_anywhere')[field]

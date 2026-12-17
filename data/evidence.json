@@ -16266,7 +16266,7 @@
       },
       "multi_agent_coordination": {
         "pages": "1-2",
-        "note": "Conceptual, behavioral and trajectory analysts feed debating critics and final evaluators."
+        "note": "Specialists prepare a briefing for the critics. A judge and a stress analyst assess the debate before the lead evaluator assigns labels."
       },
       "learner_state_origin": {
         "pages": "1-2",
@@ -16302,11 +16302,11 @@
     "decision": {
       "actor": "Lead Evaluator",
       "action": "Assign mistake and guidance labels",
-      "inputs": "L|C",
-      "rationale": "Critics use the briefing on understanding and engagement. The evaluator synthesizes the debate using defined labels. Benchmark F1 tests those labels. Removing the entire briefing changes several analyses.",
+      "inputs": "C",
+      "rationale": "The lead evaluator assigns labels for mistake identification and guidance quality. Macro F1 measures agreement with the reference labels. The critics receive a learner briefing, but the paper does not specify how the final evaluator uses any learner detail from it. Removing the briefing changes several functions.",
       "locator": "pp. 1-2, §§2-3, Tables 1-2 and p. 3 Appendices A-B.",
       "uncertainty": "The final prompt names the debate winner and stress analysis. It does not show which details of the earlier learner briefing reached the final evaluator.",
-      "sensitivity": "Omit S080 from the common-decision analysis if evidence must explicitly identify the learner information reaching the final evaluator.",
+      "sensitivity": "If the winning argument conveys the learner information and the evaluator uses it, count a common decision with L and C. Only the criteria (C) have a test at that decision.",
       "source": "https://arxiv.org/abs/2512.22496v1",
       "source_check": "yes"
     },
@@ -16316,7 +16316,7 @@
         "tested_task": "Classify a tutor's identification of mistakes and quality of guidance",
         "endpoint": "Macro F1 against benchmark labels",
         "source_locator": "PDF pp. 1-3, Table 1 and Appendix B",
-        "rationale": "The benchmark compares the final classifications of tutor responses with the reference labels for those same judgments.",
+        "rationale": "Macro F1 compares the final classifications with reference labels. It counts as an output test of the criteria at the system level. The transfer of learner information to this step is unclear.",
         "measure_type": "output"
       }
     ],
