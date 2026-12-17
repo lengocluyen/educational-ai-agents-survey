@@ -1,0 +1,6 @@
+﻿rule,papers,none,some,all
+any_direct_test,74,25,43,6
+exclude_representation_only,74,36,34,4
+component_comparison,74,56,16,2
+omit_uncertain_grounding,60,18,38,4
+merge_graph_and_ontology,74,25,42,7

@@ -17,7 +17,7 @@ Figure 1 groups records by their final selection decision. The [selection table]
 | Not included after assessment | 55 | 50 exclusions, two linked versions and three unresolved decisions |
 | Papers included | 213 | Eligible papers from the original collection |
 
-The two [OpenAlex title searches](openalex_screening.csv) contributed 19 other papers. One separately identified paper brought the total to 233. The 168 papers with detailed coding form an analytical subset of this total.
+The two [OpenAlex title searches](openalex_screening.csv) contributed 19 other papers. A known-paper check identified one more. The [survey coding table](../data/survey_coding.csv) covers all 233 papers. The ninth assisted check completed coding for 65 of these papers without changing the selection.
 
 ### How to read the selection table
 
@@ -32,7 +32,7 @@ The [screening history](reassessment.md) provides the sampling rules and decisio
 
 On 15 December 2026 a known-study check identified [Na Nongkhai and colleagues](https://doi.org/10.1016/j.caeai.2025.100526) outside the two title queries. The [article](https://arxiv.org/pdf/2603.24940) was available online on 4 December 2025 and appeared in the June 2026 issue. Its title and DOI did not match another included paper. In ADVENTURE, the program submission, previous work and concept links guide the selection of the next exercise (pp. 4-6). This educational action qualified the paper as S167.
 
-For the detailed subset, the [source inventory](source_versions.csv) identifies the date, evidence and link used to check eligibility. Figure 2 uses citation_year from the survey dataset for all 233 papers. A source date describes a specific copy. Where the copy gives insufficient detail for the June 2026 cutoff, the inventory records the publication, repository or index evidence used. For S027, S081 and S151 the conference and DOI registration preceded the cutoff. For S098 an indexed record existed in May. The exact publication dates of these four works are uncertain.
+For the 168 papers with S identifiers, the [source inventory](source_versions.csv) identifies the date, evidence and link used to check eligibility. Figure 2 uses citation_year from the survey dataset for all 233 papers. A source date describes a specific copy. Where the copy gives insufficient detail for the June 2026 cutoff, the inventory records the publication, repository or index evidence used. For S027, S081 and S151 the conference and DOI registration preceded the cutoff. For S098 an indexed record existed in May. The exact publication dates of these four works are uncertain. For R identifiers, use the [screening records](reassessment.md) and [article links](../data/author_coding_65.json).
 
 ## Supplementary searches and checks
 
@@ -90,7 +90,7 @@ Four of the five uncertain records had sufficient text for a decision. U001 spec
 
 The [boundary review](selection_boundaries.csv) reexamines the sources of three late additions and six exclusions with no specific criterion on file. The original decision and the interpretation of the available source are separate fields. XH007 returns explanations in response to a skill query. XH010 simulates pharmacy students and XH011 selects campus information. Their scope overlaps with S031 or S079. The reviewer examined all three papers and judged eligibility uncertain. Figure 1 retains the three exclusion decisions. The reviewer's uncertainty concerns the interpretation of scope. The reviewer retained S056 as an example of educational infrastructure. The [fifth form](decision_review.csv) records these four judgments. The other six entries in the boundary review were outside this exercise. A later interpretation does not establish an original exclusion reason.
 
-The [instructional analysis](instructional_scope.md) applies a single use criterion to the detailed subset of 168 papers and four comparable outside records. The restricted set retains 157 papers. It excludes general skill lookup without a specified teaching task, simulation research, institutional information and infrastructure without a specified instructional use. The [row-level decisions](instructional_scope.csv) keep historical membership separate from this analytical restriction.
+The earlier [instructional analysis](instructional_scope.md) applies a single use criterion to the 168 papers with S identifiers and four comparable outside records. The restricted set retains 157 papers. It excludes general skill lookup without a specified teaching task, simulation research, institutional information and infrastructure without a specified instructional use. The [row-level decisions](instructional_scope.csv) keep historical membership separate from this analytical restriction.
 
 ## Separate search for learner comparisons
 
@@ -100,13 +100,13 @@ A03 (Koike), A08 (Tithi) and B05 (Katz, Rimac) met these conditions. A05 and A11
 
 A reviewer checked the original texts and classifications of these five papers with AI assistance. The other results, including A05 and A11, were outside this check. All five comparisons are separate from Figure 1.
 
-## Provenance of the detailed subset
+## Provenance of the 168 papers with S identifiers
 
-The [selection file](selection_records.csv) for the [detailed subset](../data/papers.csv) has 254 linked entries. It contains 205 identifiable entries from the archived summary and 49 others. Across both sources it lists 168 inclusions, 37 exclusions or removals and 49 records without usable text. The 37 comprise 26 earlier decisions, ten other full-text exclusions and one language exclusion. The 95 follow-up entries account for 35 of the inclusions, 11 of the exclusions and all 49 unavailable sources. The [review worksheet](author_review.csv) also covers S111, 39 preliminary exclusions and ten record links.
+The [selection file](selection_records.csv) for the [S papers](../data/papers.csv) has 254 linked entries. It contains 205 identifiable entries from the archived summary and 49 others. Across both sources it lists 168 inclusions, 37 exclusions or removals and 49 records without usable text. The 37 comprise 26 earlier decisions, ten other full-text exclusions and one language exclusion. The 95 follow-up entries account for 35 of the inclusions, 11 of the exclusions and all 49 unavailable sources. The [review worksheet](author_review.csv) also covers S111, 39 preliminary exclusions and ten record links.
 
 The 49 unavailable records comprise 24 from the retrieval check, one partial preview, four from the two checks of excluded titles and 20 further OpenAlex records. Of 23 unavailable OpenAlex results, three also appear under other routes (NR005, R00062 and R00692). Source-specific counts can therefore overlap.
 
-- `report_id` is the current identifier. For included papers in the detailed subset the S identifier matches the paper list. The 65 papers in the reassessment ledgers use their R identifiers. S165 remains only in the decision history. The fields beginning with `archived_` preserve the 205 earlier entries, including the identifiers of papers later recovered. The earlier reason is shown when it differs from the current reason.
+- `report_id` is the current identifier. The S identifiers match those in the earlier paper list. The 65 papers in the reassessment ledgers use their R identifiers. S165 remains only in the decision history. The fields beginning with `archived_` preserve the 205 earlier entries, including the identifiers of papers later recovered. The earlier reason is shown when it differs from the current reason.
 - `selection_route` identifies where the current decision was made. `database_candidate_ids` and `openalex_keys` list linked identifiers separated by a vertical bar. The title check records the separate link between R00720 and S020.
 - `selection_doi` preserves the identifier used in selection. The paper list gives the version cited in the survey. `access_reference` links to the available source or access route where recorded.
 - `access_observations` gives recorded server responses during retrieval checks. These are partial logs. A failed request may precede successful access via another route. The retrieval field records the final outcome.
@@ -131,7 +131,7 @@ The table preserves the original aggregate summary for provenance. Figure 1 uses
 
 The combined export identified Semantic Scholar in 508 entries, OpenAlex in 401, Crossref in 237 and HAL in 20. An entry could identify several sources. The database hit totals are unknown. Screening prioritized candidate titles and abstracts by relevance. Bands A and B comprised 741 candidates and bands C and D comprised 717.
 
-The 205 identifiable entries comprise 133 inclusions, 26 exclusions or removals, five uncertain cases and 41 unavailable records. The 209 sought, 168 assessed and 30 excluded in the summary cannot all be traced to individual records. The 168 in the summary and the 168 with detailed coding differ in composition.
+The 205 identifiable entries comprise 133 inclusions, 26 exclusions or removals, five uncertain cases and 41 unavailable records. The 209 sought, 168 assessed and 30 excluded in the summary cannot all be traced to individual records. The 168 assessed papers in this summary differ in composition from the 168 included papers with S identifiers.
 
 - Of the 1,458 database records, 294 advanced and four were uncertain. Removing 94 on metadata grounds left 204 links to 200 papers. S018, S073, S090 and S113 each link to two database records. XH002 was matched using a title alias. The timing of version matching is unknown.
 - The five entries without a database match are XH005 to XH007, added manually, and S122 and U005, whose routes are uncertain.

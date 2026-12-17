@@ -147,7 +147,7 @@ def main():
     args = parser.parse_args()
     if args.output and any(p.resolve() == args.output.resolve() for p in args.data.iterdir()):
         parser.error("Choose an output path different from the source files.")
-    text = json.dumps(derive(Survey(args.data)), indent=2, allow_nan=False)
+    text = json.dumps(derive(Survey(args.data, full=True)), indent=2, allow_nan=False)
     if args.output:
         args.output.write_text(text + "\n", encoding="utf-8")
     else:

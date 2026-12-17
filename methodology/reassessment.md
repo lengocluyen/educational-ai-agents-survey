@@ -1,6 +1,6 @@
 # Provenance of the screening records and survey variables
 
-Use the [selection table](../data/selection_flow.csv) for the original collection in Figure 1. The files below describe how we checked a subset of the search records. Their 65 eligible papers are already included in the 213 from that collection.
+Use the [selection table](../data/selection_flow.csv) for the original collection in Figure 1. The files below describe how we checked a subset of the search records. The 65 eligible papers from these checks are included in the 213 from that collection. Their R identifiers link to the [survey coding table](../data/survey_coding.csv).
 
 ## Record groups in the screening history
 
@@ -29,7 +29,7 @@ R00276, R00316, R01244 and R00518 were linked to other versions during screening
 
 ## Fields and denominators
 
-All 233 papers have codes for active and directly tested inputs, technical outcomes, a common decision where applicable, learner assessment, delay and comparison type. Only the 168 papers with detailed coding contribute to the full design, architecture, grounding-level and appraisal analyses. The [action rules](action_rules.md) define how tests relate to the selected decision.
+All 233 papers have architecture, educational purpose, design, grounding and evaluation codes. The [survey coding table](../data/survey_coding.csv) adds these fields to the paper-level decisions in [expanded_papers.csv](../data/expanded_papers.csv). The [action rules](action_rules.md) define how tests relate to the selected decision. Use the [assessment table](../data/survey_assessments.csv) for individual measures and the [coding guide](coding_guide.md) for the six appraisal domains.
 
 * R means resource retrieval, G knowledge graph, O ontology, L learner model and C objective, criterion or competency. A vertical bar separates categories. A dash records no qualifying evidence under the stated rule. It does not assert that a feature was absent. The same applies to a negative result for a reported assessment or delay.
 * Active means documented operational use or direct testing. Tested refers to a test of that category anywhere. Technical includes benchmark and human ratings of system outputs. A worked example without a separate measure does not qualify.
@@ -52,3 +52,5 @@ Of the 46 papers identifying a common decision, four varied an input at that dec
 The [eighth form](assisted_source_check_41.json) records author checks of 41 full texts. It covers the 15 papers from bibliographic exclusions and 14 from targeted checks, along with seven changed classifications and five further tests. All 29 papers met the eligibility criteria. Appendix B omits them together in the sensitivity_204 row of [expanded_counts.csv](../data/expanded_counts.csv). The separate excluding_targeted_routes row omits five title checks and 19 papers from OpenAlex.
 
 The [verification table](../data/verification_scope.csv) identifies 41 of the 74 technical papers with multiple inputs checked on form 7 or 8. Of the 46 papers documenting a common decision, the forms cover 30, including all 14 with an input test at that step and all four with a component comparison. Form 8 includes 22 of these 74 technical papers. The remaining entries on form 8 were eligibility checks outside this group.
+
+The [ninth form](../data/author_coding_65.json) records the source checks for the 65 R papers. The author confirmed classifications and 53 assessment rows. Six of seven notes carry a correction flag. In R00497, use the 13 participants with comprehension results in Table 6. The earlier account of 15 participants in the screening ledger is retained for comparison. These notes leave eligibility unchanged.

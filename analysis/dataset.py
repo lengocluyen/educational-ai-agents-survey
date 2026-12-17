@@ -54,7 +54,10 @@ def members(rows, field, keys):
 
 
 class Survey:
-    def __init__(self, path=DATA):
+    def __init__(self, path=DATA, full=False):
+        """Read the historical coding, optionally adding the 65 author-reviewed papers."""
+        path = Path(path)
+        self.full = full
         def read(name):
             return json.loads((path / (name + ".json")).read_text(encoding="utf-8-sig"))
 
@@ -81,6 +84,19 @@ class Survey:
                                 if r["exclude_repository_sensitivity"] == "yes"}
         if self.ids - self.assisted != {"S167", "S168", "S169"}:
             raise ValueError("Check coverage of the six assisted fields")
+        self.historical_ids = self.ids.copy()
+        self.coding65 = {}
+        audit = read_csv(path / "mechanism_audit.csv")
+        self.work = indexed(read("teacher_workflow")["records"], "workflow")
+        self.appraisals = indexed(read("assessment_appraisals"), "appraisals")
+        self.conditions = read("assessment_conditions")["records"]
+        if full:
+            if __package__:
+                from .extend_coding import extend
+            else:
+                from extend_coding import extend
+            extend(self, path, read("author_coding_65"), audit)
+            indexed(self.papers.values(), "all papers", "bibkey")
         for sid in self.ids:
             lev = self.levels[sid]
             if set(lev) != set(MECHANISMS) or any(
@@ -93,7 +109,7 @@ class Survey:
             if (criterion not in CRITERIA or (n is None) != (criterion == "unclear")
                     or (n == 0) != (criterion == "undocumented")):
                 raise ValueError(f"{sid}: {criterion} does not match level {n}")
-            if self.status[sid] not in (PENDING, CONFIRMED, NEW):
+            if self.status[sid] not in (PENDING, CONFIRMED, NEW, "author_reviewed_extension"):
                 raise ValueError(f"{sid}: unexpected extraction status {self.status[sid]}")
             for feat in FEATURES:
                 if self.context[sid][feat]["value"] not in CODES:
@@ -114,14 +130,11 @@ class Survey:
         }
         self.any_use = set.union(*self.operational.values())
         self.any_test = set.union(*self.direct.values())
-        audit = read_csv(path / "mechanism_audit.csv")
         self.tests = self.read_tests(audit)
         self.changed_levels = {r["study_id"] for r in audit
                                if r["old_level"] and r["old_level"] != r["level"]}
-        self.work = indexed(read("teacher_workflow")["records"], "workflow",
-                            expected=self.outcome["teacher_workflow"])
-        self.appraisals = indexed(read("assessment_appraisals"), "appraisals")
-        self.conditions = read("assessment_conditions")["records"]
+        if set(self.work) != self.outcome["teacher_workflow"]:
+            raise ValueError("Check workflow coverage against the outcome codes")
         indexed(self.conditions, "conditions", "outcome_id")
         self.reported = [r for r in self.conditions if r["result_reported"] == "yes"]
         learning = self.outcome["human_learning"]
@@ -165,19 +178,19 @@ class Survey:
         return tests
 
     def samples(self):
-        # Each exclusion starts from the full set. Repeated systems use the
-        # smallest numerical study ID. This is unrelated to publication order.
+        # Source versions, preprint status and family links were coded for the
+        # historical set only. Within a family, keep the lowest numerical ID.
         repeats = set()
         for ids in self.families.values():
             repeats |= ids - {min(ids, key=lambda s: int(s[1:]))}
-        original = {s for s, status in self.status.items() if status != NEW}
+        original = {s for s in self.historical_ids if self.status[s] != NEW}
         pending = {s for s in original if self.status[s] == PENDING}
         return {
             "overall": self.ids,
-            "excluding_explicit_preprints": self.ids - self.preprints,
-            "excluding_flagged_source_copies": self.ids - self.flagged_sources,
+            "excluding_explicit_preprints": self.historical_ids - self.preprints,
+            "excluding_flagged_source_copies": self.historical_ids - self.flagged_sources,
             "without_uncertain_mechanisms": {s for s in self.ids if None not in self.levels[s].values()},
-            "one_paper_per_family": self.ids - repeats,
+            "one_paper_per_family": self.historical_ids - repeats,
             "original_papers": original,
             "original_excluding_four_initial_queries": original - (pending - self.changed_levels),
             "original_excluding_22_flagged_at_baseline": original - pending,

@@ -1,6 +1,6 @@
-# Sensitivity of the survey to an instructional-use criterion
+# Earlier instructional-use analysis for the 168 papers with S identifiers
 
-This exploratory AI analysis keeps the original 168-paper selection, the earlier exclusions and every human decision intact. It asks how far the counts change when the focal system must guide teaching, learning or assessment. It supplies no independent human agreement estimate.
+This exploratory analysis used AI assistance to examine how a requirement for direct support of teaching, learning or assessment affected the 168 S papers. Its results describe this historical set. The [survey coding table](../data/survey_coding.csv) covers all 233 papers under the main eligibility rule.
 
 ## Rule
 
@@ -18,7 +18,7 @@ Use the output and intended use of the focal procedure before considering the ou
 
 ## Records and source verification
 
-The screen covered S001 through S164 and S166 through S169 in the current release. S165 was previously removed. For each paper the screen used the implementation, purpose and intended user in data/review_extraction.json, data/architecture_context.json and data/educational_purposes.json. The latter two files help identify candidates for closer inspection. A purpose or user label alone does not determine the decision.
+The screen covered S001 through S164 and S166 through S169 in the earlier coding. S165 was previously removed. For each paper the screen used the implementation, purpose and intended user in data/review_extraction.json, data/architecture_context.json and data/educational_purposes.json. The latter two files help identify candidates for closer inspection. A purpose or user label alone does not determine the decision.
 
 The [companion file](instructional_scope.csv) contains one row per paper and four historical exclusions for comparison. Records marked as an AI screen carry the original description and location. Checksums for these rows come from the release inventory, with missing values left blank. Records marked as AI source checks were examined in the original PDFs at the specified locations. For these 29 records the SHA-256 digest of the local copy matched the source inventory or review sheet. Page numbers count from the first PDF page. This was a targeted source check, without re-extracting the entire corpus.
 

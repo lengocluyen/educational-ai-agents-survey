@@ -91,7 +91,8 @@ def compute(d, folder=DATA):
     totals = next(r for r in read_csv(folder / "expanded_counts.csv") if r["sample"]=="full")
     assert len(full)==int(totals["papers"])==len({r["record"] for r in full})
     count("publication_year", (r["citation_year"] for r in full))
-    count("reference_publication_year", (r["citation_year"] for r in papers))
+    if len(full) != len(ids):
+        raise ValueError("Detailed coding must cover every included paper")
     for base, fields in [("papers",("technical","active","tested","scores","R","G","O","L","C")),
                          ("technical",("multi",)),
                          ("multi",("decision","none_anywhere","partial_anywhere","complete_anywhere")),
@@ -104,9 +105,10 @@ def compute(d, folder=DATA):
     count("baseline_extraction_status", d.status.values())
     add("coverage", "assisted_six_fields", len(d.assisted),
         note="Current papers covered by the first form. S165 was excluded later. The author worksheet covers the changes to S050 and S117 and nine items for S167.")
+    add("coverage", "form_9_author_check", len(d.coding65))
     original = d.samples()["original_papers"]
     add("coverage", "original", len(original))
-    add("coverage", "additional", sum(status == NEW for status in d.status.values()))
+    add("coverage", "additional", len(ids - original))
     add("coverage", "original_grounding_flagged_at_baseline",
         sum(status == PENDING for status in d.status.values()), len(original))
     add("coverage", "related_papers", sum(len(m) for m in d.families.values()))
@@ -169,7 +171,9 @@ def compute(d, folder=DATA):
         distinct("assessment:" + field, assessed, field, denominator)
         count("reported_assessment_records:" + field, (r[field] for r in assessed))
     n = len({r["study_id"] for r in assessed if r["transfer_result_reported"] == "yes"})
-    add("assessment:transfer", "reported_separate_result", n, denominator)
+    add("assessment:transfer", "reported_separate_result", n, denominator, "See transfer_result_reported for unclear records.")
+    add("assessment:ai_availability", "no_explicit_access_information", denominator - len({r["study_id"] for r in assessed if r["ai_availability"] in ("assisted", "explicit_unaided")}), denominator)
+    add("coverage","human_design_with_technical_results",sum(d.review[s]["design"].endswith("_human") for s in d.technical),sum(r["design"].endswith("_human") for r in review))
     # Section 4.2 counts confirmed purpose assignments, including papers
     # with further purposes beyond those named in each combination.
     add("purpose_overlap", "multiple", sum(len(r["purpose_groups"]) > 1 for r in d.purposes.values()),
@@ -245,7 +249,7 @@ def compute(d, folder=DATA):
     multi = {s for s in d.technical if n_active(s)>=2}
     varied_all = {s for s in multi if all(d.tests[s, m]=="comparison"
                   for m in MECHANISMS if s in d.operational[m])}
-    add("technical", "all_varied_separately", len(varied_all), len(multi))
+    add("technical", "all_categories_in_comparisons", len(varied_all), len(multi))
     assessed = d.outcome["human_learning"]
     add("assessment_overlap", "any_test", len(assessed & d.any_test),len(assessed))
     add("assessment_overlap", "any_use", len(assessed & d.any_use),len(assessed))
@@ -269,9 +273,11 @@ def main():
     args = parser.parse_args()
     if args.output and any(p.resolve() == args.output.resolve() for p in args.data.iterdir()):
         parser.error("Choose an output path different from the source files.")
-    data = Survey(args.data)
+    data = Survey(args.data, full=True)
     if args.data.resolve() == DATA.resolve():
         check_review_coverage(data, HERE.parent / "methodology" / "assisted_review_coverage.csv")
+    from survey_tables import verify
+    verify(args.data)
     rows = compute(data,args.data)
     folder = args.network_output or args.network or args.data.parent / "visualization"
     check_or_build(data, folder, write=bool(args.network_output))

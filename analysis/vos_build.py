@@ -1,5 +1,6 @@
 """Recalculate the two VOSviewer maps from the final KAIS data (standard library)."""
 import argparse
+import json
 import csv
 from itertools import combinations
 from pathlib import Path
@@ -28,6 +29,9 @@ E_DESC = (
     "Teacher workflow",
 )
 
+THRESHOLD = 5
+
+
 def write_table(path, rows):
     with path.open("w", encoding="utf-8", newline="") as stream:
         csv.writer(stream, delimiter="\t", lineterminator="\n").writerows(rows)
@@ -48,15 +52,16 @@ def outcome_counts(d, first):
                            direct_test_ids="|".join(sorted(tested)))
 
 
-def build(d, folder, kind, layout=None):
-    folder.mkdir(exist_ok=True, parents=True)
+def map_records(d, kind):
+    """Build both editable maps and Figure 13 from the same memberships."""
+    if kind not in {"age", "pge"}:
+        raise ValueError(f"Unknown map {kind}")
     age = kind == "age"
     if age:
         first = {k: {i for i in d.ids if d.context[i][k]["value"] == "yes"} for k in FEATURES}
         first_keys = FEATURES
         names = list(ARCH)
         defs = [v + ". The paper describes the feature. This includes proposed designs." for v in A_DESC]
-        write_csv(folder / "age_outcomes.csv", list(outcome_counts(d, first)))
     else:
         first, first_keys = d.purpose, PURPOSES
         names = [r["label"][3:] for r in read_csv(HERE / "network_layout.csv")[:7]]
@@ -67,12 +72,10 @@ def build(d, folder, kind, layout=None):
     names += list(GROUND) + list(EVAL)
     defs += [v + ". Used or directly tested (level 4 or 5)." for v in G_DESC]
     defs += [v + ". This outcome can overlap other outcomes." for v in E_DESC]
-    if layout is None:
-        coords = {}
-    else:
-        coords = {int(r["id"]):(r["x"], r["y"]) for r in layout}
-        if set(coords) != set(range(1,18)):
-            raise ValueError("Check number of layout coordinates")
+    layout = read_csv(HERE / ("age_layout.csv" if age else "network_layout.csv"))
+    coords = {int(r["id" if age else "node_id"]): (float(r["x"]), float(r["y"])) for r in layout}
+    if set(coords) != set(range(1,18)):
+        raise ValueError("Check number of layout coordinates")
     nodes = []
     for i,k in enumerate(keys, 1):
         dim = dims[i-1]
@@ -92,16 +95,38 @@ def build(d, folder, kind, layout=None):
         assert [x["paper_ids"] for x in nodes] == [x["paper_ids"] for x in reference]
         assert [(a["source_id"],a["target_id"],a["shared_papers"]) for a in edges] == [
             (int(a["source_node_id"]),int(a["target_node_id"]),int(a["shared_papers"])) for a in links]
+    links = [dict(source_id=e["source_id"],target_id=e["target_id"],strength=e["shared_papers"])
+             for e in edges]
+    items = []
+    for n in nodes:
+        i = n["id"]
+        strengths = [e["strength"] for e in links if i in (e["source_id"],e["target_id"])]
+        weights = {"Links":len(strengths), "Total link strength":sum(strengths), "Papers":n["papers"]}
+        description = n["definition"] + " Papers: " + n["paper_ids"].replace("|",", ")
+        x, y = coords[i]
+        items.append(dict(id=i, label=n["label"], description=description, x=x, y=y,
+                          cluster=1 + (i>7) + (i>12), weights=weights))
+    return nodes, edges, {"network":{"items":items, "links":links}}
+
+
+def build(d, folder, kind):
+    folder.mkdir(exist_ok=True, parents=True)
+    nodes, edges, document = map_records(d, kind)
+    if kind == "age":
+        first = {k: {i for i in d.ids if d.context[i][k]["value"] == "yes"} for k in FEATURES}
+        write_csv(folder / "age_outcomes.csv", list(outcome_counts(d, first)))
     write_csv(folder/"nodes.csv",nodes)
     write_csv(folder/"edges.csv",edges)
-    rows=[["id","label","cluster","weight<Papers>","description"]+(["x","y"] if coords else [])]
-    for n in nodes:
-        i=n["id"]
-        description=n["definition"]+" Papers: "+n["paper_ids"].replace("|",", ")
-        label=n["label"]
-        rows.append([i,label,1+(i>7)+(i>12),n["papers"],description]+list(coords.get(i,())))
-    write_table(folder/(kind+"_items.txt"),rows)
-    write_table(folder/(kind+"_network.txt"),[(e["source_id"],e["target_id"],e["shared_papers"]) for e in edges])
+    (folder / f"{kind}_final_vosviewer.json").write_text(
+        json.dumps(document,ensure_ascii=False,indent=2) + "\n", encoding="utf-8")
+    rows = [["id","label","description","x","y","cluster","weight<Links>",
+             "weight<Total link strength>","weight<Papers>"]]
+    for item in document["network"]["items"]:
+        rows.append([item[k] for k in ("id","label","description","x","y","cluster")] +
+                    [item["weights"][k] for k in ("Links","Total link strength","Papers")])
+    write_table(folder / f"{kind}_items.txt", rows)
+    write_table(folder / f"{kind}_network.txt",
+                [(e["source_id"],e["target_id"],e["shared_papers"]) for e in edges])
     # The companion layout provides the same three dimension colours for both maps.
     layout_rows = read_csv(HERE / "network_layout.csv")
     palette = sorted({tuple(int(row[k]) for k in ("dimension_code", "color_red", "color_green", "color_blue"))
@@ -109,7 +134,8 @@ def build(d, folder, kind, layout=None):
     if [row[0] for row in palette] != [1, 2, 3]:
         raise ValueError("Expected one colour per dimension")
     write_table(folder / "dimension_colors.txt", [["cluster", "red", "green", "blue"], *palette])
-    print(kind, len(nodes), "items,",len(edges),"links,", sum(e["shared_papers"]>=5 for e in edges),"links at 5 or more papers")
+    shown = sum(e["shared_papers"] >= THRESHOLD for e in edges)
+    print(f"{kind}: {len(nodes)} items, {len(edges)} links, {shown} links at {THRESHOLD} or more papers")
     return nodes,edges
 
 if __name__ == "__main__":
@@ -117,7 +143,6 @@ if __name__ == "__main__":
     arg.add_argument("--data",type=Path,default=DATA)
     arg.add_argument("--output",type=Path,default=Path("vosviewer"))
     args=arg.parse_args()
-    survey=Survey(args.data)
-    build(survey,args.output/"architecture","age",read_csv(HERE / "age_layout.csv"))
-    coords=[{"id":r["node_id"],"x":r["x"],"y":r["y"]} for r in read_csv(HERE/"network_layout.csv")]
-    build(survey,args.output/"purpose","pge",coords)
+    survey=Survey(args.data, full=True)
+    build(survey,args.output/"architecture","age")
+    build(survey,args.output/"purpose","pge")

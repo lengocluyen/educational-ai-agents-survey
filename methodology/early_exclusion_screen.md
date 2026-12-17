@@ -31,7 +31,7 @@ The three groups contained 1,034 records after the title check. Their historical
 
 ## Missed titles
 
-All six selected cases and the five papers recovered in the earlier title check met the education-plus-cue rule. These examples were known when the rules were written. To examine possible misses, the same expressions were applied to the 168 titles in the detailed subset. Of these, 160 met the first rule and six met only the second. Both rules missed S118 (digital twins) and S122 (mixed-reality authoring). These observations illustrate limitations of title screening. They do not estimate the number of eligible papers among earlier exclusions. The stratified sample also covers titles outside the cue groups.
+All six selected cases and the five papers recovered in the earlier title check met the education-plus-cue rule. These examples were known when the rules were written. To examine possible misses, the same expressions were applied to the 168 titles with S identifiers. Of these, 160 met the first rule and six met only the second. Both rules missed S118 (digital twins) and S122 (mixed-reality authoring). These observations illustrate limitations of title screening. They do not estimate the number of eligible papers among earlier exclusions. The stratified sample also covers titles outside the cue groups.
 
 ## Related records
 

@@ -1,4 +1,4 @@
-"""Reproduce the selection flow and seven quantitative survey figures.
+"""Reproduce the selection flow and eight quantitative survey figures.
 
 Run python analysis/make_figures.py from the repository root. Inputs default
 to data/ beside analysis/. Outputs default to figures/ in the working directory.
@@ -6,8 +6,6 @@ Use --data and --output to override paths. Use --check to verify that existing
 PDF files match a fresh in-memory rendering with the same ReportLab version.
 """
 import argparse
-import csv
-import json
 import math
 from collections import Counter
 from io import BytesIO
@@ -18,10 +16,11 @@ from reportlab.lib.colors import HexColor
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
+from dataset import Survey, read_csv, HERE
 from selection_figure import paper_flow
+from vos_build import map_records, THRESHOLD
 from comparison_figures import comparison_figures
 
-HERE = Path(__file__).resolve().parent
 WIDTH = 370.6  # Final single-column width in PDF points.
 INK, MUTED, GRID = "#202326", "#43474B", "#DADCDD"
 BLUE, LIGHT_BLUE = "#3C5874", "#9DADBD"
@@ -60,6 +59,8 @@ CONDITIONS = [
     ]),
     ("Transfer", "transfer_result_reported", [
         ("yes", "Separate result for a new task"),
+        ("not_identified", "No separate result identified"),
+        ("unclear", "Transfer reporting unclear"),
     ]),
 ]
 
@@ -69,16 +70,16 @@ PURPOSES = [
     ("assessment", "Assessment, diagnosis\nand feedback"),
     ("sequencing", "Learning paths and\nrecommendations"),
     ("teaching", "Teaching and material\nsupport"),
-    ("reflection", "Reflection, collaboration\nand learning by teaching"),
+    ("reflection", "Reflection, collaboration\nand teaching to learn"),
     ("simulation", "Simulation and role-play"),
     ("infrastructure", "Governance, access\nand infrastructure"),
 ]
 COLS = [
     (None, "All\npapers", 47),
-    ("technical_output", "Technical\noutputs", 42),
+    ("technical_output", "Technical\noutputs", 45),
     ("assisted_task_performance", "AI-aided\nwork", 38),
-    ("human_learning", "Knowledge\nor skills", 49),
-    ("perceptions_usability", "Perceptions\nor usability", 52),
+    ("human_learning", "Knowledge\nor skills", 48),
+    ("perceptions_usability", "Perceptions\nor usability", 51),
     ("teacher_workflow", "Teacher\nworkflow", 41),
 ]
 KEYS = [
@@ -92,28 +93,11 @@ KEYS = [
 
 
 def read_data(folder):
-    def records(name):
-        return json.loads((folder / name).read_text(encoding="utf-8-sig"))
-
-    def rows(name):
-        with (folder / name).open(encoding="utf-8-sig", newline="") as stream:
-            return list(csv.DictReader(stream))
-
-    def by_id(table):
-        indexed = {r["study_id"]: r for r in table}
-        if len(indexed) != len(table):
-            raise ValueError("Duplicate paper identifier")
-        return indexed
-
-    reviews = by_id(records("review_extraction.json"))
-    papers = by_id(rows("papers.csv"))
-    purposes = by_id(records("educational_purposes.json")["records"])
-    if not reviews or reviews.keys() != papers.keys() or reviews.keys() != purposes.keys():
-        raise ValueError("Paper, extraction and purpose identifiers must match")
-    full = rows("expanded_papers.csv")
-    if (len({r["record"] for r in full}) != len(full)
-            or {r["record"] for r in full if r["cohort"] == "detailed"} != papers.keys()):
-        raise ValueError("Check survey identifiers and detailed subset")
+    d = Survey(folder, full=True)
+    full = read_csv(folder / "expanded_papers.csv")
+    if len(full) != len(d.ids) or {r["record"] for r in full} != d.ids:
+        raise ValueError("Check survey identifiers")
+    reviews, purposes = d.review, d.purposes
     years = Counter(int(row["citation_year"]) for row in full)
     if not all(2019 <= year <= 2026 for year in years):
         raise ValueError("Publication year outside survey period")
@@ -125,29 +109,6 @@ def read_data(folder):
             raise ValueError(f"Unknown grounding level for {key}")
         depth[key] = bar
 
-    # Restrict test classifications to operational pairs in technical papers.
-    # Other audit rows can record revisions to nontechnical papers.
-    used = {(sid, key): level for sid, r in reviews.items()
-            if "technical_output" in r["outcome_type"]
-            for key, level in r["grounding_levels"].items() if level in (4, 5)}
-    tests = {}
-    for row in rows("mechanism_audit.csv"):
-        pair = (row["study_id"], row["mechanism"])
-        if pair not in used:
-            continue
-        if pair in tests:
-            raise ValueError(f"Repeated test classification for {pair}")
-        kind = row["test_type"]
-        options = {"representation", "output", "fidelity", "comparison"}
-        if kind not in (options if used[pair] == 5 else {"none"}):
-            raise ValueError(f"Test type and grounding level disagree for {pair}")
-        if int(row["level"]) != used[pair]:
-            raise ValueError(f"Audit and paper record disagree for {pair}")
-        tests[pair] = kind
-    if tests.keys() != used.keys():
-        raise ValueError(f"Missing test classifications for {used.keys() - tests.keys()}")
-    # The full survey records use and direct tests. Test types are coded
-    # separately in the detailed subset.
     codes = {"competency_outcome": "C", "document_retrieval": "R", "learner_model": "L",
              "knowledge_graph": "G", "ontology_semantic_web": "O"}
     mechanisms = {}
@@ -155,18 +116,12 @@ def read_data(folder):
     for key in MECHANISMS:
         active = {r["record"] for r in technical if codes[key] in r["active"].split("|")}
         direct = {r["record"] for r in technical if codes[key] in r["tested"].split("|")}
-        if (not direct <= active
-                or active & papers.keys() != {sid for sid, name in used if name == key}
-                or direct & papers.keys() != {sid for (sid, name), kind in tests.items()
-                                               if name == key and kind != "none"}):
-            raise ValueError(f"Check survey and subset grounding tests for {key}")
+        if (active != d.technical & d.operational[key] or direct != d.technical & d.direct[key]):
+            raise ValueError(f"Check survey grounding tests for {key}")
         mechanisms[key] = len(active), len(direct)
 
-    findings = [r for r in records("assessment_conditions.json")["records"]
-                if r["result_reported"] == "yes"]
-    eligible = {sid for sid, r in reviews.items() if r["assessment_findings"] == "yes"}
-    if {r["study_id"] for r in findings} != eligible:
-        raise ValueError("Assessment condition records disagree with assessment findings")
+    findings = d.reported
+    eligible = d.outcome["human_learning"]
     assessment = {}
     for _, field, categories in CONDITIONS:
         for code, _ in categories:
@@ -183,7 +138,7 @@ def read_data(folder):
                            for sid in ids)
             row.append((len(ids), grounded))
         matrix[key] = row
-    return years, depth, mechanisms, assessment, len(eligible), matrix
+    return d, years, depth, mechanisms, assessment, len(eligible), matrix
 
 
 class Chart:
@@ -293,13 +248,13 @@ def grounding(values):
 
 
 def assessments(values, n_papers):
-    g = Chart(277, f"Assessment conditions in {n_papers} papers reporting knowledge or skill results")
+    g = Chart(306, f"Assessment conditions in {n_papers} papers reporting knowledge or skill results")
     x0, x1 = 153, 351
     g.label(1, 7, "Assessment condition", 8.5, True)
     g.label((x0+x1)/2, 7, "Number of papers", 8.5, True, align="center")
     g.line(0, 17, WIDTH, 17, "#888B8B")
     ticks = list(range(0, 5 * max(1, math.ceil(max(values.values())/5)) + 1, 5))
-    step = g.axis(x0, x1, ticks, 34, 275)
+    step = g.axis(x0, x1, ticks, 34, 304)
     y = 28
     for j, (group, field, rows) in enumerate(CONDITIONS):
         if j:
@@ -311,7 +266,7 @@ def assessments(values, n_papers):
             g.label(9, y, label, 8.1)
             w = n*step
             if n:
-                g.box(x0, y, w, 9, UNSPECIFIED if code in {"not_reported","unclear","unspecified"} else EVALUATED)
+                g.box(x0, y, w, 9, UNSPECIFIED if code in {"not_reported","unclear","unspecified","not_identified"} else EVALUATED)
             label_width = pdfmetrics.stringWidth(str(n), BOLD, 8.25)
             g.box(x0+w+2, y, label_width + 4, 9.5, "#FFFFFF")
             g.label(x0+w+4, y, n, 8.25, True)
@@ -429,8 +384,72 @@ def draw_outcomes(g, matrix, top):
     g.line(0, top + 222, WIDTH, top + 222, "#797D80", 0.55)
 
 
+def map_figure(d, kind):
+    """Draw the saved VOSviewer coordinates at print size with paper-count weights."""
+    architecture = kind == "age"
+    _, _, document = map_records(d, kind)
+    items = document["network"]["items"]
+    edges = document["network"]["links"]
+    title = "Architecture" if architecture else "Educational purpose"
+    g = Chart(276, f"{title}, grounding and evaluation in {len(d.ids)} papers")
+    c = g.c
+    # Uniform transform of the two stored layouts. Label directions avoid nearby nodes.
+    ox, oy, scale = (477, 317, 359) if architecture else (458, 361, 323)
+    if architecture:
+        sides = "T B T B L B T B B R T L T B L L T".split()
+    else:
+        sides = "R B T B B T T T R R L B R L B T B".split()
+    a = WIDTH / 900.
+    loc = {n["id"]: ((ox + n["x"] * scale) * a, (oy - n["y"] * scale) * a,
+                      math.sqrt(n["weights"]["Papers"]) * 3.05 * a) for n in items}
+    biggest = max(e["strength"] for e in edges)
+    for edge in sorted(edges, key=lambda e: e["strength"]):
+        if edge["strength"] < THRESHOLD:
+            continue
+        x1, y1, _ = loc[edge["source_id"]]
+        x2, y2, _ = loc[edge["target_id"]]
+        w = edge["strength"] / biggest
+        # A shallow quadratic curve keeps intersecting paper links distinct.
+        bend = .11
+        dx, dy = (y1 - y2) * bend, (x2 - x1) * bend
+        c.setStrokeColor(HexColor("#D1D4D5" if w > .4 else "#DFE1E2"))
+        c.setLineWidth(.31 + 1.37 * w)
+        c.bezier(x1, g.h-y1, (2*x1+x2)/3+dx, g.h-((2*y1+y2)/3+dy),
+                 (x1+2*x2)/3+dx, g.h-((y1+2*y2)/3+dy), x2, g.h-y2)
+    for item in items:
+        x, y, radius = loc[item["id"]]
+        color = ("#446484", "#975D3D", "#457660")[item["cluster"]-1]
+        c.setFillColor(HexColor("#FFFFFF"))
+        c.setStrokeColor(HexColor(color))
+        c.setLineWidth(1.25)
+        c.circle(x, g.h-y, radius, stroke=1, fill=1)
+        num = str(item["weights"]["Papers"])
+        size = min(7.85, 1.58 * radius / pdfmetrics.stringWidth(num, BOLD, 1))
+        g.label(x, y, num, size, True, color, "center")
+    for item, side in zip(items, sides):
+        x, y, radius = loc[item["id"]]
+        label = item["label"]
+        size = 8.05
+        if not architecture and item["id"] == 13:
+            label = "E: Technical\noutput"
+        w = max(pdfmetrics.stringWidth(s, REG, size) for s in label.split("\n"))
+        h = size * (1.12 + 1.15 * label.count("\n"))
+        if side in ("L", "R"):
+            x += (radius + 2.8 + w/2) * (1 if side == "R" else -1)
+        else:
+            y += (radius + 6.9) * (1 if side == "B" else -1)
+        if architecture and item['id'] == 8:
+            x += 18 * a
+        x = max(w/2 + 1.7, min(x, WIDTH - w/2 - 1.7))
+        if not size/2 <= y <= g.h - size/2:
+            raise ValueError(f"Label exceeds chart height: {label}")
+        g.box(x-w/2-.2, y, w+.4, h, "#FFFFFF")
+        g.label(x, y, label, size, False, INK, "center")
+    return g.finish()
+
+
 def evidence_figures(data):
-    years, levels, mech, assess, n_assessed, matrix = read_data(data)
+    d, years, levels, mech, assess, n_assessed, matrix = read_data(data)
     total = sum(next(iter(levels.values())))
     depth = Chart(253, f"Documentation of grounding mechanisms in {total} papers")
     draw_depth(depth, levels, 7, total)
@@ -444,6 +463,7 @@ def evidence_figures(data):
         "Figure_8_grounding_tests.pdf": grounding(mech),
         "Figure_10_assessment_conditions.pdf": assessments(assess, n_assessed),
         "Figure_12_purpose_outcomes.pdf": heatmap.finish(),
+        "Figure_13_AGE_network.pdf": map_figure(d, "age"),
     }
 
 
