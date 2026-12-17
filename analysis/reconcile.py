@@ -98,6 +98,14 @@ def selection_counts(data=DATA, write=False):
                     for i in remaining | missing), "Classification of records without a reason")
     require(Counter(records[i]["decision"] for i in missing) == {'screened_out': 81, 'excluded': 4, 'included': 13, 'no_usable_full_text': 12},
             "Outcomes of the 110 screening checks")
+    included = {i for i in missing if records[i]["decision"] == "included"}
+    evidence = index(json.loads((data / "evidence.json").read_text(encoding="utf-8-sig")), "study_id")
+    for record in included:
+        sid = records[record]["report"]
+        require(sid in survey and sid in evidence and
+                records[record]["uncertainty"] == survey[sid]["verification_status"] ==
+                evidence[sid]["verification_status"] == "An author verified the eligibility and coding of this paper.",
+                f"Author verification for {record}.")
     require(Counter(records[i]["abstract_group"] for i in sample if records[i]["decision"] == "included")
             == {"across_sentences": 3, "context_only": 3, "missing_education_plus_cue": 2},
             "Included papers from the stratified sample")

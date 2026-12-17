@@ -2,17 +2,17 @@
 
 **Ngọc Luyện Lê · Marie-Hélène Abel · Bertrand Laforge**
 
-**Version 3.4.0**
+**Version 3.4.1**
 
 [Paper summaries](supplementary/paper_summaries.pdf) | [Figure 1](supplementary/Figure_1_selection.pdf) | [Survey data](data/survey_coding.csv) | [Evidence](data/evidence.json) | [Analysis code](analysis/README.md)
 
-[Online Resource 1 (PDF)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.4.0/ESM_1.pdf) | [Online Resource 2 (ZIP)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.4.0/ESM_2.zip)
+[Online Resource 1 (PDF)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.4.1/ESM_1.pdf) | [Online Resource 2 (ZIP)](https://github.com/lengocluyen/educational-ai-agents-survey/releases/download/v3.4.1/ESM_2.zip)
 
 The [survey dataset](data/survey_coding.csv) contains **258 papers** published or posted between 1 January 2019 and 30 June 2026. Each row describes one paper, its source, the educational purpose, the architecture, the grounding mechanisms and the evaluation. The five [instructional comparisons](methodology/external_cases.csv) form a separate outcome-selected set.
 
 **Main finding.** Of the 53 papers that specified how all active inputs informed one educational decision, 16 tested the use of at least one input at that decision. Five measured how changing a component affected the decision output. None of the five measured learner performance under the same comparison.
 
-**Verification status.** An author checked the pharmacy simulation (R00053) and the campus information service (R00175) against the full papers and accepted both sets of codes. The 13 papers included from the [110-record check](methodology/screening.csv) received AI-assisted full-text classifications without a separate author check. They are R00237, R00344, R00366, R00427, R00465, R00484, R00594, R00747, R00754, R00846, R00853, R00862, R00995. The field `verification_status` identifies them in the data. Excluding them gives 16 of 50 decisions tested and five component comparisons, compared with 16 of 53 and five in the full survey.
+The [coding guide](methodology/coding_guide.md) describes how the authors checked the classifications. The `verification_status` field records the scope of verification for each paper.
 
 Use `study_id` to link a paper to its evidence. The same identifiers appear in Online Resource 1. The identifiers have no analytical meaning.
 

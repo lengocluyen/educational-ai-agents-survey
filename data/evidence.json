@@ -25429,7 +25429,7 @@
       "analysis_form": "arXiv_pdf",
       "analysis_version_date": "2026-04-01"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "Auto-Slides organizes a research paper for study. One agent checks the proposed slides and another adds missing material. Learners can ask an editor to explain unfamiliar concepts."
     },
@@ -25469,7 +25469,7 @@
       "analysis_form": "publisher_pdf",
       "analysis_version_date": "2025-05-12"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "Virtual medical students question simulated patients and radiologists. An expert agent reviews the diagnosis. Students use the feedback in later cases and can discuss a diagnosis with another student agent."
     },
@@ -25510,7 +25510,7 @@
       "analysis_form": "publisher_html",
       "analysis_version_date": "2025-09-21"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "The Sahayak assistant has two agents. One monitors actions in the virtual laboratory and provides guidance or safety warnings. The other answers conceptual questions in the language selected by the student."
     },
@@ -25609,7 +25609,7 @@
       "analysis_form": "arXiv_pdf",
       "analysis_version_date": "2026-01-04"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "A central agent directs Windows and Android agents to complete campus requests. One task requires finding the assignments for a specific course and adding them to a task list."
     },
@@ -25644,7 +25644,7 @@
       "analysis_form": "arXiv_pdf",
       "analysis_version_date": "2024-09-23"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "An agent receives spoken requests and performance events. It can change the tempo, select a practice segment and adjust visual or haptic guidance."
     },
@@ -25675,7 +25675,7 @@
       "analysis_form": "proceedings_pdf",
       "analysis_version_date": "2026-03-20"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "Three agents coordinate the presentation of empirical results, software architecture and mathematical explanations."
     },
@@ -25705,7 +25705,7 @@
       "analysis_form": "publisher_pdf",
       "analysis_version_date": "2025-08-20"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "The ChaoXing assistant responds to a specific coding difficulty with questions and examples. A separate programming platform runs tests and displays errors."
     },
@@ -25735,7 +25735,7 @@
       "analysis_form": "publisher_pdf",
       "analysis_version_date": "2025-10-09"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "Students explain a grammar concept to an AI novice. The system can restate an unclear explanation, ask for clarification, point out a gap or give an accurate restatement."
     },
@@ -25765,7 +25765,7 @@
       "analysis_form": "author_pdf",
       "analysis_version_date": "2024-11-29"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "Teachers or therapists assign a social role to a robot. The robot responds to speech during a practice activity, such as a visit to a veterinarian."
     },
@@ -25795,7 +25795,7 @@
       "analysis_form": "author_manuscript_html",
       "analysis_version_date": "2026-01-26"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "A planner drafts a lesson. Another agent scores it, and an optimizer revises it when the score is low. Conversational agents then select contributions as the group works through the problem."
     },
@@ -25835,7 +25835,7 @@
       "eligibility_basis": "2026-03-13, publisher and PDF p. 1",
       "analysis_form": "published_article"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "The planner selects parts of a passage for questions about facts, inferences or the main idea. A controller assigns the material to specialized generators. An evaluator can request revision."
     },
@@ -25875,7 +25875,7 @@
       "eligibility_basis": "2025-07-21, Springer first online. The accepted manuscript was used for extraction.",
       "analysis_form": "arXiv_pdf"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "Two agents took turns as teacher and student, collaborators, reciprocal tutors or participants in a debate."
     },
@@ -25904,7 +25904,7 @@
       "eligibility_basis": "2025-12-11, first online on PDF p. 1. Expert Systems with Applications volume 304 appeared in 2026.",
       "analysis_form": "published_article"
     },
-    "verification_status": "AI-assisted full-text classification. No separate author check.",
+    "verification_status": "An author verified the eligibility and coding of this paper.",
     "architecture": {
       "notes": "CogTutor uses annotated interaction traces to train a language model to respond as a student with a specified level of proficiency."
     },
