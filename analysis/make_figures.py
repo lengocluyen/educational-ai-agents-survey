@@ -16,9 +16,10 @@ from reportlab.lib.colors import HexColor
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
-from dataset import Survey, read_csv, HERE
+from dataset import Survey, HERE
 from selection_figure import paper_flow
-from vos_build import map_records, THRESHOLD
+from vos_build import map_records
+from network import THRESHOLD
 from comparison_figures import comparison_figures
 
 WIDTH = 370.6  # Final single-column width in PDF points.
@@ -93,30 +94,24 @@ KEYS = [
 
 
 def read_data(folder):
-    d = Survey(folder, full=True)
-    full = read_csv(folder / "expanded_papers.csv")
-    if len(full) != len(d.ids) or {r["record"] for r in full} != d.ids:
-        raise ValueError("Check survey identifiers")
-    reviews, purposes = d.review, d.purposes
-    years = Counter(int(row["citation_year"]) for row in full)
+    # Survey loads the paper-level fields from survey_coding.csv once.
+    d = Survey(folder)
+    years = Counter(int(row["citation_year"]) for row in d.papers.values())
     if not all(2019 <= year <= 2026 for year in years):
         raise ValueError("Publication year outside survey period")
     depth = {}
     for key in MECHANISMS:
-        counts = Counter(v["grounding_levels"][key] for v in reviews.values())
+        counts = Counter(levels[key] for levels in d.levels.values())
         bar = (counts[5], counts[4], counts[3], counts[1] + counts[2], counts[None], counts[0])
-        if sum(bar) != len(reviews):
+        if sum(bar) != len(d.ids):
             raise ValueError(f"Unknown grounding level for {key}")
         depth[key] = bar
 
-    codes = {"competency_outcome": "C", "document_retrieval": "R", "learner_model": "L",
-             "knowledge_graph": "G", "ontology_semantic_web": "O"}
     mechanisms = {}
-    technical = [r for r in full if r["technical"] == "yes"]
     for key in MECHANISMS:
-        active = {r["record"] for r in technical if codes[key] in r["active"].split("|")}
-        direct = {r["record"] for r in technical if codes[key] in r["tested"].split("|")}
-        if (active != d.technical & d.operational[key] or direct != d.technical & d.direct[key]):
+        active = d.technical & d.operational[key]
+        direct = d.technical & d.direct[key]
+        if not direct <= active:
             raise ValueError(f"Check survey grounding tests for {key}")
         mechanisms[key] = len(active), len(direct)
 
@@ -129,14 +124,12 @@ def read_data(folder):
             assessment[field, code] = len(ids)
 
     matrix = {}
+    grounded = set.union(*d.operational.values())
     for key, _ in PURPOSES:
         row = []
         for field, _, _ in COLS:
-            ids = [sid for sid, p in purposes.items()
-                   if key in p["purpose_groups"] and (not field or field in reviews[sid]["outcome_type"])]
-            grounded = sum(any(c in (4, 5) for c in reviews[sid]["grounding_levels"].values())
-                           for sid in ids)
-            row.append((len(ids), grounded))
+            ids = d.purpose[key] if field is None else d.purpose[key] & d.outcome[field]
+            row.append((len(ids), len(ids & grounded)))
         matrix[key] = row
     return d, years, depth, mechanisms, assessment, len(eligible), matrix
 
@@ -456,7 +449,7 @@ def evidence_figures(data):
     heatmap = Chart(234, f"Reported outcomes by educational purpose in {total} papers")
     draw_outcomes(heatmap, matrix, 9)
     return {
-        **comparison_figures(data, Chart),
+        **comparison_figures(d, Chart),
         "Figure_1_selection.pdf": paper_flow(data, Chart),
         "Figure_2_publication_years.pdf": publication_years(years),
         "Figure_7_grounding_depth.pdf": depth.finish(),

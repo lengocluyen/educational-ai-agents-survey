@@ -1,9 +1,0 @@
-﻿definition,selection,n_sample,all_inputs,anywhere,action,component_on_action
-survey,full,168,38,28,13,5
-survey,without_targeted,144,29,21,11,4
-survey,initial,133,28,20,11,4
-survey,instructional,157,35,26,11,4
-actor,full,168,35,24,10,2
-actor,without_targeted,144,27,18,8,1
-actor,initial,133,26,17,8,1
-actor,instructional,157,32,22,9,2

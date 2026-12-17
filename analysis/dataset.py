@@ -3,7 +3,6 @@
 import csv
 import json
 import re
-from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -19,14 +18,14 @@ FEATURES = ("dialogue", "retrieval", "structured_domain_knowledge", "learner_sta
 CODES = ("yes", "no", "not_documented", "unclear")
 CRITERIA = ("objective", "criteria", "competency", "undocumented", "unclear")
 TESTS = ("none", "representation", "output", "fidelity", "comparison")
-PENDING = "prior_author_check_confirmed_grounding_update_pending"
-NEW = "new_ai_extraction_pending_author_check"
-CONFIRMED = "author_check_confirmed"
 
 
 def read_csv(path):
     with path.open(encoding="utf-8-sig", newline="") as stream:
-        return list(csv.DictReader(stream))
+        rows = list(csv.DictReader(stream))
+        if any(None in r or None in r.values() for r in rows):
+            raise ValueError(f"{path}: inconsistent CSV columns")
+        return rows
 
 
 def write_csv(path, rows):
@@ -54,49 +53,67 @@ def members(rows, field, keys):
 
 
 class Survey:
-    def __init__(self, path=DATA, full=False):
-        """Read the historical coding, optionally adding the 65 author-reviewed papers."""
+    def __init__(self, path=DATA):
+        """Read a single population. The study identifier joins all evidence."""
         path = Path(path)
-        self.full = full
         def read(name):
             return json.loads((path / (name + ".json")).read_text(encoding="utf-8-sig"))
 
-        self.papers = indexed(read_csv(path / "papers.csv"), "papers")
+        self.papers = indexed(read_csv(path / "survey_coding.csv"), "papers")
         self.ids = set(self.papers)
-        if not self.ids or not all(re.fullmatch(r"S\d+", sid) for sid in self.ids):
-            raise ValueError("Check paper identifiers in papers.csv")
-        indexed(self.papers.values(), "papers", "bibkey")
-        self.review = indexed(read("review_extraction"), "review", expected=self.ids)
-        self.context = indexed(read("architecture_context"), "architecture", expected=self.ids)
-        purposes = read("educational_purposes")
-        self.rules = purposes["group_rules"]
-        self.purposes = indexed(purposes["records"], "purposes", expected=self.ids)
-        self.audit = indexed(read_csv(path / "secondary_audit.csv"), "secondary audit",
-                             expected=self.ids)
-        self.levels = {s: r["grounding_levels"] for s, r in self.review.items()}
-        # Baseline provenance fixes the historical subsets independently of later checks.
-        self.status = {s: r["baseline_extraction_status"] for s, r in self.review.items()}
-        self.assisted = {s for s, r in self.review.items()
-                         if r["human_verification_status"] == "assisted_source_check_six_fields"}
-        self.versions = indexed(read_csv(path.parent / "methodology" / "source_versions.csv"),
-                                "source versions", expected=self.ids)
-        self.flagged_sources = {s for s, r in self.versions.items()
-                                if r["exclude_repository_sensitivity"] == "yes"}
-        if self.ids - self.assisted != {"S167", "S168", "S169"}:
-            raise ValueError("Check coverage of the six assisted fields")
-        self.historical_ids = self.ids.copy()
-        self.coding65 = {}
-        audit = read_csv(path / "mechanism_audit.csv")
-        self.work = indexed(read("teacher_workflow")["records"], "workflow")
-        self.appraisals = indexed(read("assessment_appraisals"), "appraisals")
-        self.conditions = read("assessment_conditions")["records"]
-        if full:
-            if __package__:
-                from .extend_coding import extend
-            else:
-                from extend_coding import extend
-            extend(self, path, read("author_coding_65"), audit)
-            indexed(self.papers.values(), "all papers", "bibkey")
+        indexed(self.papers.values(), "papers", "citation")
+        if len(self.ids) != 233:
+            raise ValueError("The included population must contain 233 unique papers")
+        self.evidence = indexed(read("evidence"), "evidence", expected=self.ids)
+        self.rules = read("purpose_rules")
+        if set(self.rules) != set(PURPOSES):
+            raise ValueError("Unexpected purpose definitions")
+        self.conditions = read_csv(path / "survey_assessments.csv")
+        self.work = {s: e["workflow"] for s, e in self.evidence.items() if "workflow" in e}
+        self.appraisals = {s: e["appraisal"] for s, e in self.evidence.items() if "appraisal" in e}
+        self.context, self.review, self.levels, self.purposes = {}, {}, {}, {}
+        self.audit = self.papers
+        for s, r in self.papers.items():
+            if not all(r[k].strip() for k in ("title", "authors", "citation", "source_location")):
+                raise ValueError(f"{s}: missing citation or locator")
+            if not 2019 <= int(r["citation_year"]) <= 2026 or not r["source_url"].startswith(("https://", "http://")):
+                raise ValueError(f"{s}: check year or URL")
+            if r["source_sha256"] and not re.fullmatch("[0-9a-f]{64}", r["source_sha256"]):
+                raise ValueError(f"{s}: invalid source checksum")
+            fields = (*FEATURES, "learner_state_origin", "facing", "educational_level", "assessment_setting")
+            self.context[s] = {k: {"value": r[k]} for k in fields}
+            self.context[s]["implementation_status"] = r["implementation_status"]
+            self.purposes[s] = {"purpose_groups": r["purpose_groups"].split("|")}
+            self.review[s] = dict(outcome_type=r["outcomes"].split("|"), design=r["design"],
+                                  assessment_findings=r["assessment_finding"],
+                                  teacher_workflow_measured=self.work.get(s, {}).get("measured", "no"))
+            self.levels[s] = {k: None if r["level_" + k] == "U" else int(r["level_" + k])
+                              for k in MECHANISMS}
+            outcomes = self.review[s]["outcome_type"]
+            if set(outcomes) - set(OUTCOMES) - {"no_completed_evaluation", "unclear"} or len(outcomes) != len(set(outcomes)):
+                raise ValueError(f"{s}: unexpected outcome")
+            for key in ("technical", "learner", "delayed", "common", "omit_targeted", "omit_two_groups"):
+                if r[key] not in ("yes", "no"):
+                    raise ValueError(f"{s}: invalid flag {key}")
+            if r["learner_comparison"] not in ("none", "narrow", "module", "policy"):
+                raise ValueError(f"{s}: invalid comparison")
+            if r["learner"] == "no" and (r["learner_comparison"] != "none" or r["delayed"] != "no"):
+                raise ValueError(f"{s}: unexpected learner comparison or follow-up")
+            masks = []
+            for name in ("active", "tested", "action_tests", "action_comparisons"):
+                mask = set(r[name].split("|")) - {"-"}
+                if r[name] != ("|".join(k for k in "RGOLC" if k in mask) or "-"):
+                    raise ValueError(f"{s}: invalid {name}")
+                masks.append(mask)
+            active, tested, action, changes = masks
+            multi = r["technical"] == "yes" and len(active) >= 2
+            decision = self.evidence[s].get("decision")
+            if multi != bool(decision) or (r["common"] == "yes" and not multi):
+                raise ValueError(f"{s}: inconsistent decision evidence")
+            if not changes <= action <= tested <= active or (action and r["common"] != "yes"):
+                raise ValueError(f"{s}: invalid test linkage")
+            if r["common"] == "yes" and (not decision.get("action") or decision.get("inputs") != r["active"]):
+                raise ValueError(f"{s}: check the common action and its inputs")
         for sid in self.ids:
             lev = self.levels[sid]
             if set(lev) != set(MECHANISMS) or any(
@@ -109,8 +126,6 @@ class Survey:
             if (criterion not in CRITERIA or (n is None) != (criterion == "unclear")
                     or (n == 0) != (criterion == "undocumented")):
                 raise ValueError(f"{sid}: {criterion} does not match level {n}")
-            if self.status[sid] not in (PENDING, CONFIRMED, NEW, "author_reviewed_extension"):
-                raise ValueError(f"{sid}: unexpected extraction status {self.status[sid]}")
             for feat in FEATURES:
                 if self.context[sid][feat]["value"] not in CODES:
                     raise ValueError(f"{sid}: unexpected {feat} code")
@@ -130,9 +145,7 @@ class Survey:
         }
         self.any_use = set.union(*self.operational.values())
         self.any_test = set.union(*self.direct.values())
-        self.tests = self.read_tests(audit)
-        self.changed_levels = {r["study_id"] for r in audit
-                               if r["old_level"] and r["old_level"] != r["level"]}
+        self.tests = self.read_tests(read_csv(path / "survey_tests.csv"))
         if set(self.work) != self.outcome["teacher_workflow"]:
             raise ValueError("Check workflow coverage against the outcome codes")
         indexed(self.conditions, "conditions", "outcome_id")
@@ -148,14 +161,12 @@ class Survey:
             status = row["assessment_findings"]
             if status not in ("yes", "no", "unclear") or (status == "yes") != (sid in learning):
                 raise ValueError(f"{sid}: check assessment status against outcome codes")
-            if sid in self.appraisals and self.appraisals[sid]["assessment_findings"] != status:
-                raise ValueError(f"{sid}: inconsistent appraisal and assessment status")
-        self.preprints = {s for s, r in self.papers.items()
-                          if r["publication_status_as_recorded"] == "explicit_preprint"}
-        self.families = defaultdict(set)
-        for sid, paper in self.papers.items():
-            if paper["related_paper_family"].strip():
-                self.families[paper["related_paper_family"].strip()].add(sid)
+        domains = {"comparator_suitability", "baseline_differences", "outcome_validity",
+                   "assessment_independence", "attrition", "reporting_completeness"}
+        if any(not domains <= a.keys() for a in self.appraisals.values()):
+            raise ValueError("Incomplete appraisal")
+        if len(self.appraisals) != 63 or len(self.conditions) != 99 or len(self.reported) != 96:
+            raise ValueError("Check appraisal or outcome record coverage")
 
     def read_tests(self, rows):
         tests = {}
@@ -169,29 +180,18 @@ class Survey:
                 raise ValueError(f"{key}: mechanism audit disagrees with level {level}")
             if kind not in TESTS or (kind == "none") != (level == 4):
                 raise ValueError(f"{key}: check test type {kind} and level {level}")
-            if not row["evidence"].strip() or not row["pdf_pages"].strip():
+            if not row["evidence"].strip() or not row["source_location"].strip():
                 raise ValueError(f"{key}: missing audit evidence or pages")
             tests[key] = kind
         required = {(s, m) for m in MECHANISMS for s in self.operational[m] & self.technical}
-        if required - tests.keys():
-            raise ValueError(f"Missing technical audit pairs {sorted(required - tests.keys())}")
+        if required != tests.keys():
+            raise ValueError(f"Invalid technical pairs {sorted(required ^ tests.keys())}")
         return tests
 
     def samples(self):
-        # Source versions, preprint status and family links were coded for the
-        # historical set only. Within a family, keep the lowest numerical ID.
-        repeats = set()
-        for ids in self.families.values():
-            repeats |= ids - {min(ids, key=lambda s: int(s[1:]))}
-        original = {s for s in self.historical_ids if self.status[s] != NEW}
-        pending = {s for s in original if self.status[s] == PENDING}
         return {
             "overall": self.ids,
-            "excluding_explicit_preprints": self.historical_ids - self.preprints,
-            "excluding_flagged_source_copies": self.historical_ids - self.flagged_sources,
             "without_uncertain_mechanisms": {s for s in self.ids if None not in self.levels[s].values()},
-            "one_paper_per_family": self.historical_ids - repeats,
-            "original_papers": original,
-            "original_excluding_four_initial_queries": original - (pending - self.changed_levels),
-            "original_excluding_22_flagged_at_baseline": original - pending,
+            "excluding_targeted_routes": {s for s, r in self.papers.items() if r["omit_targeted"] == "no"},
+            "excluding_two_screening_groups": {s for s, r in self.papers.items() if r["omit_two_groups"] == "no"},
         }

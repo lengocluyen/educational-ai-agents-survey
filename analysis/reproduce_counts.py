@@ -8,37 +8,12 @@ from collections import Counter
 from pathlib import Path
 from selection_figure import selection_counts
 
-from dataset import (CODES, CRITERIA, DATA, FEATURES, HERE, MECHANISMS, NEW,
-                     PENDING, TESTS, Survey, read_csv, write_csv)
+from dataset import (CODES, CRITERIA, DATA, FEATURES, HERE, MECHANISMS,
+                     TESTS, Survey, read_csv, write_csv)
 from derive import summary, technical_tests
 from network import check_or_build
 
 FIELDS = ("group", "category", "n", "denominator", "percentage", "note")
-
-
-def check_review_coverage(data, path):
-    """Count only the records covered by the original forms."""
-    # Historical review totals include the later exclusion S165. The
-    # portfolio and second MetaTutor article entered after those forms.
-    form_ids = data.assisted | {"S165"}
-    conditions = [r for r in data.conditions if r["study_id"] in form_ids]
-    volumes = {
-        "purpose": (len(form_ids), len(form_ids)),
-        "condition": (len(conditions), len({r["study_id"] for r in conditions})),
-        "appraisal": (len(data.appraisals.keys() & form_ids),) * 2,
-        "workflow": (len(data.work.keys() & form_ids),) * 2,
-    }
-    rows = read_csv(path)
-    if len(rows) != len(volumes) or {r["category"] for r in rows} != set(volumes):
-        raise ValueError("Check second review categories")
-    for r in rows:
-        counts = tuple(int(r[k]) for k in ("records", "papers"))
-        decisions = [int(r[k]) for k in ("accepted", "changed", "on_hold")]
-        if counts != volumes[r["category"]] or sum(decisions) != counts[0]:
-            raise ValueError("Review totals differ for " + r["category"])
-        if min(decisions) < 0 or not 0 <= int(r["follow_up_flags"]) <= counts[0]:
-            raise ValueError("Invalid review counts for " + r["category"])
-    print("Verified second review coverage for", sum(n for n, _ in volumes.values()), "records.")
 
 
 def compute(d, folder=DATA):
@@ -87,12 +62,10 @@ def compute(d, folder=DATA):
     papers = d.papers.values()
     context = d.context.values()
     review = d.review.values()
-    full = read_csv(folder / "expanded_papers.csv")
-    totals = next(r for r in read_csv(folder / "expanded_counts.csv") if r["sample"]=="full")
-    assert len(full)==int(totals["papers"])==len({r["record"] for r in full})
-    count("publication_year", (r["citation_year"] for r in full))
-    if len(full) != len(ids):
-        raise ValueError("Detailed coding must cover every included paper")
+    totals = next(r for r in read_csv(folder / "survey_counts.csv") if r["sample"]=="full")
+    if len(ids) != int(totals["papers"]):
+        raise ValueError("Check the survey population")
+    count("publication_year", (r["citation_year"] for r in papers))
     for base, fields in [("papers",("technical","active","tested","scores","R","G","O","L","C")),
                          ("technical",("multi",)),
                          ("multi",("decision","none_anywhere","partial_anywhere","complete_anywhere")),
@@ -100,26 +73,13 @@ def compute(d, folder=DATA):
                          ("scores",("active_scores","component","policy","single","delayed"))]:
         for field in fields:
             add("survey",field,int(totals[field]),int(totals[base]),"Denominator: "+base)
-    count("publication_status_as_recorded", (r["publication_status_as_recorded"] for r in papers))
     count("primary_design", (r["design"] for r in review))
-    count("baseline_extraction_status", d.status.values())
-    add("coverage", "assisted_six_fields", len(d.assisted),
-        note="Current papers covered by the first form. S165 was excluded later. The author worksheet covers the changes to S050 and S117 and nine items for S167.")
-    add("coverage", "form_9_author_check", len(d.coding65))
-    original = d.samples()["original_papers"]
-    add("coverage", "original", len(original))
-    add("coverage", "additional", len(ids - original))
-    add("coverage", "original_grounding_flagged_at_baseline",
-        sum(status == PENDING for status in d.status.values()), len(original))
-    add("coverage", "related_papers", sum(len(m) for m in d.families.values()))
-    add("coverage", "distinct_related_families", len(d.families), "",
-        "Count of named families in papers.csv.")
     add("coverage", "primary_human_design", sum(r["design"].endswith("_human") for r in review))
     for label, measured in d.outcome.items():
         add("outcome", label, len(measured), note="Overlapping paper categories. "
             "human_learning indicates a reported assessment, regardless of benefit.")
     count("assessment_findings_status", (r["assessment_findings"] for r in review))
-    count("appraisal_status", (r["assessment_findings"] for r in d.appraisals.values()))
+    count("appraisal_status", (d.papers[s]["assessment_finding"] for s in d.appraisals))
     add("coverage", "appraised", len(d.appraisals))
     add("coverage", "technical_outcome_without_operational_type", len(d.technical - d.any_use),
         len(d.technical))
@@ -273,9 +233,7 @@ def main():
     args = parser.parse_args()
     if args.output and any(p.resolve() == args.output.resolve() for p in args.data.iterdir()):
         parser.error("Choose an output path different from the source files.")
-    data = Survey(args.data, full=True)
-    if args.data.resolve() == DATA.resolve():
-        check_review_coverage(data, HERE.parent / "methodology" / "assisted_review_coverage.csv")
+    data = Survey(args.data)
     from survey_tables import verify
     verify(args.data)
     rows = compute(data,args.data)

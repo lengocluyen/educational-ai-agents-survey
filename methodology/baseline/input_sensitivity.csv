@@ -1,9 +1,0 @@
-﻿definition,selection,n_sample,all_inputs,anywhere,action,all_on_action,component_on_action,extended_stage_on_action,choose_answer,omit_overall_goal,learner_input,learner_test,learner_including_fit
-survey,full,168,38,28,13,1,5,7,15,12,23,1,4
-survey,without_targeted,144,29,21,11,1,4,6,11,10,21,1,4
-survey,initial,133,28,20,11,1,4,6,11,10,20,1,4
-survey,instructional,157,35,26,11,1,4,5,13,10,20,0,3
-actor,full,168,36,26,11,1,2,3,13,11,21,0,1
-actor,without_targeted,144,27,19,9,1,1,2,9,9,19,0,1
-actor,initial,133,26,18,9,1,1,2,9,9,18,0,1
-actor,instructional,157,33,24,10,1,2,2,12,10,18,0,1

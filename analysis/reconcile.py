@@ -1,260 +1,182 @@
-"""Reproduce the reconciled survey, decision and exploratory screening tables.
-Use --write to replace the derived tables. Default mode verifies the supplied files.
+"""Verify Figure 1 against the screening evidence and the single paper-level survey.
+
+By default the script only reads public files. Use --write to refresh the
+360-row report index after changing the screening evidence.
 """
-import argparse,csv,json
+import argparse
+import csv
+import hashlib
+import json
+import re
+from collections import Counter, defaultdict
 from pathlib import Path
-from selection_figure import selection_counts
-from collections import Counter
-root=Path(__file__).resolve().parents[1]
-a=argparse.ArgumentParser(description=__doc__)
-a.add_argument('--write',action='store_true')
-args=a.parse_args()
-def rows(name):
-    with (root/name).open(encoding='utf-8-sig',newline='')as f:return list(csv.DictReader(f))
-def index(rr,key='record'):
-    out={x[key]:x for x in rr}
-    assert len(out)==len(rr)
-    return out
-def dump(name,rr):
-    path=root/'data'/(name+'.csv')
-    if args.write:
-        with path.open('w',encoding='utf-8-sig',newline='')as f:
-            w=csv.DictWriter(f,fieldnames=rr[0]);w.writeheader();w.writerows(rr)
-    assert rows(path)==[{k:str(v)for k,v in x.items()} for x in rr],name
-def read(n):return json.loads((root/n).read_text(encoding='utf-8-sig'))
-def yn(x):return 'yes' if x else 'no'
-cats=dict(R='document_retrieval',G='knowledge_graph',O='ontology_semantic_web',L='learner_model',C='competency_outcome')
-def as_set(q):
-    u=set(q.split('|')) if q!='-' else set()
-    assert u<=cats.keys() and q==('|'.join(k for k in cats if k in u) or '-'),q
-    return u
-initial=index(rows('methodology/initial_135.csv'))
-meta=index(rows('methodology/metadata94.csv'))
-nr={z['database_candidate_ids']:z['archived_report_id'] for z in rows('methodology/selection_records.csv') if z['archived_disposition']=='unretrieved'}
-assert len(nr)==41 and len(initial)==135 and initial.keys()-nr.keys()==meta.keys()
-assert all(initial[i]['archived_id']==v for i,v in nr.items())
-assert all(z['historical_reason']==initial[i]['historical_reason'] and z['unretrieved_id']==initial[i]['worksheet'] for i,z in meta.items())
-assert sum(not z['historical_reason'] for z in meta.values())==73
-assert sum(not z['historical_reason'] and z['archived_abstract']=='no' for z in meta.values())==30
-tri=index(rows('methodology/triage/triage_899.csv'),'candidate_id')
-target=index(rows('methodology/priority24.csv'))
-assert len(target)==24 and set(target)<=set(tri)
-first=index(rows('methodology/screening_reassessment.csv'))
-early=index(rows('methodology/early_exclusion_screen.csv'),'candidate_id')
-assert len(early)==1160 and not meta.keys()&early.keys()
-assert set(tri)=={r['candidate_id'] for r in rows('methodology/abstract_triage.csv')}-first.keys()
-queue=[]
-for i,row in tri.items():
-    queue.append(dict(**{k:v for k,v in row.items()if k!='status'},title=early[i]['title'],status=target[i]['status'] if i in target else 'prioritized_only'))
-dump('priority_queue',queue)
-flow=[]
-for g,part in [('early',first),('metadata',meta),('targeted',target)]:
-    flow.append(dict(group=g,records=len(part),**{s:sum(r[f]==s for r in part.values()) for f,states in [('status',['include','exclude','unresolved','duplicate']),('source_type',['full_text','abstract','metadata'])]for s in states}))
-    assert sum(flow[-1][k]for k in ('include','exclude','duplicate','unresolved'))==len(part)
-dump('selection_stages',flow)
-trace=index(rows('methodology/agent_trace.csv'))
-papers=index(rows('methodology/baseline/expanded_papers.csv'))
-assert len(papers)==204 and len(trace)==64
-assert trace.keys()=={i for i,z in papers.items()if z['technical']=='yes' and '|' in z['active']}
-for i,r in trace.items():
-    p=papers[i]
-    for k in ('active','common','action_tests','action_comparisons'):
-        assert r['prior_'+k]==p[k], (i,k)
-        p[k]=r[k]
-    if p['common']=='yes':assert r['inputs']==r['active'] and r['action']
-ref=[x for i,x in papers.items()if i.startswith('S')]
-base=list(papers.values())
-audit=rows('data/mechanism_audit.csv')
-reviews=index(read('data/review_extraction.json'),'study_id')
-for r in ref:
-    levels=reviews[r['record']]['grounding_levels']
-    for k,b in [('active',[4,5]),('tested',[5])]:
-        assert as_set(r[k])=={code for code,v in cats.items() if levels[v] in b},r
-comp=index(rows('data/component_contrasts.csv'),'study_id')
-assert {(i,z['mechanism'])for i,z in comp.items()}=={(r['study_id'],r['mechanism'])for r in audit if r['test_type']=='comparison'}
-def components(sr):
-    ids={r['record'] for r in sr}
-    c=set(comp)&ids
-    return dict(papers=len(ids),compared=len(c),single=sum(comp[i]['level']=='narrow_change' for i in c),module=sum(comp[i]['level']=='module_change' for i in c),scope_unclear=sum(comp[i]['level']=='unclear' for i in c))
-alltech=[z for z in ref if z['technical']=='yes' and z['active']!='-']
-multi=[z for z in alltech if '|' in z['active']]
-dump('reference_components',[dict(sample=k,**components(m))for k,m in [('technical_active',alltech),('technical_multiple',multi)]])
-assert components(multi)['compared']==13 and components(multi)['single']==4
-extends=[]
-for name,ledger in [('metadata',meta),('targeted',target)]:
-    for i,r in ledger.items():
-        if r['status']!='include':continue
-        assert i not in papers and r['citation'] and r['source_type']=='full_text' and r['locator'] and r['findings'],i
-        z={k:yn(r['shared_action'] not in ('','-','?')) if k=='common' else r[k] for k in base[0]}
-        z['group']=name
-        extends.append(z)
-assert len(extends)==29
-assert len({r['citation'] for r in base+extends})==len(base)+len(extends)
-for z in base+extends:
-    u,t,a,v=[as_set(z[k]) for k in ['active','tested','action_tests','action_comparisons']]
-    assert v<=a<=t<=u,z['record']
-    if z['common']=='yes':assert z['technical']=='yes' and len(u)>=2
-    else:assert not a
-    assert z['learner']=='yes' or (z['delayed']!='yes' and z['learner_comparison']=='none')
-# The 204-paper selection is retained only for an omission sensitivity check.
-# This source slice also preserves the original 29-record IDs for form 8.
-dump('provisional_papers',extends)
-priority_versions=index(rows('methodology/priority_versions.csv'))
-detailed=index(rows('data/papers.csv'),'study_id')
-full=base+extends
-assert len(index(full))==len(full)==233
-assert set(detailed)=={x['record'] for x in ref} and len(ref)==168
-source_rows=[]
-for row in full:
-    key=row['record']
-    if key in detailed:
-        source=detailed[key]
-        assert source['bibkey']==row['citation']
-        year=source['citation_year']
-    else:
-        source=first.get(key) or meta.get(key) or target[key]
-        assert source['status']=='include' and source['citation']==row['citation']
-        year=priority_versions[key]['cited_year'] if key in target else source['citation_year']
-    assert 2019 <= int(year) <= 2026
-    source_rows.append(dict(**row,cohort='detailed' if key in detailed else 'reassessed',
-                            citation_year=year,title=source['title']))
-dump('expanded_papers',source_rows)
 
-def summary(name,rr):
-    m=[z for z in rr if len(as_set(z['active']))>=2 and z['technical']=='yes']
-    c=[z for z in m if z['common']=='yes']
-    l=[z for z in rr if z['learner']=='yes']
-    return dict(sample=name,papers=len(rr),**{k:sum(k in as_set(z['active']) for z in rr) for k in cats},
-        active=sum(z['active']!='-' for z in rr),tested=sum(z['tested']!='-' for z in rr),
-        technical=sum(z['technical']=='yes' for z in rr),multi=len(m),
-        none_anywhere=sum(z['tested']=='-' for z in m),
-        partial_anywhere=sum(z['tested']!='-' and as_set(z['active'])!=as_set(z['tested']) for z in m),
-        complete_anywhere=sum(as_set(z['active'])==as_set(z['tested']) for z in m),
-        decision=len(c),anywhere=sum(z['tested']!='-' for z in c),on_decision=sum(z['action_tests']!='-' for z in c),
-        complete_decision=sum(as_set(z['action_tests'])==as_set(z['active']) for z in c),
-        varied=sum(z['action_comparisons']!='-' for z in c),
-        learner_input=sum('L' in z['active'] for z in c),learner_change=sum('L' in z['action_comparisons'] for z in c),
-        scores=len(l),decision_and_scores=sum(z['learner']=='yes' for z in c),
-        decision_test_and_scores=sum(z['learner']=='yes' and z['action_tests']!='-' for z in c),
-        active_scores=sum(z['active']!='-' for z in l),delayed=sum(z['delayed']=='yes' for z in l),
-        component=sum(z['learner_comparison'] in ('narrow','module') for z in l),
-        single=sum(z['learner_comparison']=='narrow' for z in l),policy=sum(z['learner_comparison']!='none' for z in l))
 
-new=[r for r in base if r['record'] not in detailed]
-excluded_routes={x['report_id'] for x in rows('methodology/selection_records.csv')
-                 if x['disposition']=='included' and x['selection_route'] in {'title_recheck','openalex'}}
-assert len(excluded_routes)==24
-groups=[('full',full),('reference',ref),('reassessed',new+extends),
-        ('excluding_targeted_routes',[r for r in full if r['record'] not in excluded_routes]),
-        ('sensitivity_204',base),('early',new),
-        ('metadata',[r for r in extends if r['group']=='metadata']),
-        ('targeted',[r for r in extends if r['group']=='targeted'])]
-counts=[summary(k,g) for k,g in groups]
-dump('expanded_counts',counts)
-matrix=[]
-for name,rr in groups:
-    selected=[r for r in rr if r['common']=='yes']
-    for k in cats:
-        matrix.append(dict(sample=name,mechanism=cats[k],**{f:sum(k in r[f] for r in selected)
-            for f in ('active','tested','action_tests','action_comparisons')}))
-dump('expanded_inputs',matrix)
-routes={r['report_id']:r['selection_route']for r in rows('methodology/selection_records.csv') if r['disposition']=='included'}
-instr={r['record_id']for r in rows('methodology/instructional_scope.csv') if r['decision']=='retain'}
-sets={'full':set(routes),'without_targeted':{i for i in routes if routes[i]not in {'title_recheck','openalex'}},'initial':{i for i in routes if routes[i]=='archived'},'instructional':instr}
-coord={z['study_id']:z['multi_agent_coordination']['value'] for z in read('data/architecture_context.json')}
-actions=[r for r in rows('methodology/baseline/input_actions.csv') if r['definition']=='survey']
-for z in ref:
-    if z['common']!='yes':continue
-    i=z['record']
-    for k,m in cats.items():
-        if k not in z['active']:continue
-        actions.append(dict(definition='actor',study_id=i,mechanism=m,selected_action=trace[i]['action'],active=1,test_anywhere=int(k in z['tested']),test_on_action=int(k in z['action_tests']),component_on_action=int(k in z['action_comparisons']),instructional=int(i in instr),coordination=coord[i]))
-dump('input_actions',actions)
-by=[];sensitivity=[]
-for d in ('survey','actor'):
-    sub=[z for z in actions if z['definition']==d]
-    for m in cats.values():
-        gr=[z for z in sub if z['mechanism']==m]
-        by.append(dict(definition=d,mechanism=m,active=len(gr),tested_anywhere=sum(int(x['test_anywhere']) for x in gr),tested_on_action=sum(int(x['test_on_action']) for x in gr),component_on_action=sum(int(x['component_on_action'])for x in gr)))
-    for lab,ids in sets.items():
-        def count(f):return len({z['study_id']for z in sub if z['study_id']in ids and int(z[f])})
-        sensitivity.append(dict(definition=d,selection=lab,n_sample=len(ids),all_inputs=count('active'),anywhere=count('test_anywhere'),action=count('test_on_action'),component_on_action=count('component_on_action')))
-dump('input_coverage',by)
-dump('input_sensitivity',sensitivity)
-arch=[]
-for value in sorted({coord[z['record']] for z in multi}):
-    eligible=[r for r in multi if coord[r['record']]==value]
-    s=summary('',eligible)
-    arch.append(dict(coordination=value,multi=len(eligible),shared=s['decision'],tested=s['on_decision'],varied=s['varied'],untraced=len(eligible)-s['decision']))
-dump('architecture_decisions',arch)
-covered={z['record'] for z in read('methodology/author_source_check.json')['records']}
-v=[]
-for i,r in trace.items():
-    v.append(dict(record=i,covered_on_form7=yn(i in covered),prior_common=r['prior_common'],common=r['common'],changed=yn(any(r[k]!=r['prior_'+k]for k in ('active','common','action_tests','action_comparisons'))),direct=yn(r['action_tests']!='-'),compared=yn(r['action_comparisons']!='-')))
-# Form 8 is distinct from the original form 7 response set. Keep both
-# source judgements, including "unclear", separate from binary table flags.
-form8=read('methodology/assisted_source_check_41.json')
-assert form8['form']==8 and form8['independent'] is False
-decisions=index(form8['records'])
-ext_ids={r['record'] for r in extends}
-changed={r['record'] for r in v if r['changed']=='yes' and r['covered_on_form7']=='no'}
-direct={r['record'] for r in v if r['direct']=='yes' and r['covered_on_form7']=='no'}
-assert len(changed)==7 and len(direct)==5 and not changed & direct
-assert set(decisions)==ext_ids | changed | direct and len(decisions)==41
-assert not set(decisions) & covered
-assert set(priority_versions)==ext_ids & set(target)
-for i,entry in decisions.items():
-    assert all(entry[k] is True for k in ('full_text_check_reported','complete','suggestion_viewed','suggestion_applied')),i
-    assert entry['changed_from_suggestion'] is False and entry['locator'] and entry['source'].startswith('https://'),i
-    if i in ext_ids:
-        r=meta[i] if i in meta else target[i]
-        version=r if i in meta else priority_versions[i]
-        assert 'form 8' in version['assessment'],i
-        assert entry['route']==('metadata' if i in meta else 'targeted'),i
-        assert entry['group']=='eligibility' and r['status']=='include',i
-        action=r['shared_action']
-        expected=dict(eligibility=r['status'],active=r['active'],
-                      common='unclear' if action=='?' else yn(action not in ('','-')),
-                      test=r['action_tests'],comparison=r['action_comparisons'],
-                      learner=r['learner'],delayed=r['delayed'],contrast=r['learner_comparison'])
-        if expected['common']=='yes':
-            expected['action']=action
-    else:
-        r=trace[i]
-        assert entry['group']==('changes' if i in changed else 'tests'),i
-        assert 'form 8' in r['review_basis'] and entry['locator']==r['locator'],i
-        expected=dict(active=r['active'],common=r['common'],action=r['actor']+' - '+r['action'],
-                      inputs=r['inputs'],test=r['action_tests'],comparison=r['action_comparisons'])
-    assert entry['decisions']==expected,(i,entry['decisions'],expected)
-assert {i for i in ext_ids if decisions[i]['decisions']['common']=='unclear'}=={'R00839','R01181'}
-# The first 64 rows have a previous decision code. The other ten were
-# assessed on form 8 without an earlier classification to compare.
-for r in extends:
-    if r['technical']!='yes' or len(as_set(r['active']))<2:
-        continue
-    i=r['record']
-    v.append(dict(record=i,covered_on_form7=yn(i in covered),prior_common='',common=r['common'],
-                  changed='',direct=yn(r['action_tests']!='-'),compared=yn(r['action_comparisons']!='-')))
-assert set(index(v))=={r['record'] for r in full if r['technical']=='yes' and len(as_set(r['active']))>=2}
-for row in v:
-    row['covered_on_form8']=yn(row['record'] in decisions)
-    row['covered_on_form7_or_8']=yn(row['record'] in covered or row['record'] in decisions)
-dump('verification_scope',v)
-for field in ('covered_on_form7','covered_on_form8','covered_on_form7_or_8'):
-    subset=[r for r in v if r[field]=='yes']
-    print(field,len(subset),'of',len(v),'traced papers')
-    for k in ('common','direct','compared','changed'):
-        print(k,sum(r[k]=='yes' for r in subset),'of',sum(r[k]=='yes' for r in v))
-joint=[r for r in v if r['covered_on_form7_or_8']=='yes']
-assert len(joint)==41 and [sum(r[k]=='yes' for r in joint) for k in ('common','direct','compared','changed')]==[30,14,4,7]
-main=counts[0]
-assert [main[k] for k in ('papers','technical','multi','decision','on_decision','complete_decision','varied')]==[233,150,74,46,14,2,4]
-assert [main[k] for k in ('scores','delayed','component','single','policy','decision_and_scores','decision_test_and_scores')]==[57,5,3,1,12,10,2]
-assert {r['record'] for r in full if r['learner']=='yes' and r['action_tests']!='-'}=={'R00305','R00622'}
-assert {r['record'] for r in full if r['action_comparisons']!='-' and r['learner_comparison'] in ('narrow','module')}==set()
-flow_counts=selection_counts(root/'data', write=args.write)
-assert flow_counts['total']==main['papers']
-print("Figure 1: {} selected, {} assessed, {} included from original collection, {} additional, {} total".format(
-    flow_counts['selected'], flow_counts['assessed'], flow_counts['counts']['included'],
-    flow_counts['new_oa'] + flow_counts['known'], flow_counts['total']))
-print('All reconciled tables verified.')
+DATA = Path(__file__).resolve().parents[1] / "data"
+
+
+def table(path):
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(f"Check Figure 1. {message}")
+
+
+def index(records, key):
+    result = {r[key]: r for r in records}
+    require(len(result) == len(records) and "" not in result, f"Duplicate or empty {key}.")
+    return result
+
+
+def selection_counts(data=DATA, write=False):
+    """Audit the original collection, the title searches and the known paper."""
+    data = Path(data)
+    source = data.parent / "methodology"
+    records = index(table(source / "screening.csv"), "record")
+    survey = index(table(data / "survey_coding.csv"), "study_id")
+    # These are totals of export entries and reported manual additions.
+    # No record-level match is assumed between the five additions and the
+    # five candidates lacking a database identifier.
+    exports, manual = 1147 + 351, 5
+    database = {k for k in records if re.fullmatch(r"R\d{5}", k)}
+    require(database == {f"R{i:05}" for i in range(1, 1459)}, "Check the database identifiers.")
+    unlinked = set(records) - database
+    require(unlinked == {"U005", "S122", "XH005", "XH006", "XH007"},
+            "Check candidates with no database identifier.")
+    screened = len(records)
+    duplicates = exports - len(database)
+    require(screened == exports + manual - duplicates, "Check the screened total.")
+    # The seven sampling strata overlap neither each other nor the 65
+    # entries whose abstract placed the relevant cues in one sentence.
+    strata = defaultdict(list)
+    for k, r in records.items():
+        if r["abstract_group"]:
+            strata[r["abstract_group"]].append(k)
+    require(set(strata.pop("same_sentence")) ==
+            {k for k, r in records.items() if r["route"] == "same_sentence"}
+            and len(strata) == 7, "Check the abstract groups.")
+    sample = set()
+    for group in strata.values():
+        ordered = sorted(group, key=lambda k: hashlib.sha256(
+            ("KAIS-AGE-2026-12-16|" + k).encode()).hexdigest())
+        sample.update(ordered[:10])
+    require(len(sample) == 70 and sample ==
+            {k for k, r in records.items() if r["route"] == "stratified_sample"},
+            "The stratified screening sample differs from the stated rule.")
+    prioritized = {k for k, r in records.items() if r["review_priority"]}
+    checked = {k for k, r in records.items() if r["route"] == "adaptive_support"}
+    require(prioritized == {k for group in strata.values() for k in group} - sample and
+            checked <= prioritized and len(checked) == 24 and len(prioritized - checked) == 875,
+            "Check screening priorities and the adaptive support check.")
+
+    links, selected = defaultdict(list), {}
+    screen = Counter(r["decision"] for r in records.values())
+    for key, r in records.items():
+        report, disposition = r["report"], r["decision"]
+        require(r["title"].strip() and r["reason"].strip(), f"{key} lacks a title or a disposition note.")
+        if disposition == "screened_out":
+            require(not report, f"{key} both screened out and selected.")
+            continue
+        require(report and (key in database or report == key), f"Invalid link at {key}.")
+        if key in database:
+            links[report].append(key)
+        if disposition == "merged":
+            require(key in database and r["evidence_basis"] == "record_link", key)
+            continue
+        require(report not in selected, f"Duplicate report {report}.")
+        if disposition == "no_usable_full_text":
+            require(r["evidence_basis"] in {"abstract", "metadata", "partial_preview", "no_full_text"},
+                    f"{report} has conflicting access information.")
+        else:
+            require(disposition in {"included", "excluded", "linked_version", "unresolved"}
+                    and r["evidence_basis"] == "full_text", f"Check eligibility for {report}.")
+        if report.startswith("XH"):
+            require(r["source_location"] and r["eligibility_evidence"]
+                    and re.fullmatch(r"[a-f0-9]{64}", r["source_sha256"]),
+                    f"Missing exclusion evidence for {report}.")
+        selected[report] = r
+
+    require(links.keys() == selected.keys() - unlinked, "Orphaned or missing database links.")
+    require({k for k, v in links.items() if len(v) > 1} == {"S018", "S073", "S090", "S113"},
+            "Check merged reports.")
+    merged = sum(len(v) - 1 for v in links.values())
+    screened_out = screen["screened_out"]
+    require(screened_out + merged + len(selected) == screened and merged == screen["merged"],
+            "Screening does not reconcile with the report count.")
+    counts = Counter(r["decision"] for r in selected.values())
+    assessed = len(selected) - counts["no_usable_full_text"]
+    require(counts == {"included": 213, "no_usable_full_text": 92, "excluded": 50,
+                       "linked_version": 2, "unresolved": 3},
+            "Unexpected eligibility totals.")
+    require({k for k, r in selected.items() if r["decision"] == "unresolved"}
+            == {"R00388", "R00494", "R00735"}, "Check the unresolved papers.")
+    included = {k for k, r in selected.items() if r["decision"] == "included"}
+    for report, matched in {"R00037": "S010", "R00360": "S035"}.items():
+        r = selected[report]
+        require(r["decision"] == "linked_version" and matched in r["reason"]
+                and matched in included, f"Check the version link for {report}.")
+
+    oa_rows = index(table(source / "openalex_screening.csv"), "openalex_key")
+    run = json.loads((source / "openalex_run.json").read_text(encoding="utf-8-sig"))
+    oa = Counter(r["decision"] for r in oa_rows.values())
+    dates = {"from_publication_date:2019-01-01", "to_publication_date:2026-06-30"}
+    positions = [pos for r in oa_rows.values() for pos in r["query_positions"].split("|")]
+    expected = {f"{q['query_id']}.{i}" for q in run["queries"] for i in range(1, q["rows_returned"] + 1)}
+    require(len(run["queries"]) == 2 and oa == run["decisions_after_key_matching"]
+            and all(dates <= set(q["request_parameters"]["filter"].split(",")) for q in run["queries"])
+            and len(positions) == len(expected) == run["source_rows"] and set(positions) == expected
+            and len(oa_rows) == run["distinct_keys"], "Check the OpenAlex title searches.")
+    overlap = {r["report_id"] for r in oa_rows.values()
+               if r["decision"] in {"already_included", "title_recheck", "recovered"}}
+    additional = {r["report_id"] for r in oa_rows.values() if r["decision"] == "new_inclusion"}
+    eligible = len(oa_rows) - oa["screened_out"] - oa["linked_version"] - oa["unavailable"]
+    require(overlap <= included and eligible == len(overlap) + len(additional),
+            "Check publication matches across search routes.")
+    known = {k for k, r in survey.items() if r["doi"].lower() == "10.1016/j.caeai.2025.100526"}
+    require(known == {"S167"} and not included & additional and not known & (included | additional)
+            and included | additional | known == survey.keys() and len(survey) == 233,
+            "The included identifiers do not match survey_coding.csv.")
+
+    # Both omissions start from this same population. Source routes are used
+    # here only to check membership, never to create a second analytical table.
+    for field, routes, extra, size in [
+        ("omit_targeted", {"title_match"}, additional, 24),
+        ("omit_two_groups", {"bibliographic_screen", "adaptive_support"}, set(), 29)
+    ]:
+        omit = extra | {i for i in included if selected[i]["route"] in routes}
+        require(len(omit) == size and all(r[field] == ("yes" if i in omit else "no")
+                                        for i, r in survey.items()), f"Check {field}.")
+
+    ledger = [dict(report=k, linked_records="|".join(links.get(k, [])), decision=r["decision"],
+                   evidence=r["evidence_basis"], title=r["title"]) for k, r in sorted(selected.items())]
+    output = data / "selection_flow.csv"
+    if write:
+        with output.open("w", newline="", encoding="utf-8") as file:
+            writer = csv.DictWriter(file, fieldnames=ledger[0], lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(ledger)
+    require(table(output) == ledger, "Check data/selection_flow.csv or regenerate with --write.")
+    return dict(exports=exports, manual=manual, duplicates=duplicates, screened=screened,
+                screened_out=screened_out, merged=merged, selected=len(selected), assessed=assessed,
+                counts=counts, oa=len(oa_rows), oa_counts=oa, eligible=eligible, overlap=len(overlap),
+                new_oa=len(additional), known=len(known), total=len(survey))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data", type=Path, default=DATA)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--write", action="store_true", help="Regenerate data/selection_flow.csv.")
+    mode.add_argument("--check", action="store_true", help="Check all selection records (default).")
+    args = parser.parse_args()
+    flow = selection_counts(args.data, write=args.write)
+    print("Figure 1. Selected {}, assessed {}, included {} + {} = {} papers.".format(
+        flow["selected"], flow["assessed"], flow["counts"]["included"],
+        flow["new_oa"] + flow["known"], flow["total"]))
+
+
+if __name__ == "__main__":
+    main()

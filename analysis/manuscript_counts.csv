@@ -57,9 +57,6 @@ survey,component,3,57,5.3,Denominator: scores
 survey,policy,12,57,21.1,Denominator: scores
 survey,single,1,57,1.8,Denominator: scores
 survey,delayed,5,57,8.8,Denominator: scores
-publication_status_as_recorded,explicit_preprint,33,233,14.2,
-publication_status_as_recorded,not_coded,65,233,27.9,
-publication_status_as_recorded,other_bibliographic_record,135,233,57.9,
 primary_design,conceptual_or_demonstration,30,233,12.9,
 primary_design,nonrandomized_comparative_human,33,233,14.2,
 primary_design,observational_human,37,233,15.9,
@@ -67,17 +64,6 @@ primary_design,randomized_human,34,233,14.6,
 primary_design,technical_benchmark,86,233,36.9,
 primary_design,unclear,1,233,0.4,
 primary_design,uncontrolled_prepost_human,12,233,5.2,
-baseline_extraction_status,author_check_confirmed,111,233,47.6,
-baseline_extraction_status,author_reviewed_extension,65,233,27.9,
-baseline_extraction_status,new_ai_extraction_pending_author_check,35,233,15.0,
-baseline_extraction_status,prior_author_check_confirmed_grounding_update_pending,22,233,9.4,
-coverage,assisted_six_fields,165,233,70.8,Current papers covered by the first form. S165 was excluded later. The author worksheet covers the changes to S050 and S117 and nine items for S167.
-coverage,form_9_author_check,65,233,27.9,
-coverage,original,133,233,57.1,
-coverage,additional,100,233,42.9,
-coverage,original_grounding_flagged_at_baseline,22,133,16.5,
-coverage,related_papers,17,233,7.3,
-coverage,distinct_related_families,7,,,Count of named families in papers.csv.
 coverage,primary_human_design,116,233,49.8,
 outcome,technical_output,150,233,64.4,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
 outcome,perceptions_usability,98,233,42.1,"Overlapping paper categories. human_learning indicates a reported assessment, regardless of benefit."
@@ -568,98 +554,6 @@ technical_tests:competency_outcome,representation,2,75,2.7,
 technical_tests:competency_outcome,output,24,75,32.0,
 technical_tests:competency_outcome,fidelity,0,75,0.0,
 technical_tests:competency_outcome,comparison,3,75,4.0,
-sensitivity:excluding_explicit_preprints,papers,135,233,57.9,
-sensitivity:excluding_explicit_preprints,technical,83,135,61.5,
-sensitivity:excluding_explicit_preprints,operational,75,83,90.4,
-sensitivity:excluding_explicit_preprints,direct,46,75,61.3,
-sensitivity:excluding_explicit_preprints,component_comparison,9,75,12.0,
-sensitivity:excluding_explicit_preprints,multiple,41,83,49.4,
-sensitivity:excluding_explicit_preprints,multiple:all,2,41,4.9,
-sensitivity:excluding_explicit_preprints,multiple:partial,26,41,63.4,
-sensitivity:excluding_explicit_preprints,multiple:none,13,41,31.7,
-sensitivity:excluding_explicit_preprints,multiple:component_comparison,8,41,19.5,
-sensitivity:excluding_explicit_preprints,retrieval_and_graph:paper_ids,16,83,19.3,
-sensitivity:excluding_explicit_preprints,retrieval_and_graph:retrieval_test,4,16,25.0,
-sensitivity:excluding_explicit_preprints,retrieval_and_graph:graph_test,5,16,31.2,
-sensitivity:excluding_explicit_preprints,retrieval_and_graph:both_tested,1,16,6.2,
-sensitivity:excluding_explicit_preprints,retrieval_and_graph:neither_tested,8,16,50.0,
-sensitivity:excluding_explicit_preprints,document_retrieval:operational,53,83,63.9,
-sensitivity:excluding_explicit_preprints,document_retrieval:this_type,18,53,34.0,
-sensitivity:excluding_explicit_preprints,document_retrieval:only_other_types,12,53,22.6,
-sensitivity:excluding_explicit_preprints,document_retrieval:no_type,23,53,43.4,
-sensitivity:excluding_explicit_preprints,knowledge_graph:operational,18,83,21.7,
-sensitivity:excluding_explicit_preprints,knowledge_graph:this_type,7,18,38.9,
-sensitivity:excluding_explicit_preprints,knowledge_graph:only_other_types,4,18,22.2,
-sensitivity:excluding_explicit_preprints,knowledge_graph:no_type,7,18,38.9,
-sensitivity:excluding_explicit_preprints,ontology_semantic_web:operational,8,83,9.6,
-sensitivity:excluding_explicit_preprints,ontology_semantic_web:this_type,0,8,0.0,
-sensitivity:excluding_explicit_preprints,ontology_semantic_web:only_other_types,6,8,75.0,
-sensitivity:excluding_explicit_preprints,ontology_semantic_web:no_type,2,8,25.0,
-sensitivity:excluding_explicit_preprints,learner_model:operational,31,83,37.3,
-sensitivity:excluding_explicit_preprints,learner_model:this_type,8,31,25.8,
-sensitivity:excluding_explicit_preprints,learner_model:only_other_types,13,31,41.9,
-sensitivity:excluding_explicit_preprints,learner_model:no_type,10,31,32.3,
-sensitivity:excluding_explicit_preprints,competency_outcome:operational,41,83,49.4,
-sensitivity:excluding_explicit_preprints,competency_outcome:this_type,18,41,43.9,
-sensitivity:excluding_explicit_preprints,competency_outcome:only_other_types,9,41,22.0,
-sensitivity:excluding_explicit_preprints,competency_outcome:no_type,14,41,34.1,
-sensitivity:excluding_explicit_preprints,pairs:none,100,151,66.2,Technical paper-mechanism pairs.
-sensitivity:excluding_explicit_preprints,papers:none,55,75,73.3,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_explicit_preprints,pairs:representation,14,151,9.3,Technical paper-mechanism pairs.
-sensitivity:excluding_explicit_preprints,papers:representation,13,75,17.3,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_explicit_preprints,pairs:output,24,151,15.9,Technical paper-mechanism pairs.
-sensitivity:excluding_explicit_preprints,papers:output,23,75,30.7,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_explicit_preprints,pairs:fidelity,4,151,2.6,Technical paper-mechanism pairs.
-sensitivity:excluding_explicit_preprints,papers:fidelity,4,75,5.3,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_explicit_preprints,pairs:comparison,9,151,6.0,Technical paper-mechanism pairs.
-sensitivity:excluding_explicit_preprints,papers:comparison,9,75,12.0,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_explicit_preprints,pairs:all_direct,51,151,33.8,Technical paper-mechanism pairs.
-sensitivity:excluding_flagged_source_copies,papers,117,233,50.2,
-sensitivity:excluding_flagged_source_copies,technical,70,117,59.8,
-sensitivity:excluding_flagged_source_copies,operational,64,70,91.4,
-sensitivity:excluding_flagged_source_copies,direct,39,64,60.9,
-sensitivity:excluding_flagged_source_copies,component_comparison,8,64,12.5,
-sensitivity:excluding_flagged_source_copies,multiple,37,70,52.9,
-sensitivity:excluding_flagged_source_copies,multiple:all,2,37,5.4,
-sensitivity:excluding_flagged_source_copies,multiple:partial,22,37,59.5,
-sensitivity:excluding_flagged_source_copies,multiple:none,13,37,35.1,
-sensitivity:excluding_flagged_source_copies,multiple:component_comparison,7,37,18.9,
-sensitivity:excluding_flagged_source_copies,retrieval_and_graph:paper_ids,15,70,21.4,
-sensitivity:excluding_flagged_source_copies,retrieval_and_graph:retrieval_test,3,15,20.0,
-sensitivity:excluding_flagged_source_copies,retrieval_and_graph:graph_test,5,15,33.3,
-sensitivity:excluding_flagged_source_copies,retrieval_and_graph:both_tested,1,15,6.7,
-sensitivity:excluding_flagged_source_copies,retrieval_and_graph:neither_tested,8,15,53.3,
-sensitivity:excluding_flagged_source_copies,document_retrieval:operational,48,70,68.6,
-sensitivity:excluding_flagged_source_copies,document_retrieval:this_type,17,48,35.4,
-sensitivity:excluding_flagged_source_copies,document_retrieval:only_other_types,10,48,20.8,
-sensitivity:excluding_flagged_source_copies,document_retrieval:no_type,21,48,43.8,
-sensitivity:excluding_flagged_source_copies,knowledge_graph:operational,16,70,22.9,
-sensitivity:excluding_flagged_source_copies,knowledge_graph:this_type,6,16,37.5,
-sensitivity:excluding_flagged_source_copies,knowledge_graph:only_other_types,3,16,18.8,
-sensitivity:excluding_flagged_source_copies,knowledge_graph:no_type,7,16,43.8,
-sensitivity:excluding_flagged_source_copies,ontology_semantic_web:operational,8,70,11.4,
-sensitivity:excluding_flagged_source_copies,ontology_semantic_web:this_type,0,8,0.0,
-sensitivity:excluding_flagged_source_copies,ontology_semantic_web:only_other_types,6,8,75.0,
-sensitivity:excluding_flagged_source_copies,ontology_semantic_web:no_type,2,8,25.0,
-sensitivity:excluding_flagged_source_copies,learner_model:operational,26,70,37.1,
-sensitivity:excluding_flagged_source_copies,learner_model:this_type,6,26,23.1,
-sensitivity:excluding_flagged_source_copies,learner_model:only_other_types,11,26,42.3,
-sensitivity:excluding_flagged_source_copies,learner_model:no_type,9,26,34.6,
-sensitivity:excluding_flagged_source_copies,competency_outcome:operational,35,70,50.0,
-sensitivity:excluding_flagged_source_copies,competency_outcome:this_type,14,35,40.0,
-sensitivity:excluding_flagged_source_copies,competency_outcome:only_other_types,8,35,22.9,
-sensitivity:excluding_flagged_source_copies,competency_outcome:no_type,13,35,37.1,
-sensitivity:excluding_flagged_source_copies,pairs:none,90,133,67.7,Technical paper-mechanism pairs.
-sensitivity:excluding_flagged_source_copies,papers:none,47,64,73.4,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_flagged_source_copies,pairs:representation,11,133,8.3,Technical paper-mechanism pairs.
-sensitivity:excluding_flagged_source_copies,papers:representation,10,64,15.6,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_flagged_source_copies,pairs:output,20,133,15.0,Technical paper-mechanism pairs.
-sensitivity:excluding_flagged_source_copies,papers:output,19,64,29.7,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_flagged_source_copies,pairs:fidelity,4,133,3.0,Technical paper-mechanism pairs.
-sensitivity:excluding_flagged_source_copies,papers:fidelity,4,64,6.2,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_flagged_source_copies,pairs:comparison,8,133,6.0,Technical paper-mechanism pairs.
-sensitivity:excluding_flagged_source_copies,papers:comparison,8,64,12.5,Papers with at least one such pair. Test types overlap.
-sensitivity:excluding_flagged_source_copies,pairs:all_direct,43,133,32.3,Technical paper-mechanism pairs.
 sensitivity:without_uncertain_mechanisms,papers,173,233,74.2,
 sensitivity:without_uncertain_mechanisms,technical,118,173,68.2,
 sensitivity:without_uncertain_mechanisms,operational,109,118,92.4,
@@ -706,190 +600,98 @@ sensitivity:without_uncertain_mechanisms,papers:fidelity,4,109,3.7,Papers with a
 sensitivity:without_uncertain_mechanisms,pairs:comparison,30,221,13.6,Technical paper-mechanism pairs.
 sensitivity:without_uncertain_mechanisms,papers:comparison,26,109,23.9,Papers with at least one such pair. Test types overlap.
 sensitivity:without_uncertain_mechanisms,pairs:all_direct,80,221,36.2,Technical paper-mechanism pairs.
-sensitivity:one_paper_per_family,papers,158,233,67.8,
-sensitivity:one_paper_per_family,technical,104,158,65.8,
-sensitivity:one_paper_per_family,operational,93,104,89.4,
-sensitivity:one_paper_per_family,direct,58,93,62.4,
-sensitivity:one_paper_per_family,component_comparison,17,93,18.3,
-sensitivity:one_paper_per_family,multiple,51,104,49.0,
-sensitivity:one_paper_per_family,multiple:all,2,51,3.9,
-sensitivity:one_paper_per_family,multiple:partial,33,51,64.7,
-sensitivity:one_paper_per_family,multiple:none,16,51,31.4,
-sensitivity:one_paper_per_family,multiple:component_comparison,13,51,25.5,
-sensitivity:one_paper_per_family,retrieval_and_graph:paper_ids,20,104,19.2,
-sensitivity:one_paper_per_family,retrieval_and_graph:retrieval_test,4,20,20.0,
-sensitivity:one_paper_per_family,retrieval_and_graph:graph_test,7,20,35.0,
-sensitivity:one_paper_per_family,retrieval_and_graph:both_tested,1,20,5.0,
-sensitivity:one_paper_per_family,retrieval_and_graph:neither_tested,10,20,50.0,
-sensitivity:one_paper_per_family,document_retrieval:operational,62,104,59.6,
-sensitivity:one_paper_per_family,document_retrieval:this_type,19,62,30.6,
-sensitivity:one_paper_per_family,document_retrieval:only_other_types,17,62,27.4,
-sensitivity:one_paper_per_family,document_retrieval:no_type,26,62,41.9,
-sensitivity:one_paper_per_family,knowledge_graph:operational,24,104,23.1,
-sensitivity:one_paper_per_family,knowledge_graph:this_type,10,24,41.7,
-sensitivity:one_paper_per_family,knowledge_graph:only_other_types,6,24,25.0,
-sensitivity:one_paper_per_family,knowledge_graph:no_type,8,24,33.3,
-sensitivity:one_paper_per_family,ontology_semantic_web:operational,8,104,7.7,
-sensitivity:one_paper_per_family,ontology_semantic_web:this_type,0,8,0.0,
-sensitivity:one_paper_per_family,ontology_semantic_web:only_other_types,6,8,75.0,
-sensitivity:one_paper_per_family,ontology_semantic_web:no_type,2,8,25.0,
-sensitivity:one_paper_per_family,learner_model:operational,39,104,37.5,
-sensitivity:one_paper_per_family,learner_model:this_type,12,39,30.8,
-sensitivity:one_paper_per_family,learner_model:only_other_types,15,39,38.5,
-sensitivity:one_paper_per_family,learner_model:no_type,12,39,30.8,
-sensitivity:one_paper_per_family,competency_outcome:operational,51,104,49.0,
-sensitivity:one_paper_per_family,competency_outcome:this_type,22,51,43.1,
-sensitivity:one_paper_per_family,competency_outcome:only_other_types,12,51,23.5,
-sensitivity:one_paper_per_family,competency_outcome:no_type,17,51,33.3,
-sensitivity:one_paper_per_family,pairs:none,121,184,65.8,Technical paper-mechanism pairs.
-sensitivity:one_paper_per_family,papers:none,68,93,73.1,Papers with at least one such pair. Test types overlap.
-sensitivity:one_paper_per_family,pairs:representation,15,184,8.2,Technical paper-mechanism pairs.
-sensitivity:one_paper_per_family,papers:representation,14,93,15.1,Papers with at least one such pair. Test types overlap.
-sensitivity:one_paper_per_family,pairs:output,28,184,15.2,Technical paper-mechanism pairs.
-sensitivity:one_paper_per_family,papers:output,27,93,29.0,Papers with at least one such pair. Test types overlap.
-sensitivity:one_paper_per_family,pairs:fidelity,3,184,1.6,Technical paper-mechanism pairs.
-sensitivity:one_paper_per_family,papers:fidelity,3,93,3.2,Papers with at least one such pair. Test types overlap.
-sensitivity:one_paper_per_family,pairs:comparison,17,184,9.2,Technical paper-mechanism pairs.
-sensitivity:one_paper_per_family,papers:comparison,17,93,18.3,Papers with at least one such pair. Test types overlap.
-sensitivity:one_paper_per_family,pairs:all_direct,63,184,34.2,Technical paper-mechanism pairs.
-sensitivity:original_papers,papers,133,233,57.1,
-sensitivity:original_papers,technical,82,133,61.7,
-sensitivity:original_papers,operational,71,82,86.6,
-sensitivity:original_papers,direct,39,71,54.9,
-sensitivity:original_papers,component_comparison,9,71,12.7,
-sensitivity:original_papers,multiple,36,82,43.9,
-sensitivity:original_papers,multiple:all,2,36,5.6,
-sensitivity:original_papers,multiple:partial,20,36,55.6,
-sensitivity:original_papers,multiple:none,14,36,38.9,
-sensitivity:original_papers,multiple:component_comparison,7,36,19.4,
-sensitivity:original_papers,retrieval_and_graph:paper_ids,14,82,17.1,
-sensitivity:original_papers,retrieval_and_graph:retrieval_test,2,14,14.3,
-sensitivity:original_papers,retrieval_and_graph:graph_test,3,14,21.4,
-sensitivity:original_papers,retrieval_and_graph:both_tested,0,14,0.0,
-sensitivity:original_papers,retrieval_and_graph:neither_tested,9,14,64.3,
-sensitivity:original_papers,document_retrieval:operational,38,82,46.3,
-sensitivity:original_papers,document_retrieval:this_type,8,38,21.1,
-sensitivity:original_papers,document_retrieval:only_other_types,10,38,26.3,
-sensitivity:original_papers,document_retrieval:no_type,20,38,52.6,
-sensitivity:original_papers,knowledge_graph:operational,18,82,22.0,
-sensitivity:original_papers,knowledge_graph:this_type,6,18,33.3,
-sensitivity:original_papers,knowledge_graph:only_other_types,5,18,27.8,
-sensitivity:original_papers,knowledge_graph:no_type,7,18,38.9,
-sensitivity:original_papers,ontology_semantic_web:operational,5,82,6.1,
-sensitivity:original_papers,ontology_semantic_web:this_type,0,5,0.0,
-sensitivity:original_papers,ontology_semantic_web:only_other_types,3,5,60.0,
-sensitivity:original_papers,ontology_semantic_web:no_type,2,5,40.0,
-sensitivity:original_papers,learner_model:operational,33,82,40.2,
-sensitivity:original_papers,learner_model:this_type,10,33,30.3,
-sensitivity:original_papers,learner_model:only_other_types,11,33,33.3,
-sensitivity:original_papers,learner_model:no_type,12,33,36.4,
-sensitivity:original_papers,competency_outcome:operational,43,82,52.4,
-sensitivity:original_papers,competency_outcome:this_type,19,43,44.2,
-sensitivity:original_papers,competency_outcome:only_other_types,7,43,16.3,
-sensitivity:original_papers,competency_outcome:no_type,17,43,39.5,
-sensitivity:original_papers,pairs:none,94,137,68.6,Technical paper-mechanism pairs.
-sensitivity:original_papers,papers:none,52,71,73.2,Papers with at least one such pair. Test types overlap.
-sensitivity:original_papers,pairs:representation,11,137,8.0,Technical paper-mechanism pairs.
-sensitivity:original_papers,papers:representation,10,71,14.1,Papers with at least one such pair. Test types overlap.
-sensitivity:original_papers,pairs:output,22,137,16.1,Technical paper-mechanism pairs.
-sensitivity:original_papers,papers:output,21,71,29.6,Papers with at least one such pair. Test types overlap.
-sensitivity:original_papers,pairs:fidelity,1,137,0.7,Technical paper-mechanism pairs.
-sensitivity:original_papers,papers:fidelity,1,71,1.4,Papers with at least one such pair. Test types overlap.
-sensitivity:original_papers,pairs:comparison,9,137,6.6,Technical paper-mechanism pairs.
-sensitivity:original_papers,papers:comparison,9,71,12.7,Papers with at least one such pair. Test types overlap.
-sensitivity:original_papers,pairs:all_direct,43,137,31.4,Technical paper-mechanism pairs.
-sensitivity:original_excluding_four_initial_queries,papers,129,233,55.4,
-sensitivity:original_excluding_four_initial_queries,technical,78,129,60.5,
-sensitivity:original_excluding_four_initial_queries,operational,67,78,85.9,
-sensitivity:original_excluding_four_initial_queries,direct,36,67,53.7,
-sensitivity:original_excluding_four_initial_queries,component_comparison,8,67,11.9,
-sensitivity:original_excluding_four_initial_queries,multiple,33,78,42.3,
-sensitivity:original_excluding_four_initial_queries,multiple:all,1,33,3.0,
-sensitivity:original_excluding_four_initial_queries,multiple:partial,19,33,57.6,
-sensitivity:original_excluding_four_initial_queries,multiple:none,13,33,39.4,
-sensitivity:original_excluding_four_initial_queries,multiple:component_comparison,6,33,18.2,
-sensitivity:original_excluding_four_initial_queries,retrieval_and_graph:paper_ids,13,78,16.7,
-sensitivity:original_excluding_four_initial_queries,retrieval_and_graph:retrieval_test,2,13,15.4,
-sensitivity:original_excluding_four_initial_queries,retrieval_and_graph:graph_test,3,13,23.1,
-sensitivity:original_excluding_four_initial_queries,retrieval_and_graph:both_tested,0,13,0.0,
-sensitivity:original_excluding_four_initial_queries,retrieval_and_graph:neither_tested,8,13,61.5,
-sensitivity:original_excluding_four_initial_queries,document_retrieval:operational,36,78,46.2,
-sensitivity:original_excluding_four_initial_queries,document_retrieval:this_type,7,36,19.4,
-sensitivity:original_excluding_four_initial_queries,document_retrieval:only_other_types,10,36,27.8,
-sensitivity:original_excluding_four_initial_queries,document_retrieval:no_type,19,36,52.8,
-sensitivity:original_excluding_four_initial_queries,knowledge_graph:operational,17,78,21.8,
-sensitivity:original_excluding_four_initial_queries,knowledge_graph:this_type,6,17,35.3,
-sensitivity:original_excluding_four_initial_queries,knowledge_graph:only_other_types,5,17,29.4,
-sensitivity:original_excluding_four_initial_queries,knowledge_graph:no_type,6,17,35.3,
-sensitivity:original_excluding_four_initial_queries,ontology_semantic_web:operational,5,78,6.4,
-sensitivity:original_excluding_four_initial_queries,ontology_semantic_web:this_type,0,5,0.0,
-sensitivity:original_excluding_four_initial_queries,ontology_semantic_web:only_other_types,3,5,60.0,
-sensitivity:original_excluding_four_initial_queries,ontology_semantic_web:no_type,2,5,40.0,
-sensitivity:original_excluding_four_initial_queries,learner_model:operational,32,78,41.0,
-sensitivity:original_excluding_four_initial_queries,learner_model:this_type,10,32,31.2,
-sensitivity:original_excluding_four_initial_queries,learner_model:only_other_types,10,32,31.2,
-sensitivity:original_excluding_four_initial_queries,learner_model:no_type,12,32,37.5,
-sensitivity:original_excluding_four_initial_queries,competency_outcome:operational,39,78,50.0,
-sensitivity:original_excluding_four_initial_queries,competency_outcome:this_type,16,39,41.0,
-sensitivity:original_excluding_four_initial_queries,competency_outcome:only_other_types,7,39,17.9,
-sensitivity:original_excluding_four_initial_queries,competency_outcome:no_type,16,39,41.0,
-sensitivity:original_excluding_four_initial_queries,pairs:none,90,129,69.8,Technical paper-mechanism pairs.
-sensitivity:original_excluding_four_initial_queries,papers:none,50,67,74.6,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_four_initial_queries,pairs:representation,11,129,8.5,Technical paper-mechanism pairs.
-sensitivity:original_excluding_four_initial_queries,papers:representation,10,67,14.9,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_four_initial_queries,pairs:output,19,129,14.7,Technical paper-mechanism pairs.
-sensitivity:original_excluding_four_initial_queries,papers:output,18,67,26.9,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_four_initial_queries,pairs:fidelity,1,129,0.8,Technical paper-mechanism pairs.
-sensitivity:original_excluding_four_initial_queries,papers:fidelity,1,67,1.5,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_four_initial_queries,pairs:comparison,8,129,6.2,Technical paper-mechanism pairs.
-sensitivity:original_excluding_four_initial_queries,papers:comparison,8,67,11.9,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_four_initial_queries,pairs:all_direct,39,129,30.2,Technical paper-mechanism pairs.
-sensitivity:original_excluding_22_flagged_at_baseline,papers,111,233,47.6,
-sensitivity:original_excluding_22_flagged_at_baseline,technical,61,111,55.0,
-sensitivity:original_excluding_22_flagged_at_baseline,operational,50,61,82.0,
-sensitivity:original_excluding_22_flagged_at_baseline,direct,23,50,46.0,
-sensitivity:original_excluding_22_flagged_at_baseline,component_comparison,5,50,10.0,
-sensitivity:original_excluding_22_flagged_at_baseline,multiple,22,61,36.1,
-sensitivity:original_excluding_22_flagged_at_baseline,multiple:all,1,22,4.5,
-sensitivity:original_excluding_22_flagged_at_baseline,multiple:partial,9,22,40.9,
-sensitivity:original_excluding_22_flagged_at_baseline,multiple:none,12,22,54.5,
-sensitivity:original_excluding_22_flagged_at_baseline,multiple:component_comparison,3,22,13.6,
-sensitivity:original_excluding_22_flagged_at_baseline,retrieval_and_graph:paper_ids,8,61,13.1,
-sensitivity:original_excluding_22_flagged_at_baseline,retrieval_and_graph:retrieval_test,0,8,0.0,
-sensitivity:original_excluding_22_flagged_at_baseline,retrieval_and_graph:graph_test,2,8,25.0,
-sensitivity:original_excluding_22_flagged_at_baseline,retrieval_and_graph:both_tested,0,8,0.0,
-sensitivity:original_excluding_22_flagged_at_baseline,retrieval_and_graph:neither_tested,6,8,75.0,
-sensitivity:original_excluding_22_flagged_at_baseline,document_retrieval:operational,26,61,42.6,
-sensitivity:original_excluding_22_flagged_at_baseline,document_retrieval:this_type,2,26,7.7,
-sensitivity:original_excluding_22_flagged_at_baseline,document_retrieval:only_other_types,6,26,23.1,
-sensitivity:original_excluding_22_flagged_at_baseline,document_retrieval:no_type,18,26,69.2,
-sensitivity:original_excluding_22_flagged_at_baseline,knowledge_graph:operational,11,61,18.0,
-sensitivity:original_excluding_22_flagged_at_baseline,knowledge_graph:this_type,4,11,36.4,
-sensitivity:original_excluding_22_flagged_at_baseline,knowledge_graph:only_other_types,2,11,18.2,
-sensitivity:original_excluding_22_flagged_at_baseline,knowledge_graph:no_type,5,11,45.5,
-sensitivity:original_excluding_22_flagged_at_baseline,ontology_semantic_web:operational,4,61,6.6,
-sensitivity:original_excluding_22_flagged_at_baseline,ontology_semantic_web:this_type,0,4,0.0,
-sensitivity:original_excluding_22_flagged_at_baseline,ontology_semantic_web:only_other_types,2,4,50.0,
-sensitivity:original_excluding_22_flagged_at_baseline,ontology_semantic_web:no_type,2,4,50.0,
-sensitivity:original_excluding_22_flagged_at_baseline,learner_model:operational,20,61,32.8,
-sensitivity:original_excluding_22_flagged_at_baseline,learner_model:this_type,8,20,40.0,
-sensitivity:original_excluding_22_flagged_at_baseline,learner_model:only_other_types,3,20,15.0,
-sensitivity:original_excluding_22_flagged_at_baseline,learner_model:no_type,9,20,45.0,
-sensitivity:original_excluding_22_flagged_at_baseline,competency_outcome:operational,29,61,47.5,
-sensitivity:original_excluding_22_flagged_at_baseline,competency_outcome:this_type,10,29,34.5,
-sensitivity:original_excluding_22_flagged_at_baseline,competency_outcome:only_other_types,5,29,17.2,
-sensitivity:original_excluding_22_flagged_at_baseline,competency_outcome:no_type,14,29,48.3,
-sensitivity:original_excluding_22_flagged_at_baseline,pairs:none,66,90,73.3,Technical paper-mechanism pairs.
-sensitivity:original_excluding_22_flagged_at_baseline,papers:none,36,50,72.0,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_22_flagged_at_baseline,pairs:representation,9,90,10.0,Technical paper-mechanism pairs.
-sensitivity:original_excluding_22_flagged_at_baseline,papers:representation,8,50,16.0,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_22_flagged_at_baseline,pairs:output,9,90,10.0,Technical paper-mechanism pairs.
-sensitivity:original_excluding_22_flagged_at_baseline,papers:output,9,50,18.0,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_22_flagged_at_baseline,pairs:fidelity,1,90,1.1,Technical paper-mechanism pairs.
-sensitivity:original_excluding_22_flagged_at_baseline,papers:fidelity,1,50,2.0,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_22_flagged_at_baseline,pairs:comparison,5,90,5.6,Technical paper-mechanism pairs.
-sensitivity:original_excluding_22_flagged_at_baseline,papers:comparison,5,50,10.0,Papers with at least one such pair. Test types overlap.
-sensitivity:original_excluding_22_flagged_at_baseline,pairs:all_direct,24,90,26.7,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers,209,233,89.7,
+sensitivity:excluding_targeted_routes,technical,129,209,61.7,
+sensitivity:excluding_targeted_routes,operational,113,129,87.6,
+sensitivity:excluding_targeted_routes,direct,68,113,60.2,
+sensitivity:excluding_targeted_routes,component_comparison,21,113,18.6,
+sensitivity:excluding_targeted_routes,multiple,62,129,48.1,
+sensitivity:excluding_targeted_routes,multiple:all,6,62,9.7,
+sensitivity:excluding_targeted_routes,multiple:partial,34,62,54.8,
+sensitivity:excluding_targeted_routes,multiple:none,22,62,35.5,
+sensitivity:excluding_targeted_routes,multiple:component_comparison,13,62,21.0,
+sensitivity:excluding_targeted_routes,retrieval_and_graph:paper_ids,23,129,17.8,
+sensitivity:excluding_targeted_routes,retrieval_and_graph:retrieval_test,6,23,26.1,
+sensitivity:excluding_targeted_routes,retrieval_and_graph:graph_test,6,23,26.1,
+sensitivity:excluding_targeted_routes,retrieval_and_graph:both_tested,3,23,13.0,
+sensitivity:excluding_targeted_routes,retrieval_and_graph:neither_tested,14,23,60.9,
+sensitivity:excluding_targeted_routes,document_retrieval:operational,60,129,46.5,
+sensitivity:excluding_targeted_routes,document_retrieval:this_type,19,60,31.7,
+sensitivity:excluding_targeted_routes,document_retrieval:only_other_types,15,60,25.0,
+sensitivity:excluding_targeted_routes,document_retrieval:no_type,26,60,43.3,
+sensitivity:excluding_targeted_routes,knowledge_graph:operational,27,129,20.9,
+sensitivity:excluding_targeted_routes,knowledge_graph:this_type,9,27,33.3,
+sensitivity:excluding_targeted_routes,knowledge_graph:only_other_types,8,27,29.6,
+sensitivity:excluding_targeted_routes,knowledge_graph:no_type,10,27,37.0,
+sensitivity:excluding_targeted_routes,ontology_semantic_web:operational,5,129,3.9,
+sensitivity:excluding_targeted_routes,ontology_semantic_web:this_type,0,5,0.0,
+sensitivity:excluding_targeted_routes,ontology_semantic_web:only_other_types,3,5,60.0,
+sensitivity:excluding_targeted_routes,ontology_semantic_web:no_type,2,5,40.0,
+sensitivity:excluding_targeted_routes,learner_model:operational,64,129,49.6,
+sensitivity:excluding_targeted_routes,learner_model:this_type,24,64,37.5,
+sensitivity:excluding_targeted_routes,learner_model:only_other_types,18,64,28.1,
+sensitivity:excluding_targeted_routes,learner_model:no_type,22,64,34.4,
+sensitivity:excluding_targeted_routes,competency_outcome:operational,68,129,52.7,
+sensitivity:excluding_targeted_routes,competency_outcome:this_type,27,68,39.7,
+sensitivity:excluding_targeted_routes,competency_outcome:only_other_types,15,68,22.1,
+sensitivity:excluding_targeted_routes,competency_outcome:no_type,26,68,38.2,
+sensitivity:excluding_targeted_routes,pairs:none,145,224,64.7,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:none,79,113,69.9,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:representation,19,224,8.5,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:representation,18,113,15.9,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:output,32,224,14.3,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:output,30,113,26.5,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:fidelity,2,224,0.9,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:fidelity,2,113,1.8,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:comparison,26,224,11.6,Technical paper-mechanism pairs.
+sensitivity:excluding_targeted_routes,papers:comparison,21,113,18.6,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_targeted_routes,pairs:all_direct,79,224,35.3,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers,204,233,87.6,
+sensitivity:excluding_two_screening_groups,technical,132,204,64.7,
+sensitivity:excluding_two_screening_groups,operational,118,132,89.4,
+sensitivity:excluding_two_screening_groups,direct,69,118,58.5,
+sensitivity:excluding_two_screening_groups,component_comparison,23,118,19.5,
+sensitivity:excluding_two_screening_groups,multiple,64,132,48.5,
+sensitivity:excluding_two_screening_groups,multiple:all,3,64,4.7,
+sensitivity:excluding_two_screening_groups,multiple:partial,38,64,59.4,
+sensitivity:excluding_two_screening_groups,multiple:none,23,64,35.9,
+sensitivity:excluding_two_screening_groups,multiple:component_comparison,15,64,23.4,
+sensitivity:excluding_two_screening_groups,retrieval_and_graph:paper_ids,24,132,18.2,
+sensitivity:excluding_two_screening_groups,retrieval_and_graph:retrieval_test,5,24,20.8,
+sensitivity:excluding_two_screening_groups,retrieval_and_graph:graph_test,8,24,33.3,
+sensitivity:excluding_two_screening_groups,retrieval_and_graph:both_tested,2,24,8.3,
+sensitivity:excluding_two_screening_groups,retrieval_and_graph:neither_tested,13,24,54.2,
+sensitivity:excluding_two_screening_groups,document_retrieval:operational,73,132,55.3,
+sensitivity:excluding_two_screening_groups,document_retrieval:this_type,23,73,31.5,
+sensitivity:excluding_two_screening_groups,document_retrieval:only_other_types,19,73,26.0,
+sensitivity:excluding_two_screening_groups,document_retrieval:no_type,31,73,42.5,
+sensitivity:excluding_two_screening_groups,knowledge_graph:operational,28,132,21.2,
+sensitivity:excluding_two_screening_groups,knowledge_graph:this_type,11,28,39.3,
+sensitivity:excluding_two_screening_groups,knowledge_graph:only_other_types,7,28,25.0,
+sensitivity:excluding_two_screening_groups,knowledge_graph:no_type,10,28,35.7,
+sensitivity:excluding_two_screening_groups,ontology_semantic_web:operational,8,132,6.1,
+sensitivity:excluding_two_screening_groups,ontology_semantic_web:this_type,0,8,0.0,
+sensitivity:excluding_two_screening_groups,ontology_semantic_web:only_other_types,6,8,75.0,
+sensitivity:excluding_two_screening_groups,ontology_semantic_web:no_type,2,8,25.0,
+sensitivity:excluding_two_screening_groups,learner_model:operational,56,132,42.4,
+sensitivity:excluding_two_screening_groups,learner_model:this_type,19,56,33.9,
+sensitivity:excluding_two_screening_groups,learner_model:only_other_types,17,56,30.4,
+sensitivity:excluding_two_screening_groups,learner_model:no_type,20,56,35.7,
+sensitivity:excluding_two_screening_groups,competency_outcome:operational,66,132,50.0,
+sensitivity:excluding_two_screening_groups,competency_outcome:this_type,23,66,34.8,
+sensitivity:excluding_two_screening_groups,competency_outcome:only_other_types,16,66,24.2,
+sensitivity:excluding_two_screening_groups,competency_outcome:no_type,27,66,40.9,
+sensitivity:excluding_two_screening_groups,pairs:none,155,231,67.1,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:none,87,118,73.7,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:representation,18,231,7.8,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:representation,17,118,14.4,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:output,30,231,13.0,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:output,29,118,24.6,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:fidelity,4,231,1.7,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:fidelity,4,118,3.4,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:comparison,24,231,10.4,Technical paper-mechanism pairs.
+sensitivity:excluding_two_screening_groups,papers:comparison,23,118,19.5,Papers with at least one such pair. Test types overlap.
+sensitivity:excluding_two_screening_groups,pairs:all_direct,76,231,32.9,Technical paper-mechanism pairs.
 technical_by_purpose:instruction,papers,190,233,81.5,
 technical_by_purpose:instruction,technical,111,190,58.4,
 technical_by_purpose:instruction,operational,102,111,91.9,

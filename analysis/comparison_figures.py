@@ -3,7 +3,7 @@ from collections import Counter
 
 from reportlab.pdfbase import pdfmetrics
 
-from dataset import FEATURES, Survey, read_csv
+from dataset import FEATURES
 
 
 FEATURE_LABELS = {
@@ -17,9 +17,9 @@ FEATURE_LABELS = {
 }
 STATUS = ("implemented_as_reported", "mixed_prototype_and_proposal", "proposed", "unclear")
 SAMPLES = (
-    ("full", "Full survey"),
-    ("excluding_targeted_routes", "Without targeted\nadditions"),
-    ("sensitivity_204", "Omit two\nscreening groups"),
+    (None, "Full survey"),
+    ("omit_targeted", "Without targeted\nadditions"),
+    ("omit_two_groups", "Omit two\nscreening groups"),
 )
 INK, MUTED = "#202326", "#43474B"
 RULE, GRID, WHITE = "#777B7E", "#DADCDD", "#FFFFFF"
@@ -44,30 +44,23 @@ def _feature_rows(d):
     return sorted(rows, key=lambda row: -row[1])
 
 
-def _coverage_rows(d, data):
-    """Check Appendix B totals against distinct paper-level grounding sets."""
-    records = read_csv(data / "expanded_papers.csv")
-    omitted = {r["report_id"] for r in read_csv(data.parent / "methodology" / "selection_records.csv")
-               if r["disposition"] == "included" and r["selection_route"] in {"title_recheck", "openalex"}}
-    samples = {
-        "full": d.ids,
-        "excluding_targeted_routes": d.ids - omitted,
-        "sensitivity_204": {r["record"] for r in records if r["group"] not in {"metadata", "targeted"}},
-    }
-    reference = {r["sample"]: r for r in read_csv(data / "expanded_counts.csv")}
+def _coverage_rows(d):
+    """Apply each Appendix B exclusion flag separately to the same survey."""
     rows = []
-    for key, label in SAMPLES:
-        ids = samples[key]
+    for omit, label in SAMPLES:
+        ids = d.ids
+        if omit is not None:
+            if any(row[omit] not in {"yes", "no"} for row in d.papers.values()):
+                raise ValueError(f"Check {omit} in survey_coding.csv")
+            ids = {sid for sid, row in d.papers.items() if row[omit] == "no"}
         counts = [0, 0, 0]
         for sid in ids & d.technical:
             active = {k for k, members in d.operational.items() if sid in members}
             if len(active) >= 2:
                 tested = {k for k, members in d.direct.items() if sid in members}
                 counts[0 if not tested else 2 if tested == active else 1] += 1
-        expected = tuple(int(reference[key][k]) for k in
-                         ("papers", "multi", "none_anywhere", "partial_anywhere", "complete_anywhere"))
-        if (len(ids), sum(counts), *counts) != expected:
-            raise ValueError(f"Check paper counts and direct tests for {key}.")
+        if not 0 < sum(counts) <= len(ids):
+            raise ValueError(f"Check multiple active mechanisms for {label}.")
         rows.append((label, len(ids), sum(counts), tuple(counts)))
     return rows
 
@@ -137,8 +130,8 @@ def _feature_figure(d, chart):
     return g.finish()
 
 
-def _coverage_figure(d, chart, data):
-    rows = _coverage_rows(d, data)
+def _coverage_figure(d, chart):
+    rows = _coverage_rows(d)
     top, step = 47, 25
     end = top + len(rows) * step
     g = chart(end + 1, "Direct tests of grounding mechanisms by sample")
@@ -170,10 +163,9 @@ def _coverage_figure(d, chart, data):
     return g.finish()
 
 
-def comparison_figures(data, Chart):
+def comparison_figures(d, Chart):
     """Return vector PDFs at the same text width as the other survey figures."""
-    d = Survey(data, full=True)
     return {
         "Figure_3_architectural_features.pdf": _feature_figure(d, Chart),
-        "Figure_9_direct_test_coverage.pdf": _coverage_figure(d, Chart, data),
+        "Figure_9_direct_test_coverage.pdf": _coverage_figure(d, Chart),
     }

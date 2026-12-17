@@ -1,15 +1,42 @@
-"""Reproduce the 233-paper analytical tables from the two sets of source coding."""
+"""Calculate the analytical summaries from a single table of included papers."""
 import argparse
 from collections import Counter
-from dataset import DATA, FEATURES, MECHANISMS, Survey, indexed, read_csv, write_csv
+from dataset import DATA, MECHANISMS, Survey, read_csv, write_csv
+
+
+cats = dict(zip("RGOLC", MECHANISMS))
+
+
+def as_set(value):
+    return set(value.split('|')) - {'-'}
+
+
+def summary(name,rr):
+    m=[z for z in rr if len(as_set(z['active']))>=2 and z['technical']=='yes']
+    c=[z for z in m if z['common']=='yes']
+    l=[z for z in rr if z['learner']=='yes']
+    return dict(sample=name,papers=len(rr),**{k:sum(k in as_set(z['active']) for z in rr) for k in cats},
+        active=sum(z['active']!='-' for z in rr),tested=sum(z['tested']!='-' for z in rr),
+        technical=sum(z['technical']=='yes' for z in rr),multi=len(m),
+        none_anywhere=sum(z['tested']=='-' for z in m),
+        partial_anywhere=sum(z['tested']!='-' and as_set(z['active'])!=as_set(z['tested']) for z in m),
+        complete_anywhere=sum(as_set(z['active'])==as_set(z['tested']) for z in m),
+        decision=len(c),anywhere=sum(z['tested']!='-' for z in c),on_decision=sum(z['action_tests']!='-' for z in c),
+        complete_decision=sum(as_set(z['action_tests'])==as_set(z['active']) for z in c),
+        varied=sum(z['action_comparisons']!='-' for z in c),
+        learner_input=sum('L' in z['active'] for z in c),learner_change=sum('L' in z['action_comparisons'] for z in c),
+        scores=len(l),decision_and_scores=sum(z['learner']=='yes' for z in c),
+        decision_test_and_scores=sum(z['learner']=='yes' and z['action_tests']!='-' for z in c),
+        active_scores=sum(z['active']!='-' for z in l),delayed=sum(z['delayed']=='yes' for z in l),
+        component=sum(z['learner_comparison'] in ('narrow','module') for z in l),
+        single=sum(z['learner_comparison']=='narrow' for z in l),policy=sum(z['learner_comparison']!='none' for z in l))
 
 
 def checked_tables(folder):
-    d = Survey(folder, full=True)
-    records = indexed(read_csv(folder / 'expanded_papers.csv'), 'survey', 'record', d.ids)
-    rows, tests = [], []
+    d = Survey(folder)
+    records = d.papers
+    tests = []
     for i, paper in sorted(records.items()):
-        r, a = d.review[i], d.context[i]
         for col, levels in [('active', (4, 5)), ('tested', (5,))]:
             mask = {c for c, m in zip('RGOLC', MECHANISMS) if d.levels[i][m] in levels}
             if mask != set(paper[col].split('|')) - {'-'}:
@@ -19,21 +46,6 @@ def checked_tables(folder):
                 raise ValueError(f'{i} has conflicting {col} labels')
         if not d.purposes[i]['purpose_groups']:
             raise ValueError('Missing purpose for ' + i)
-        fields = (*FEATURES, 'learner_state_origin', 'facing', 'educational_level', 'assessment_setting')
-        row = dict(study_id=i, citation=paper['citation'], title=paper['title'],
-                   citation_year=paper['citation_year'], doi=d.papers[i]['doi'],
-                   implementation_status=a['implementation_status'],
-                   **{k: a[k]['value'] for k in fields},
-                   purpose_groups='|'.join(d.purposes[i]['purpose_groups']),
-                   design=r['design'], outcomes='|'.join(r['outcome_type']),
-                   criterion_type=d.audit[i]['criterion_type'],
-                   **{f'level_{m}': ('U' if d.levels[i][m] is None else d.levels[i][m])
-                      for m in MECHANISMS},
-                   **{k: paper[k] for k in ('technical', 'active', 'tested', 'common', 'action_tests',
-                                             'action_comparisons', 'learner', 'delayed', 'learner_comparison')},
-                   source_location=a['source_pages_checked'], assessment_finding=r['assessment_findings'],
-                   findings=r['outcomes_and_findings'])
-        rows.append(row)
         for c, m in zip('RGOLC', MECHANISMS):
             if i not in d.technical or i not in d.operational[m]:
                 continue
@@ -77,20 +89,32 @@ def checked_tables(folder):
     coverage('component_comparison', multi, {'comparison'})
     coverage('omit_uncertain_grounding', {s for s in multi if None not in d.levels[s].values()}, all_types)
     coverage('merge_graph_and_ontology', multi, all_types, True)
-    headline = next(r for r in read_csv(folder / 'expanded_counts.csv') if r['sample'] == 'full')
+    totals, inputs = [], []
+    for name, ids in d.samples().items():
+        if name == 'without_uncertain_mechanisms':
+            continue
+        label = 'full' if name == 'overall' else name
+        sample = [records[s] for s in ids]
+        totals.append(summary(label, sample))
+        shared = [r for r in sample if r['common'] == 'yes']
+        for k, m in cats.items():
+            inputs.append(dict(sample=label, mechanism=m, **{
+                f: sum(k in r[f] for r in shared)
+                for f in ('active', 'tested', 'action_tests', 'action_comparisons')}))
+    headline = totals[0]
     for field in ('none', 'some', 'all'):
         key = dict(none='none_anywhere', some='partial_anywhere', all='complete_anywhere')[field]
         if sensitivity[0][field] != int(headline[key]):
             raise ValueError(f'Check the {field} coverage count')
     if sum(r['tested'] for r in architecture) != int(headline['on_decision']):
         raise ValueError('Check the decision linkage')
-    fields = ('outcome_id', 'study_id', 'outcome_family', 'condition', 'result_reported',
-              'ai_availability', 'scoring_agent', 'timing_category', 'transfer_administration',
-              'transfer_result_reported', 'source_pdf_pages', 'finding_paraphrase', 'interpretation_note')
-    assessments = [{k: row.get(k, '') for k in fields}
-                   for row in sorted(d.conditions, key=lambda x: x['outcome_id'])]
-    return {'survey_coding': rows, 'survey_assessments': assessments,
-            'survey_coverage': sensitivity, 'survey_architecture': architecture, 'survey_tests': tests}
+    expected = {(r['study_id'], r['mechanism']): r for r in tests}
+    for record in read_csv(folder / 'survey_tests.csv'):
+        key = (record['study_id'], record['mechanism'])
+        if any(record[k] != str(v) for k, v in expected[key].items()):
+            raise ValueError(f'Check the technical evidence for {key}')
+    return {'survey_counts': totals, 'survey_inputs': inputs, 'survey_coverage': sensitivity,
+            'survey_architecture': architecture}
 
 
 def verify(folder=DATA, write=False):

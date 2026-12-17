@@ -5,7 +5,7 @@ import csv
 from itertools import combinations
 from pathlib import Path
 from dataset import DATA, HERE, FEATURES, MECHANISMS, OUTCOMES, PURPOSES, Survey, read_csv, write_csv
-from network import network
+from network import network, THRESHOLD
 
 ARCH = (
     "Dialogue", "Retrieval feature", "Structured knowledge", "Learner or task state",
@@ -28,9 +28,6 @@ E_DESC = (
     "Knowledge or skill assessment with a reported result, including assisted work and null results",
     "Teacher workflow",
 )
-
-THRESHOLD = 5
-
 
 def write_table(path, rows):
     with path.open("w", encoding="utf-8", newline="") as stream:
@@ -143,6 +140,6 @@ if __name__ == "__main__":
     arg.add_argument("--data",type=Path,default=DATA)
     arg.add_argument("--output",type=Path,default=Path("vosviewer"))
     args=arg.parse_args()
-    survey=Survey(args.data, full=True)
+    survey=Survey(args.data)
     build(survey,args.output/"architecture","age")
     build(survey,args.output/"purpose","pge")

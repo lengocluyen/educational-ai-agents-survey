@@ -1,6 +1,0 @@
-report_id,candidate_id,source_sha256,pages,evidence_record,evidence,reason
-XH001,R00159,a22766c71edcf0813aab4a456f733399669fd23738e7fee1174711df42e2d10c,28,final_corpus_n146.csv,Full-text extraction of 95809 characters.,Biomedical question answering without an educational application.
-XH002,R00193,e4a34cef56aee85dcc68c81a63a2bc71a0ff43618c4b30f90975c68a7973afe4,8,final_corpus_n146.csv,Full-text extraction of 34235 characters.,Research automation without an educational application.
-XH003,R00325,9332367485d7f50ea945ec3c9f197e66f1d5d076cb6b836983b021869c3f22fc,19,final_corpus_n146.csv,Full-text extraction of 83026 characters.,Review of AI evaluators without an application to educational work.
-XH004,R00233,d583cfcd2ba362a4a13280b5a1a46f5a0841676bad4acba8640b530a9b0080be,20,final_corpus_n146.csv,Full-text extraction of 17906 characters.,Full text was outside the English-language eligibility criterion.
-XH012,R00364,d9d5a3e658bbae9a4ef81ecac6c16577345cee5723d162dde57639b1e6d6a1c4,9,out_of_scope_year_excluded.csv,"Publication year outside the survey window (2009, PDF metadata).",Outside the eligible publication period.

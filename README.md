@@ -2,35 +2,25 @@
 
 **Ngọc Luyện Lê · Marie-Hélène Abel · Bertrand Laforge**
 
-**Version 3.1.0**
+**Version 3.2.0**
 
-[Paper summaries](supplementary/paper_summaries.pdf) | [Figure 1](supplementary/Figure_1_selection.pdf) | [Paper-level codes](data/survey_coding.csv) | [Assessment conditions](data/survey_assessments.csv) | [Analysis code](analysis/README.md)
+[Paper summaries](supplementary/paper_summaries.pdf) | [Figure 1](supplementary/Figure_1_selection.pdf) | [Survey data](data/survey_coding.csv) | [Evidence](data/evidence.json) | [Analysis code](analysis/README.md)
 
-The [paper-level codes](data/survey_coding.csv) cover 233 papers published or posted from 1 January 2019 through 30 June 2026. All 233 contribute to the analyses of educational purpose, architecture, grounding and evaluation. The [five additional tutoring studies](methodology/external_cases.csv) form a separate comparison.
+The [survey dataset](data/survey_coding.csv) contains **233 papers** published or posted between 1 January 2019 and 30 June 2026. Each row describes one paper, its source, the educational purpose, the architecture, the grounding mechanisms and the evaluation. The five [instructional comparisons](methodology/external_cases.csv) are outside the survey.
 
-## Data for the survey
+Use `study_id` to link a paper to its evidence. The same identifiers appear in Online Resource 1. The identifiers have no analytical meaning.
 
-| Question | Data and interpretation |
+| Research material | Contents |
 | --- | --- |
-| How were papers selected? | [Figure 1 records](data/selection_flow.csv) and [search methods](methodology/search_strategy.md). The original collection contributed 213 papers, the OpenAlex searches 19 and a known-paper check one. |
-| How do agents use knowledge? | [Paper-level decisions](data/expanded_papers.csv), [architecture and coordination](data/survey_architecture.csv) and [decision rules](methodology/action_rules.md). |
-| What did the studies test? | [Technical tests](data/survey_tests.csv) cover 264 active paper and mechanism pairs. [Evaluation coverage](data/survey_coverage.csv) compares definitions of a test. The [sample counts](data/expanded_counts.csv) show the effects of omitting selected papers. |
-| How were learners assessed? | [Assessment conditions](data/survey_assessments.csv) distinguish the task, assistance, scoring and timing. Of 99 records, 96 report a result across 57 papers. |
-| What do the maps show? | The [AGE map](visualization/age/age_final_vosviewer.json) relates architecture, grounding and evaluation. The [companion map](visualization/pge/pge_final_vosviewer.json) replaces architecture with educational purpose. |
-
-Use the paper identifier to join files. The [coding guide](methodology/coding_guide.md) explains the classifications and nine assisted source checks. The [ninth check](data/author_coding_65.json) supplies detailed coding for 65 papers already included in the survey. The earlier records for the other 168 papers remain available for provenance. The [screening history](methodology/reassessment.md) explains the two sets of identifiers.
+| [Coding guide](methodology/coding_guide.md) and [decision rules](methodology/action_rules.md) | Definitions and examples for the Architecture–Grounding–Evaluation framework |
+| [Selection](methodology/search_strategy.md) and [report index](data/selection_flow.csv) | Eligibility criteria and the records behind Figure 1 |
+| [Evidence by paper](data/evidence.json) | Source notes for all 233 papers, including 74 decision traces, 63 appraisals and 15 teacher workflow accounts |
+| [Technical tests](data/survey_tests.csv) | 264 active paper and mechanism pairs across 134 technical papers |
+| [Assessment conditions](data/survey_assessments.csv) | 99 records, of which 96 describe results in 57 papers |
+| [Survey counts](data/survey_counts.csv) and [input-level results](data/survey_inputs.csv) | Main results and the two selection checks in Appendix B |
+| [Architecture](data/survey_architecture.csv) and [evaluation coverage](data/survey_coverage.csv) | Decision tests by coordination status and by evidence requirement |
+| [Architecture map](visualization/age/age_final_vosviewer.json) and [purpose map](visualization/pge/pge_final_vosviewer.json) | VOSviewer networks for the same 233 papers |
 
 ## Reproduction
 
-Run these checks from the directory containing this file with Python 3.9 or later.
-
-~~~sh
-python analysis/reconcile.py
-python analysis/extend_coding.py
-python analysis/survey_tables.py
-python analysis/reproduce_counts.py
-~~~
-
-The [analysis instructions](analysis/README.md) cover regeneration of the tables, figures and VOSviewer files and reproduction of the earlier checks.
-
-The [v3.0.0 release](https://github.com/lengocluyen/educational-ai-agents-survey/tree/v3.0.0) preserves the earlier coding and analyses.
+Run `python analysis/reproduce_counts.py` from the directory containing this file to verify the counts and network. The [analysis instructions](analysis/README.md) cover the figures, maps and sensitivity analyses.

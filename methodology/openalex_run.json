@@ -56,6 +56,5 @@
     "recovered": 1,
     "title_recheck": 2
   },
-  "verification_status": "The author worksheet records the follow-up selection checks in author_review.csv. Reviewers could see suggestions. No independent agreement statistic was calculated.",
-  "verification_status_at_search": "AI-assisted supplementary screening. Independent author checks pending."
+  "verification_status": "The screening decisions were recorded with assistance. A later source check used visible suggestions. No independent agreement statistic was calculated."
 }

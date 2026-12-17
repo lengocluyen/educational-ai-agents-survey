@@ -128,12 +128,11 @@ def derive(d):
             key: {"excluded_ids": sorted(d.ids - ids), **split_by_output(d, ids)}
             for key, ids in samples.items() if key != "overall"
         },
-        "family_ids": {k: sorted(v) for k, v in sorted(d.families.items())},
         "papers_by_id": {
             s: {"technical_output": s in d.technical,
                 "assessment_findings": d.review[s]["assessment_findings"],
                 "multi_agent_coordination": d.context[s]["multi_agent_coordination"]["value"],
-                "baseline_extraction_status": d.status[s], "six_fields_checked": s in d.assisted, "criterion_type": d.audit[s]["criterion_type"],
+                "criterion_type": d.audit[s]["criterion_type"],
                 "purpose_groups": d.purposes[s]["purpose_groups"],
                 "levels": d.levels[s]} for s in sorted(d.ids)
         },
@@ -147,7 +146,7 @@ def main():
     args = parser.parse_args()
     if args.output and any(p.resolve() == args.output.resolve() for p in args.data.iterdir()):
         parser.error("Choose an output path different from the source files.")
-    text = json.dumps(derive(Survey(args.data, full=True)), indent=2, allow_nan=False)
+    text = json.dumps(derive(Survey(args.data)), indent=2, allow_nan=False)
     if args.output:
         args.output.write_text(text + "\n", encoding="utf-8")
     else:
